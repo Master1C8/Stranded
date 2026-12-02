@@ -6,3 +6,5 @@
 /localization/locales/
 /localization/monitor/
 __pycache__/
+
+/localization/batches/

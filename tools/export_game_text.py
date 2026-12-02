@@ -16,7 +16,7 @@ def export(locale):
     queue.require(not missing, f"{locale}: {len(missing)} packets pending ({done} text units accepted)")
     ordered = queue.read_json(queue.INPUTS / "packets.json")
     lane = queue.lane_path(locale)
-    dest = queue.QUEUE / "game-text"
+    dest = queue.ROOT / "localization" / "game-text"
     dest.mkdir(exist_ok=True)
     result = dest / (locale + ".jsonl")
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n",

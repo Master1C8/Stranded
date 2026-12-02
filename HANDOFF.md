@@ -95,3 +95,33 @@ The six CLI lanes and the observer finished. Static validation checked exact sou
 | `ko` | 7536 | `31586549d017fe19434a5224598c26e2973ce8de044fb7f22c8c378cf0758c3f` |
 | `fr` | 7536 | `ea0ddfa3e69fec5093c1e670945e59a98981f3e5d26bbe97571fd6869c2a64a1` |
 | `tr` | 7536 | `9fdab525f3132db77d738db0f12d5ae844c79f819bfb35fb8466fba5f20eb3f3` |
+
+## Second text batch
+
+The next twelve locales in the approved glossary order are `pl it th vi id uk ar cs hu nl fa ro`. They use the same 7,536 English display IDs, 141 packets, eight special-scene bindings, and 7,846 protected source records. Each lane uses its approved 95-entry glossary. Its snapshot and execution receipts are under `localization/batches/02/`. All worker sessions use `gpt-6.2-sol` at medium reasoning. Embedded artwork retains the original lettering. Gameplay, visual verification, and game testing are outside this task.
+
+```sh
+python3 -B tools/text_queue_next.py prepare
+python3 -B tools/text_queue_next.py start translate pl it th vi id uk ar cs hu nl fa ro
+python3 -B tools/text_queue_next.py watch
+python3 -B tools/text_queue_next.py status
+```
+
+The observer resumes checkpointed, incomplete lanes after a clean CLI exit and exports complete lanes to `localization/game-text/`. The exact empty source default remains empty. Arabic and Persian exports use logical Unicode order, and Persian orthographic U+200C is accepted only inside Arabic-script words and outside control tokens.
+
+All twelve sessions and the observer finished. The 90,432 exported records match the accepted packet wording and original display ID order exactly. Ordered Ren’Py controls, line breaks, the original empty default, and all 22 source image hashes passed static verification. The separate full independent editorial audit, runtime checks and visual checks remain unrun.
+
+| Locale | Display IDs | Export SHA-256 |
+| --- | ---: | --- |
+| `pl` | 7536 | `ddbfd56411438b2bb8596c9e4d388577431269ad3bd85825f0bcb92fa478060f` |
+| `it` | 7536 | `83795dc507eb42983239c7117138a7599a94f72f5b572dbf11908adfe2f3e644` |
+| `th` | 7536 | `e69d2aa5f5493fd80c24f3a2715b0e4e905bb28b9c8e2d6966e123d46ec80812` |
+| `vi` | 7536 | `f89966103422b7f66d297671bd955d4e4df8b7117275fbf279abf81d6c5e8ae5` |
+| `id` | 7536 | `ec0f8c98e0a97211e11e15fa2019a91a730db0ee2a9535550c3f2e727adfaf6a` |
+| `uk` | 7536 | `7ccdea925d5c8f669c2c743ce9eddc4ddbf268c12bff7c113c2d1e60384c6873` |
+| `ar` | 7536 | `9f7691aecea585a6c2b9495062f1cdac5cd850622dcec56cd5169b162f152f6c` |
+| `cs` | 7536 | `82bccfb3bd318dd8f6cc802ce2a28f9ae9a8a9a7ddf7112d95b6f0a7edaaf21c` |
+| `hu` | 7536 | `155ddfd8b851d4446d5e80f0aa09f8bfe5fd2f1315781b1c413b1e4cd71f9bac` |
+| `nl` | 7536 | `989e8464166bbe9b87da1f3a15db6fc622f12c293a6b6a4cb543a68978e49355` |
+| `fa` | 7536 | `0bc904f74a0a4bbb16325c3dd2529b8cfa9331b94e72a6b0cdf67b5c2f81e4c7` |
+| `ro` | 7536 | `955130a758ac36a3436049e35a600a7f0c4266c60d1157ae231a2d195e4e463f` |
