@@ -125,3 +125,27 @@ All twelve sessions and the observer finished. The 90,432 exported records match
 | `nl` | 7536 | `989e8464166bbe9b87da1f3a15db6fc622f12c293a6b6a4cb543a68978e49355` |
 | `fa` | 7536 | `0bc904f74a0a4bbb16325c3dd2529b8cfa9331b94e72a6b0cdf67b5c2f81e4c7` |
 | `ro` | 7536 | `955130a758ac36a3436049e35a600a7f0c4266c60d1157ae231a2d195e4e463f` |
+
+## Final text batch
+
+The last six approved locales are `hi fil el sr sw he`. They share the previously verified 7,536 English display IDs, 141 packets, eight special-scene bindings, and 7,846 protected source records. Each lane uses its approved 95-entry glossary. The final batch uses its own frozen input snapshot and runtime tool fingerprints under `localization/batches/03/`. Each worker is explicitly pinned to `gpt-6.2-sol` at medium reasoning. Hindi uses Devanagari, Serbian uses Cyrillic, and Hebrew uses logical Unicode order without added directional formatting. Embedded image lettering is preserved verbatim.
+
+```sh
+python3 -B tools/text_queue_final.py prepare
+python3 -B tools/text_queue_final.py start translate hi fil el sr sw he
+python3 -B tools/text_queue_final.py watch
+python3 -B tools/text_queue_final.py status
+```
+
+On completion, the observer exports the authored script and interface text to `localization/game-text/`. All checks in this batch are static. The original game and its images are outside the writable delivery scope.
+
+All six sessions and the observer finished. The Swahili session recovered from a temporary model-capacity error and completed in the original process. The 45,216 final-batch records match their accepted packets. Across the 24 approved text exports, all 180,864 rows retain exact source ID order, required controls, and line breaks. Hindi puts the named placeholder `[count]` before `[index]` in the locked-image label to read naturally. Both still refer to the original Ren’Py variables. All 22 source-image hashes match. A separate full independent editorial audit, runtime checks, and visual checks remain unrun.
+
+| Locale | Display IDs | Export SHA-256 |
+| --- | ---: | --- |
+| `hi` | 7536 | `180537ff203517c5acbffdf88131c213e25298f7a0e4af215303b8d9dcadf59c` |
+| `fil` | 7536 | `3334843c4646f7ab6bb8c9deadceac730fbace7fe162179f163588321d5d1bbc` |
+| `el` | 7536 | `2c2adb1e96a66fc35b285c359164dd35eb373aca0088c1d119f6a787122a0d22` |
+| `sr` | 7536 | `33bb0d087d0b756fb065844e7c7d8d7a5968f93616251658c8bef2523c9f83aa` |
+| `sw` | 7536 | `3e2e03a443403608af391dc40338340a349e31dd011cc3fb473aa7a7fab1056a` |
+| `he` | 7536 | `77f95afbcd8e12823f5c2c418f53b2b035bca0aa40e4ff44c010143db58c6d76` |
