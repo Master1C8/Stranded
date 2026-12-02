@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "game": "Stranded",
+  "build": "0.5.2 macOS",
+  "sourceLocale": "en",
+  "archiveSHA256": "7f10e9daccc232a562e2d20f06f4d6cf093a0f9bd2646be36f7c38699bc3445e",
+  "looseSourceFiles": {
+    "game/Audio.rpy": {
+      "sourceSHA256": "376d20d89c922e8cd3d6a7002037a6af393b21ce9d780bbcd448b799cbae8c9f",
+      "compiledSHA256": "4c43cf7f821135e295e1333420f04bdea03954a26ab2f123eb9760d965419273",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/Audio.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/Audio.rpyc"
+    },
+    "game/Background.rpy": {
+      "sourceSHA256": "f172a06ce6b0598b3c396bf60b54daa2f4d7f7bb903f457f2ff6fc30492eacec",
+      "compiledSHA256": "8ddd508d6bdd6f9469eb85b725a390fb65701e9a6b2619f89c55b7874a96a3cb",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/Background.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/Background.rpyc"
+    },
+    "game/Image.rpy": {
+      "sourceSHA256": "3e8b4812fa0d3db9e191ad7182b29e966620919edfe081d998c47e4e16f350fb",
+      "compiledSHA256": "5666884aaca4ffc3735377c1856c31a6fa09fb7f07930da4110dedde28505cbe",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/Image.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/Image.rpyc"
+    },
+    "game/chapter1.rpy": {
+      "sourceSHA256": "7b1cabd24dcf9d11bed9e3a77d6d24e1b810ddcaebdd9f5be0e32bd1dce1fc47",
+      "compiledSHA256": "58f27b20c380583044e6f6ff54de2164e61659ae63dce0de61319e100e4859a3",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/chapter1.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/chapter1.rpyc"
+    },
+    "game/chapter2.rpy": {
+      "sourceSHA256": "4d98a58f8883e859395112b05641ac0c6caa1a6679fb385e2232b14669d4cc45",
+      "compiledSHA256": "9d58169cb704088297abe245f8906dcfa7bb672a9e0d7d3ddd1f7c6913862c11",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/chapter2.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/chapter2.rpyc"
+    },
+    "game/chapter3.rpy": {
+      "sourceSHA256": "f7ce5dd9e3432fac3d81e33dd4aac47475075c99b5e9dda94c8c07afd5c0be89",
+      "compiledSHA256": "eb96baeb22cccfa8ea79f31d5642d5beee057270de4ac72a7f7b705df99ae689",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/chapter3.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/chapter3.rpyc"
+    },
+    "game/chapter4.rpy": {
+      "sourceSHA256": "876074eb680811c15e4f9c64adb52dbad5baa6d510d46c228b4008ea8e0691bb",
+      "compiledSHA256": "f6505c73589e82cba7fb5fb8d78f653bbb7406536b3400e22e23ff498af63928",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/chapter4.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/chapter4.rpyc"
+    },
+    "game/chapter5.rpy": {
+      "sourceSHA256": "d041a64359ebeea87e93eb268972699d2fbb68f5e2f4e2c902eb9edbf28744e5",
+      "compiledSHA256": "02e2e47182639b3a410098cf37184f5a4345d25c245a35d5a46feb7abfb1fcd4",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/chapter5.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/chapter5.rpyc"
+    },
+    "game/characters.rpy": {
+      "sourceSHA256": "eb04cc9b06ba9c0981e91cc116dea084cbf0e511338b7a8a65895a679637abb1",
+      "compiledSHA256": "f7c3380c4b865fa22bfcb70f154df8dbf03da593c1d5c5837b9df9a782ed6ce9",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/characters.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/characters.rpyc"
+    },
+    "game/checkpoints.rpy": {
+      "sourceSHA256": "077e07234f546e981b6a08f24f862583df98d0f04a3fb377e9c6f741fdf4132a",
+      "compiledSHA256": "c7586dc612129154075343e99657f45494e019681215178e9e7301ccf11a8f54",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/checkpoints.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/checkpoints.rpyc"
+    },
+    "game/credit.rpy": {
+      "sourceSHA256": "218b6500a7463e6a33d38e9d82705dcf28d0c0fa7aaf303fef99f7b1b0aab306",
+      "compiledSHA256": "3aa1ce24bdb0f6bae9e290accc805ed7482e4d6861864ed6b8c5aba0bde13173",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/credit.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/credit.rpyc"
+    },
+    "game/flags.rpy": {
+      "sourceSHA256": "5be55c147442c40b5d377524274f80b84fae24aba509a3c7818c9e144546e521",
+      "compiledSHA256": "3d23d208515251b66fe5d4fe605433f1246a39d287252c3bffd3a085dec08b8a",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/flags.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/flags.rpyc"
+    },
+    "game/gallery.rpy": {
+      "sourceSHA256": "4b6d5d4cf7fab421a6c50dac3e4d8b74903d35aff985f64b031dbb5dabd12b47",
+      "compiledSHA256": "06aafb9e7a0528eabbe71f9a5b6f7351c9c14f0bcc7eb3165a141d3e7292e608",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/gallery.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/gallery.rpyc"
+    },
+    "game/gui.rpy": {
+      "sourceSHA256": "2ff9ce4a6a72005aef77bf1ec8908c28244564db9b6a2386d339f075ec2ddb72",
+      "compiledSHA256": "7e0efe743fdffc87ad09f38e308578e818fa586c301ae027554b57642bae87d1",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/gui.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/gui.rpyc"
+    },
+    "game/musicroom.rpy": {
+      "sourceSHA256": "e3a8e494c0ef195711664da1a85eb7f4d709e4861262e4593d9431c5c414ac69",
+      "compiledSHA256": "61985d1f22abe78f55d155419e54146a008a70091fe523b737b7d16cc1e89c62",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/musicroom.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/musicroom.rpyc"
+    },
+    "game/options.rpy": {
+      "sourceSHA256": "9d46feb512288de06fedbae4ce1938fa9ff5e995241206deb976307ba4ba867c",
+      "compiledSHA256": "7f07341d85f0eb88aa671e94300e45f32095caf0b496b21604fdf81afb82b833",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/options.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/options.rpyc"
+    },
+    "game/sandbox.rpy": {
+      "sourceSHA256": "6151ec2530d339a2a4c739f175d90a0f23e9a129e338103c69d27f0f5fa6bbe5",
+      "compiledSHA256": "5eb699203cbb5652e1ee7341a6fa3cbda9d26df67546cd4a69d50757f158df97",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/sandbox.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/sandbox.rpyc"
+    },
+    "game/screens.rpy": {
+      "sourceSHA256": "be546ac0d249bba0eeed90e01d4726178565e4c223fc24d544298ab1b14922a0",
+      "compiledSHA256": "090431fdde01887222b6f851e487c37481f06556df453958392f3875a9b38b6b",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens.rpyc"
+    },
+    "game/screens_help.rpy": {
+      "sourceSHA256": "975837fbb19541cea81cf2deafae3a4d85618db8982b8a0dee5ebedc9f0cfd9a",
+      "compiledSHA256": "f114c0d24f04438e112bd4bc8e6d99381e3a05b644f09b17c9d60dd34640476b",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_help.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_help.rpyc"
+    },
+    "game/screens_navigation.rpy": {
+      "sourceSHA256": "bb141229a93ebdffe29f09fa252c8e0facf43de012caf7bf4d4c15d619105f88",
+      "compiledSHA256": "56d510f744ac4642c7e5690bf384e82a10a7488d82c236278298754b30e45cf8",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_navigation.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_navigation.rpyc"
+    },
+    "game/screens_preferences.rpy": {
+      "sourceSHA256": "2868b0a1a0f286280f6bb1fc1de1e48f500239d41958bea87a580108a06b81f4",
+      "compiledSHA256": "8cde63a2e1efdce171771546b42ab2e761c17646d84ebda6a632a5003bd1275a",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_preferences.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_preferences.rpyc"
+    },
+    "game/screens_routes.rpy": {
+      "sourceSHA256": "a7dcbec3f20ceccd0cec3fac7f83cc84597eb4774888d8140ec252e7ad5fa611",
+      "compiledSHA256": "f9d54d13efd84bcd42790513b9e7aa3805e0509974d399494cdbdb782d118632",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_routes.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_routes.rpyc"
+    },
+    "game/screens_rpg.rpy": {
+      "sourceSHA256": "f71a88cdb5a8cb36baae1486f756abc375550b9c58615c941613a0aeaec66f66",
+      "compiledSHA256": "4421e8325a556bafb9bebde8f63c753d20ee574ef9c4efe159eddfdc97379690",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_rpg.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_rpg.rpyc"
+    },
+    "game/screens_system.rpy": {
+      "sourceSHA256": "788ca40ed61524bc9309deb8aedc6ec81c8d4bb360b5f8facbb08a2620877add",
+      "compiledSHA256": "9d6e9b95e3ac1d0302cb8adb90bc4820d260bd0c4d30912032dec93d99f8e025",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/screens_system.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/screens_system.rpyc"
+    },
+    "game/script.rpy": {
+      "sourceSHA256": "4e50532c4d01c64289fbba61663728b3ed6bf9d30d963312119cb4c396c1388c",
+      "compiledSHA256": "8873f516951853a0fdb9474fb333751101191fd0ca69e88069b82c011ba50488",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/script.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/script.rpyc"
+    },
+    "game/state-tl.rpy": {
+      "sourceSHA256": "8f57fde1b7ee685d00c110a1de5d8a0bdac0b272f5af49a821678a8a6c781ff0",
+      "compiledSHA256": "62ec007de0aea734b54219cf57985ecf7cf4822e381467957b1014ec4fbc67d6",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/state-tl.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/state-tl.rpyc"
+    },
+    "game/system.rpy": {
+      "sourceSHA256": "afe618e35cc0582b011bcca747c55e8110907e823d39a8c36a5ec40213f6351d",
+      "compiledSHA256": "ab0be1ac452ddf91a2f48a127c311b2fb02202e8d0e002edc6721ec03ba7e880",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/system.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/system.rpyc"
+    },
+    "game/transform.rpy": {
+      "sourceSHA256": "a15e7aac04804729fe3101ef0bdc8c68e0e9dd5a42db906c5e3965b6efc7728f",
+      "compiledSHA256": "b81e68ac548a50ff276f2201413f8141dc7612542a7ee5a18e698bf25112b196",
+      "zipSourceMember": "Stranded.app/Contents/Resources/autorun/game/transform.rpy",
+      "zipCompiledMember": "Stranded.app/Contents/Resources/autorun/game/transform.rpyc"
+    }
+  },
+  "compiledOnly": {
+    "multitouch_common.rpy": {
+      "sha256": "23fc436e9c7c016148351963eca6c7159a4f191a600e74472eeb18ea6c3d87f1"
+    }
+  },
+  "counts": {
+    "choice": 39,
+    "compiled-interface": 1,
+    "developer-ui": 16,
+    "dialogue": 4206,
+    "display-key": 150,
+    "input-prompt": 1,
+    "interface": 992,
+    "narration": 2115,
+    "preserve-exactly": 7696,
+    "speaker-label": 16
+  },
+  "occurrences": 15232,
+  "displayOccurrences": 7536,
+  "protectedOccurrences": 7846
+}

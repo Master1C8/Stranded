@@ -1,0 +1,8 @@
+/.source-check/
+/Stranded-0.5.2-mac.zip
+/extracted/
+/localization/.watch.lock
+/localization/inputs/
+/localization/locales/
+/localization/monitor/
+__pycache__/

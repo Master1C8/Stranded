@@ -1,0 +1,97 @@
+# Stranded 0.5.2 asset extraction
+
+## English source inventory
+
+The canonical structural export is in `source-inventory/`. It uses the 0.5.2 macOS ZIP and 28 English game scripts. Each editable script matches the source checksum in its paired compiled Ren’Py script. The export reads compiled records as inert data through a restricted decoder and binds native text to original source spans.
+
+| Artifact | Contents |
+| --- | --- |
+| `display-text.jsonl` | 7,536 display occurrences, including 4,206 dialogue lines, 2,115 narration lines, 39 choices, speaker labels, UI, the name prompt, developer text, and dual-use gallery captions |
+| `preserve-exactly.jsonl` | 7,846 protected records, including all 150 gallery captions that double as lookup keys and their separate registrations |
+| `all-occurrences.jsonl` | 15,232 classified records. Loose strings carry position, source literal, parsed value where available, role, context, and applicable control tokens |
+| `compiled-only.json` | Five Python blocks from the archived multitouch script and any unmatched legacy string keys. Three corroborated display or debug values also appear in the display inventory |
+| `companion-evidence.json` | Native dialogue IDs checked against all six bundled packs. The Russian pack has 250 duplicated IDs. Engine-common evidence records 700 confirmed path/line/value references and 18 unbound legacy references |
+| `manifest.json` | ZIP and script hashes, ZIP member paths and class counts |
+| `special-scenes.json` | Eight source-bound cases with exact occurrence IDs, dependency hashes, proposed adaptation routes and checks |
+
+Native dialogue IDs use Ren’Py identifiers. Menu choices preserve order, branch conditions and source positions. Other occurrences use file and source-span IDs pinned to this build. Repeated strings retain separate occurrence IDs. The same source key can require a shared target at a native string-translation entry point.
+
+The gallery captions carry both a display role and an exact lookup binding. Make any localization change at the caption renderer and retain both registration and dispatch keys. Names used by comparisons, branch IDs, state values, asset paths, save identifiers and speaker identifiers require exact preservation. Developer-only material remains identifiable in the export. The unchanged ZIP and loose source hashes also cover non-string script syntax and values.
+
+Static checks passed for 15,229 exact, non-overlapping loose-source spans and all 6,321 native dialogue IDs. The validator re-extracts from the pinned source and verifies every byte of the generated inventory. A modified gallery lookup key and a missing scene occurrence ID each failed at their respective validation boundary. Reinsertion, runtime, renderer feasibility and complete semantic discovery remain unrun. Engine-common references are a companion appendix. The installed engine’s entire shared UI is outside the game-specific count.
+
+```sh
+python3 -B tools/inventory_text.py source-inventory --verify
+python3 -B tools/bind_text_scenes.py source-inventory --verify
+```
+
+To regenerate, run those two commands in the same order with a new destination and omit `--verify`.
+
+## Raw source and texture provenance
+
+The developer’s macOS ZIP was downloaded from [itch.io](https://thestrayproject.itch.io/stranded). The source ZIP passed its CRC test. The build bundles Ren’Py 8.6.1.26111705. The game was kept closed during inspection.
+
+- `extracted/text/` preserves game-relative paths, source bytes and UTF-8 encodings. It contains 28 original Ren’Py scripts, 125 bundled translation scripts and one script-version marker. Chapter scripts, UI screens, menus, gallery, credits and original game logic are present. Translation scripts can contain untranslated placeholders or copies of English dialogue.
+- `extracted/textures/` contains 22 selected originals, including loading screens, title and studio branding, gallery and album art, the story’s distress signal, the canned-food label and comic lettering or punctuation layers. Keep the variants together when reviewing an animated sequence.
+- `extracted/manifest.json` binds all 176 exported files to exact ZIP members and SHA-256 hashes and lists every raster path. A separate read-back compared every export byte for byte with its ZIP entry. `extracted/texture-properties.json` records the formats, dimensions and modes of the exported textures.
+- `extracted/texture-ocr.jsonl` contains the Vision fast-mode screen of all 831 rasters, with no decoder failures. Two prepared contact sheets were used to review likely lettering and selected OCR hits. Stylized lettering routinely escaped OCR, so raster coverage is complete for the automated scan and partial for manual review. Comic animation fragments were retained together when the render sequence carries lettering.
+- `extracted/special-scenes.json` binds the player-name checks, timed choices and SOS writing to source files and lines. This is the earlier raw-extraction snapshot. The canonical scene index is now `source-inventory/special-scenes.json`.
+- The game RPA index contains one compiled-only script, `multitouch_common.rpyc`. The two Chinese packs have editable string mappings for it. Its compiled bytes remain in the ZIP and the inventory includes the statically recovered Python blocks. Engine-standard scripts, fonts, audio, videos, and loose .rpyc counterparts are outside the editable game-text and raster export.
+
+The shipped language selector lists English and both Chinese scripts through chapter 5, Russian and Brazilian Portuguese through chapter 4, Spanish through chapter 3 and Bulgarian through chapter 1. These chapter limits come from `state-tl.rpy`. The Spanish translation was mapped to the site's Latin American Spanish locale based on the bundled wording and the `LA` label in the in-game credits source.
+
+VN Revival's create-draft CLI created and read back invisible draft record 29. The card uses the 2021 first public release, seven official itch.io media mappings and localized catalog copy for all 31 site locales. One dialogue screenshot was used as the fourth cover/carousel source because the official page had three suitable distinct text-free or title-only artworks. The owner selected standard localization.
+
+## Reproduce
+
+From the Stranded project folder, use a new destination.
+
+```sh
+python3 -B tools/extract.py Stranded-0.5.2-mac.zip extracted-repeat --textures tools/textures.txt
+python3 -B tools/scene-inventory.py extracted-repeat
+```
+
+To repeat the raster scan, export a new review pool with `--all-textures`, compile `tools/scan-textures.swift` with `swiftc`, and pass the pool’s `textures` directory to the resulting scanner. Redirect its JSONL output to a new file.
+
+## Text-localization CLI
+
+The owner selected European Spanish (`es`), Japanese (`ja`), German (`de`), Korean (`ko`), French (`fr`), and Turkish (`tr`). Each lane uses the same Stranded 0.5.2 English source snapshot, the standard-localization glossary for its locale and a fresh Codex CLI session on `gpt-6.2-sol` with medium reasoning. The queue rejects any other model before launch.
+
+```sh
+# Prepare inputs once from the verified extraction and approved SiteForMods glossaries.
+python3 -B tools/text_queue_preserve_empty.py prepare
+
+# Launch the selected locale lanes in parallel.
+python3 -B tools/text_queue_preserve_empty.py start translate es ja de ko fr tr
+
+# Inspect a live run and validate saved text for a locale.
+python3 -B tools/text_queue_preserve_empty.py status
+python3 -B tools/text_queue_preserve_empty.py verify es
+
+# Observe all lanes and continue clean exits that saved a verified checkpoint.
+python3 -B tools/watch_text_queue.py
+
+# After exact coverage, export only the display IDs and translated text.
+python3 -B tools/export_game_text.py es
+```
+
+`localization/inputs/pins.json` identifies the source, references, worker brief, validator and glossary snapshots. The shared corpus contains 7,536 display rows in 141 packets. Each lane reviews its eight special-scene adaptations before accepting ordinary text packets. The separate protected-value inventory and gallery lookup keys remain as extracted. The authored text is keyed by source occurrence ID in `localization/locales/<locale>/packets/`. The queue verifies IDs, control tokens, line breaks and exact bindings to the accepted scene wording. Read `runs/*.launch.json` and its corresponding JSONL log before restarting any exited lane. Each restart reads already accepted packets and continues with pending ones.
+
+The owner narrowed the scope to script and interface text. `localization/GAME_TEXT_SCOPE.md` records the update. The image lettering remains in the source artwork. The older `imageText` receipt fields predate the scope change and remain pinned solely for integrity checks of active runs. Renderer changes, game launches, game builds, installations, and runtime and visual checks are unrun. The full semantic and independent diff audits require the completed text.
+
+The current detached observer records its process identity and progress in `localization/monitor/`. On exact static coverage it saves a text-only export to `localization/game-text/<locale>.jsonl`.
+
+The pinned queue initially rejected the gallery constructor’s exact empty source default in packet 124. The compatibility validator preserves an empty source value exactly, requires an unchanged reason, and delegates other rows to the pinned validator. Existing live workers retain their original validator. The observer and resumed sessions use the compatibility validator.
+
+## Verified text delivery
+
+The six CLI lanes and the observer finished. Static validation checked exact source IDs, ordered Ren’Py controls and line breaks. All extracted artwork matched its original SHA-256. The six exports contain script and UI text only. Game and visual checks, reinsertion, and full independent editorial review remain unrun.
+
+| Locale | Display IDs | Export SHA-256 |
+| --- | ---: | --- |
+| `es` | 7536 | `2b99087de347c3aa9476b69b5b46084fae3b1d828bb5874941f8f536e85ccc7d` |
+| `ja` | 7536 | `03d8e99cd98e9b9e42f29b1be18ef042d6fc2913e43dd57052a99ccc1614b015` |
+| `de` | 7536 | `36313d292b61bc4cffb4ad4ccfeaf1eda808851490f157c10f3244fb9b29d6e1` |
+| `ko` | 7536 | `31586549d017fe19434a5224598c26e2973ce8de044fb7f22c8c378cf0758c3f` |
+| `fr` | 7536 | `ea0ddfa3e69fec5093c1e670945e59a98981f3e5d26bbe97571fd6869c2a64a1` |
+| `tr` | 7536 | `9fdab525f3132db77d738db0f12d5ae844c79f819bfb35fb8466fba5f20eb3f3` |

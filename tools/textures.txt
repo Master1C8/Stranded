@@ -1,0 +1,22 @@
+gui/StrayLogo.webp
+gui/gallery/gallery_button_music.webp
+gui/gallery/thumbs/sos.webp
+gui/logo.webp
+gui/music/AlbumCover.webp
+gui/music/AlbumCover2.webp
+gui/window_icon.webp
+images/CGI/02/Comic/Night Story 2.webp
+images/CGI/02/Comic/Night Story 6.webp
+images/CGI/02/Comic/Night Story 9.webp
+images/CGI/02/Comic/Night Story 10a.webp
+images/CGI/02/Comic/Night Story 10a1.webp
+images/CGI/02/Comic/Night Story 10a2.webp
+images/CGI/02/Comic/Night Story 10a3.webp
+images/CGI/02/Comic/Night Story 10a4.webp
+images/CGI/02/Comic/Night Story 10a5.webp
+images/CGI/02/Comic/Night Story 10a6.webp
+images/CGI/02/Comic/Night Story 10a7.webp
+images/CGI/02/SOS Signal.webp
+images/canned_stew.webp
+presplash_background.png
+presplash_foreground.png

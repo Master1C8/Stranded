@@ -1,0 +1,66 @@
+{
+  "branding": {
+    "source": "Stranded / The Stray Project",
+    "paths": [
+      "gui/logo.webp",
+      "gui/StrayLogo.webp",
+      "gui/window_icon.webp"
+    ],
+    "note": "Keep approved branding. The window icon does not require an added caption."
+  },
+  "gallery-music": {
+    "source": "Music",
+    "paths": [
+      "gui/gallery/gallery_button_music.webp"
+    ],
+    "note": "Preserve the original artwork, including its English label."
+  },
+  "gallery-album-art": {
+    "source": "Stranded",
+    "paths": [
+      "gui/music/AlbumCover.webp",
+      "gui/music/AlbumCover2.webp"
+    ],
+    "note": "Keep branding. Tiny additional lettering is unverified."
+  },
+  "sos": {
+    "source": "S.O.S.",
+    "paths": [
+      "gui/gallery/thumbs/sos.webp",
+      "images/CGI/02/SOS Signal.webp"
+    ],
+    "note": "Keep literal signal lettering and its link to the SOS scene."
+  },
+  "comic-lettering": {
+    "source": "Zzz / ?! / animated scream lettering",
+    "paths": [
+      "images/CGI/02/Comic/Night Story 2.webp",
+      "images/CGI/02/Comic/Night Story 6.webp",
+      "images/CGI/02/Comic/Night Story 9.webp",
+      "images/CGI/02/Comic/Night Story 10a.webp",
+      "images/CGI/02/Comic/Night Story 10a1.webp",
+      "images/CGI/02/Comic/Night Story 10a2.webp",
+      "images/CGI/02/Comic/Night Story 10a3.webp",
+      "images/CGI/02/Comic/Night Story 10a4.webp",
+      "images/CGI/02/Comic/Night Story 10a5.webp",
+      "images/CGI/02/Comic/Night Story 10a6.webp",
+      "images/CGI/02/Comic/Night Story 10a7.webp"
+    ],
+    "note": "Keep the animation's progression. Some small frame lettering is unverified."
+  },
+  "canned-stew": {
+    "source": "POTATO MEAT STEW / STRAY CO",
+    "paths": [
+      "images/canned_stew.webp"
+    ],
+    "note": "Preserve the original artwork, including the food description and fictional brand."
+  },
+  "loading": {
+    "source": "LOADING",
+    "paths": [
+      "presplash_background.png",
+      "presplash_foreground.png"
+    ],
+    "note": "Preserve the original loading artwork and label."
+  }
+}
