@@ -395,5 +395,14 @@ the current overlay before building.
 | macOS | `7595924d71d22bc845b2248b7d4e7f507e5e31036d2cb650a964537282eb7a3c` |
 
 The 1.0.1 archives contain 584 payload files and all 24 locale directories.
+Archive-based upgrade fixtures on macOS and PowerShell each wrote one file
+over 1.0.0. Repeating each installation wrote zero files. Read-back verified
+all 584 installed files on both fixtures.
+
+VN Revival attached 1.0.1 at ModFiles 120 (Windows) and 121 (macOS).
+A second CLI dry run confirmed both stored archives by checksum. The
+content audit found no missing locale screenshots and still reported the
+canonical glossary, public-release integrity records and trailer.
+
 The completed settings captures still represent 1.0.0. Verification of the
 new layout in Ren’Py is pending for frame 6 in each locale.
