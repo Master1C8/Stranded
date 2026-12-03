@@ -406,3 +406,30 @@ canonical glossary, public-release integrity records and trailer.
 
 The completed settings captures still represent 1.0.0. Verification of the
 new layout in Ren’Py is pending for frame 6 in each locale.
+
+## Refreshed 1.0.1 gallery
+
+All 24 sixth slots now contain native Language settings screenshots from
+the uploaded 1.0.1 installer. A temporary Ren’Py bridge selected each
+exact locale, checked authored labels, and confirmed that the active
+screen was registered from `game/vnr_language_preferences.rpy`. The game
+stopped and the disposable copy was removed. All 22 source image hashes
+and the source archive hash matched.
+
+The flat gallery in `dist/screenshots/patch-24-1.0.1/png/` preserves the
+original order and contains all 144 images. The CLI planned and applied
+24 replacements and 120 skips. After upload, an authenticated latest-draft
+export verified every new WebP against its source and stored checksum.
+The other 120 slots retain their previous URLs and checksums.
+
+| Verification receipt | SHA-256 |
+| --- | --- |
+| New native capture evidence | `a27e2e0e4257a8fee747bea861700f366b6b1bc7bc531cd7962259e085b10649` |
+| Post-upload inventory | `a460356b49db7912d7838c9f771760b75404071ba164c48283fd7f96968eae1f` |
+| Post-upload download receipts | `791c37d5216eed1836806e28430153a86f500d8a564fd6b0f3f0166f8e96e7fb` |
+
+The native visual review checked all 24 frames. Four passed, 18 had
+findings, and two need further RTL evidence. Navigation text overflow
+is the main finding. The Spanish status label and Open button had
+clear spacing. The separate hosted review uses the exact exported WebPs.
+The immutable review evidence is in `.source-check/settings-capture-1.0.1/`.
