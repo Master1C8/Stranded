@@ -285,12 +285,12 @@ Ren’Py runtime and visual checks remain unrun.
 
 Six native 2676×1505 PNG captures of the original Stranded 0.5.2 macOS build
 are in `dist/screenshots/ru/`. The original catalog maps Ren’Py `russian`
-to `ru`. The set covers the main menu, Language settings, the airport, the
-airplane cabin, waking up on the beach, and first aid.
+to `ru`. The delivery order is waking up on the beach, first aid, the airport,
+the airplane cabin, the main menu, and Language settings.
 
 The capture receipt and runtime evidence are in `dist/screenshots/evidence/`.
 The receipt SHA-256 is
-`c16e0f5de01edb15767f58c1e73a2a75211ffb32e41f0317eafd88c87a6d0fcf`.
+`7061b97d6d5eee135265c7b345284f204e7cde19f1e878bd639e1b4cac28d60d`.
 The capture used an isolated save directory. The game stopped, the disposable
 runtime was removed, and all 22 original image hashes matched. A General
 settings capture showed an overlapping stock checkbox and was superseded
