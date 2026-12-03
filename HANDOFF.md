@@ -159,3 +159,33 @@ The source inventory, glossary fingerprints, baseline commit, and exact review r
 The audit workflow uses `tools/editorial_audit.py prepare`, `watch`, and `status` on the pinned baseline. `tools/finalize_editorial_audit.py` replays the cycles and checks every accepted export before replacing the canonical text. The original game scripts and all artwork remain unchanged. The work used static text review and source-integrity checks. Game launches, in-game verification, and visual checks remain unrun.
 
 Final coverage is 180,864 bilingual pairs. The accepted exports change 12,707 text records. Independent review covered 54,578 comparisons over 158 cycles, with repeat reads limited to affected text and dependencies. The audit preserved all 22 source-image hashes and the protected source inventory. Per-locale results are indexed in `localization/editorial-audit/summary.json`.
+
+## Ren’Py text overlay
+
+Generate and verify the text overlay from the canonical checkout with the pinned
+`Stranded-0.5.2-mac.zip`, extracted loose scripts, source inventory, and audited
+locale exports in place.
+
+```sh
+python3 -B tools/integrate_renpy.py
+python3 -B tools/integrate_renpy.py --verify
+```
+
+The output is `dist/stranded-0.5.2-renpy-text/`. Its `game/` subtree contains
+the changed script files and `tl/vnr_<locale>/` for each of the 24 locales.
+`manifest.json` records the base archive and audit fingerprints, exact coverage,
+and every generated file hash. The generator compares existing output against a
+fresh generation before accepting it. The original game archive and extracted
+assets stay in place.
+
+Each locale maps 6,321 dialogue and narration occurrences to native Ren’Py IDs
+and 1,214 other occurrences to 1,208 string keys. Shared choice keys keep their
+original text and use an identical target wherever they recur. Gallery captions
+use display-specific translation keys while the gallery keeps its original
+lookup keys. The empty default stays empty. The overlay also restores the
+archive-only multitouch script as editable source with three text bindings.
+
+The two language selectors use scrollable lists and English language names.
+The catalog temporarily uses the game’s bundled DejaVu Sans and Source Han Sans
+Lite. Glyph coverage, shaping, clipping, engine execution, and installation
+remain unverified. This is a source overlay for the pinned macOS archive.
