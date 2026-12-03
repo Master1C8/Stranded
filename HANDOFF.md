@@ -188,8 +188,11 @@ use display-specific translation keys while the gallery keeps its original
 lookup keys. The empty default stays empty. The overlay also restores the
 archive-only multitouch script as editable source with three text bindings.
 
-The two language selectors use scrollable lists and English language names.
-This is a source overlay for the pinned macOS archive.
+The two language selectors use scrollable lists. The 24 added entries have
+English labels. The original entries retain the labels in `game/state-tl.rpy`,
+including `Español`, `Português`, `Русский`, `Български`, `简体中文`, and
+`繁體中文`. Screenshot review should expect those exact labels in the
+Language tab. This is a source overlay for the pinned macOS archive.
 
 ### Font coverage
 
@@ -319,3 +322,37 @@ started at the Chapter 1 checkpoint and preserved the four existing frames.
 All runtime processes stopped and the temporary game copy was removed.
 The 22 original image hashes and the six separate Russian screenshot hashes
 matched. The full per-frame visual review remains pending.
+
+## VN Revival draft delivery
+
+VN Revival draft `stranded` (record 29) holds both Stranded 0.5.2 localization
+installers. The CLI read-back returned `SKIP` for both archives, confirming
+that the draft already has the exact uploads.
+
+| Platform | ModFiles record | Archive SHA-256 |
+| --- | --- | --- |
+| Windows x64 | 118 | `880bce01a0b8dfc384700eb5b4e4f945b440d3ff8f2ae72b46263cb14a16be8e` |
+| macOS | 119 | `2af364c1e3a7e65be9d42f05745372be1c6e229f91dc74854cca32a7fd8bbf45` |
+
+Both builds carry the same 24-locale payload. The draft also has the
+verified private source-repository reference and 67 measured Model usage
+records. The project source was pushed to the private repository's `main`
+branch. The card remains an invisible draft. Public-release integrity
+records are pending.
+
+The draft gallery contains 144 screenshots across the 24 patched locales,
+six per locale in the capture order documented above. The authenticated
+latest-draft export verified every slot against the native source hash and
+every stored WebP SHA-256 against the CLI's canonical upload package.
+The separate six-frame stock Russian set was excluded.
+
+| Draft gallery receipt | SHA-256 |
+| --- | --- |
+| Encoded package manifest | `34c7505eb5b4d2799d91e120b3ff8ad238ca88294fffa0e7b84e3ca04a0d2064` |
+| Stored slot inventory | `9ade750d3cfcef4fc329f5a79c5ef71cde17eb4a8d94c282341911a55ff1f22d` |
+| Authenticated stored original downloads | `5a8df2f406d8b6064cd4957a6e2a91782d5192f7e1587d4898a8b152cae77756` |
+
+The post-upload content audit reports complete screenshot coverage. The
+remaining content entries are the canonical glossary, two public-release
+integrity records, and a YouTube trailer. The upload used the built archives
+and existing captures. It did not run the game or either installer.
