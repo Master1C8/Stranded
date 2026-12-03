@@ -493,5 +493,31 @@ Eight earlier macOS Ren’Py smoke cases recorded a story frame and a
 settings frame with the same override that is in both archives. The
 case logs are in `.source-check/layout-1.0.2/cases/`. Windows game and
 installer GUI testing, full visual verification of the affected gallery
-frames, and any 1.0.2 upload remain pending. The VN Revival draft
-still carries the previously verified 1.0.1 delivery.
+frames, and the 1.0.2 installer upload remain pending. The latest verified
+VN Revival installer delivery is 1.0.1.
+
+## Refreshed 1.0.2 gallery
+
+The macOS Ren’Py capture bridge rendered the same six views for each of
+the 24 patched locales from the verified 1.0.2 macOS installer. All 144
+native frames are 2676×1505. The runtime confirmed the six layout overrides
+and exact locale and scene IDs. The disposable game was removed after
+capture. The source archive, extracted artwork and separate Russian
+screenshots matched their original hashes.
+
+The VN Revival CLI replaced 139 screenshots in the latest Stranded draft
+and skipped five byte-identical captures. Authenticated read-back verified
+all 144 stored WebPs against the corresponding native PNG fingerprints
+and the hosted file checksums. The six slots per locale retain their order.
+
+| Evidence | SHA-256 |
+| --- | --- |
+| Native capture | `063779734469acb2be997c8962b00049d7e167363ed020a097400c864c111eaa` |
+| Latest-draft inventory | `5fbeca93acfdb28bf65cdd188d437f7eef2cadf0fe30d1d895027e9a456e8210` |
+| Hosted download receipts | `190bb69986ee73c67c18cbbbb331711be400d65fff6daa5ab8acf79316c231ce` |
+
+The Arabic first-aid comparison reproduced left alignment of the short
+continuation in the previous gallery. The 1.0.2 frame has a shared right
+edge on both lines. The revised shared checklist reproduced that distinction
+in fresh review packets. Evidence is in `.source-check/gallery-1.0.2/`.
+Complete post-upload visual review is in progress.
