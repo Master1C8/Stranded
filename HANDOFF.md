@@ -297,3 +297,25 @@ settings capture showed an overlapping stock checkbox and was superseded
 by the Language tab. The first-aid frame passed visual inspection and the
 remaining delivered frames have runtime and file verification. Formal
 visual acceptance of the full set remains pending.
+
+## Patched screenshot set
+
+The verified macOS installer applied all 583 files to an isolated copy of
+Stranded 0.5.2. The capture ran each of the 24 patched languages and selected
+the exact `vnr_<locale>` code in the original game engine.
+
+The 144 native 2676×1505 PNGs are in `dist/screenshots/patch-24/png/`. Each
+locale follows the Russian set’s delivery order: waking up on the beach,
+first aid, the airport, the airplane cabin, the main menu, and Language
+settings. The runtime checked the loaded menus and four exact translated
+dialogue IDs per locale before saving the corresponding frames.
+
+The capture receipt is `dist/screenshots/patch-24/evidence/capture.json`
+with SHA-256
+`55acc76c833dea77403de0f5d145e63ea369f2e47a870233ec9048bdefefc4eb`.
+The same evidence directory has per-locale receipts and a native review
+manifest. The first Arabic run timed out after four captures. The resume
+started at the Chapter 1 checkpoint and preserved the four existing frames.
+All runtime processes stopped and the temporary game copy was removed.
+The 22 original image hashes and the six separate Russian screenshot hashes
+matched. The full per-frame visual review remains pending.
