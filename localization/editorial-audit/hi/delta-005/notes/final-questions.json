@@ -1,0 +1,57 @@
+{
+  "phase": "delta-004",
+  "candidateSHA256": "1827dc8b1d1d130eef216ec0893a64e92a822b223b8c32a1649b5cd6147cdf5e",
+  "notes": [
+    {
+      "id": "literal:game/checkpoints.rpy:240:22",
+      "reason": "The gallery caption is now मज़ेदार हादसा, which matches the chapter 3 narration at say:menu31_group_shenanigans_03da9c19. The same scene's checkpoint and two route labels still say सुखद संयोग in this candidate. Can the coordinator bring literal:game/checkpoints.rpy:240:22, literal:game/system.rpy:699:29 and literal:game/system.rpy:849:52 into the next review set and align the display wording to मज़ेदार हादसा while retaining the raw gallery key? All three IDs are in the closure and outside this packet's exact review set.",
+      "context": [
+        "say:menu31_group_shenanigans_03da9c19"
+      ],
+      "bindings": [
+        "literal:game/system.rpy:699:29",
+        "literal:game/system.rpy:849:52"
+      ],
+      "selectors": [
+        {
+          "field": "after",
+          "literal": "मज़ेदार हादसा"
+        }
+      ]
+    },
+    {
+      "id": "literal:game/system.rpy:699:29",
+      "reason": "The gallery caption is now मज़ेदार हादसा, which matches the chapter 3 narration at say:menu31_group_shenanigans_03da9c19. The same scene's checkpoint and two route labels still say सुखद संयोग in this candidate. Can the coordinator bring literal:game/checkpoints.rpy:240:22, literal:game/system.rpy:699:29 and literal:game/system.rpy:849:52 into the next review set and align the display wording to मज़ेदार हादसा while retaining the raw gallery key? All three IDs are in the closure and outside this packet's exact review set.",
+      "context": [
+        "say:menu31_group_shenanigans_03da9c19"
+      ],
+      "bindings": [
+        "literal:game/checkpoints.rpy:240:22",
+        "literal:game/system.rpy:849:52"
+      ],
+      "selectors": [
+        {
+          "field": "after",
+          "literal": "मज़ेदार हादसा"
+        }
+      ]
+    },
+    {
+      "id": "literal:game/system.rpy:849:52",
+      "reason": "The gallery caption is now मज़ेदार हादसा, which matches the chapter 3 narration at say:menu31_group_shenanigans_03da9c19. The same scene's checkpoint and two route labels still say सुखद संयोग in this candidate. Can the coordinator bring literal:game/checkpoints.rpy:240:22, literal:game/system.rpy:699:29 and literal:game/system.rpy:849:52 into the next review set and align the display wording to मज़ेदार हादसा while retaining the raw gallery key? All three IDs are in the closure and outside this packet's exact review set.",
+      "context": [
+        "say:menu31_group_shenanigans_03da9c19"
+      ],
+      "bindings": [
+        "literal:game/checkpoints.rpy:240:22",
+        "literal:game/system.rpy:699:29"
+      ],
+      "selectors": [
+        {
+          "field": "after",
+          "literal": "मज़ेदार हादसा"
+        }
+      ]
+    }
+  ]
+}

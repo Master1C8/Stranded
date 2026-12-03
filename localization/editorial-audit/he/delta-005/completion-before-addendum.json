@@ -1,0 +1,10 @@
+{
+  "artifactPath": "delta-005/candidate.jsonl",
+  "artifact": "0a447ce0556ac9b57b135900723740d34a270e0ac96d614eeaffd918bbc270b8",
+  "lastPhase": "delta-005",
+  "lastReviewed": 4,
+  "coverage": 7536,
+  "questions": [],
+  "pins": "69398d9850ba89c6d85cf68ef6299c82744a975630ebc1a057461c5bb36ccce7",
+  "runtime": "Read as text; no game, image, or runtime checks."
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "packet": "036",
+    "acceptedReplacement": "Pahina nang pahina ang sagot niya sa dulo, halos pabulong na lang. Saka bumalik siya sa pagbabantay ng siga. Sinikap niyang sumenyas gamit ang usok para mas mapansin sila ng helikopter.",
+    "finding": {
+      "id": "say:chapter2_helicopter_sighting_13b23fb9",
+      "reason": "The accepted wording changes to third-person sila although Hisoka narrates the rescue attempt on behalf of the group.",
+      "replacement": "Pahina nang pahina ang sagot niya sa dulo, halos pabulong na lang. Saka bumalik siya sa pagbabantay ng siga. Sinikap niyang sumenyas gamit ang usok para mas mapansin kami ng helikopter.",
+      "context": [],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": []
+    }
+  },
+  {
+    "packet": "054",
+    "acceptedReplacement": "Napahiyaw ako nang matinag sa tulak. Nasuray ako paharap bago nakabawi. Mukhang isa lang bagay na walang galaw ang nasa ilang metro sa harap ko.",
+    "finding": {
+      "id": "say:menu312_follow_94d08ef8",
+      "reason": "The accepted wording is missing the linker on isang. Preserve uncertainty about the thing ahead.",
+      "replacement": "Napahiyaw ako nang matinag sa tulak. Nasuray ako paharap bago nakabawi. Ilang metro sa harap ko, may kung anong hindi gumagalaw.",
+      "context": [
+        "say:menu312_follow_83352746",
+        "say:menu312_follow_a812311a"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": []
+    }
+  },
+  {
+    "packet": "059",
+    "acceptedReplacement": "“May tao ba sa—”",
+    "finding": {
+      "id": "say:menu312_merge_42423c9e",
+      "reason": "The source deliberately says something. Tao in the accepted proposal preidentifies the kind of presence Owen is about to discover.",
+      "replacement": "“May kung ano bang—”",
+      "context": [
+        "say:menu312_merge_7c0d5e4e",
+        "say:menu312_merge_dc34d1ee"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": []
+    }
+  },
+  {
+    "packet": "065",
+    "acceptedReplacement": "“Gano’n pala… Gusto ko lang makita ’yong bagong lugar kasi hindi ko pa nasisilayan mismo kahapon. Kaya…”",
+    "finding": {
+      "id": "say:chapter4_beru_start_22d77d2f",
+      "reason": "The accepted wording uses an awkward tense with kahapon. Hisoka explicitly says he did not see the new site for himself the day before.",
+      "replacement": "“Gano’n pala… Gusto ko lang makita ’yong bagong lugar kasi hindi ko nakita sa sarili kong mga mata kahapon. Kaya…”",
+      "context": [
+        "say:chapter4_beru_start_397803c6"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": []
+    }
+  },
+  {
+    "packet": "074",
+    "acceptedReplacement": "At heto ako, nagpapasalamat at nakahinga nang maluwag, hindi namamalayang napilitan ko palang gawin iyon ang mabait na si Beru. Nagmalasakit siya sa akin habang sarili ko lang ang iniisip ko.",
+    "finding": {
+      "id": "say:chapter4_beru_rabbit_merge_7d2bee33",
+      "reason": "The accepted proposal puts the explicit object in the wrong position after gawin. Hisoka recognizes that he unwittingly pushed Beru to take on the work.",
+      "replacement": "At heto ako, nagpapasalamat at nakahinga nang maluwag, hindi namamalayang naitulak ko pala ang mabait na si Beru na akuin ang gawaing iyon. Nagmalasakit siya sa akin habang sarili ko lang ang iniisip ko.",
+      "context": [
+        "say:chapter4_beru_rabbit_merge_71545a8b",
+        "say:chapter4_beru_rabbit_merge_00ccdd8e"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": []
+    }
+  }
+]

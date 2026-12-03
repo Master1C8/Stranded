@@ -1,0 +1,27 @@
+{
+  "phase": "delta-001",
+  "candidateSHA256": "ccb7b18db6817e5921dec3c644fa613eb9263e2bc9aec6bc97a32ca42950c5f7",
+  "notes": [
+    {
+      "packet": "001",
+      "id": "say:chapter1_d0fb99a6",
+      "action": "replace_proposal",
+      "reason": "The receipt’s wording sounds like a duty to provide only a little help. Lucy is modestly saying this is the least she can do.",
+      "replacement": "“H-Hakuna shida.{w=0.5} Angalau naweza kusaidia kwa hilo.”"
+    },
+    {
+      "packet": "002",
+      "id": "say:chapter1_first_meeting_514d3143",
+      "action": "replace_proposal",
+      "reason": "The receipt identifies the farewell’s rhyme but its proposal does not carry it through. Hatukujuana and sana restore the echo while retaining the anonymous address.",
+      "replacement": "\"Ingawa hatukujuana, tutawakumbuka sana. Pumzikeni kwa amani, enyi ndugu ambao hatukuyajua majina yenu.\""
+    },
+    {
+      "packet": "040",
+      "id": "say:chapter5_free_time_owen_342241d1",
+      "action": "withdraw_proposal",
+      "reason": "The immediately following exchange in packet 041 specifies that Owen took off his shirt and treats being naked as a separate possibility. The pinned candidate’s shirtless wording preserves the scene."
+    }
+  ],
+  "receiptNote": "In packet 052, the phrase ‘{{style text’ is a note typo. The preserved technical text at issue there is the Ren’Py bracket escaping and wait/emphasis tag order."
+}

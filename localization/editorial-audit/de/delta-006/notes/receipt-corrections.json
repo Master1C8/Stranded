@@ -1,0 +1,43 @@
+{
+  "phase": "full",
+  "locale": "de",
+  "artifact": "36313d292b61bc4cffb4ad4ccfeaf1eda808851490f157c10f3244fb9b29d6e1",
+  "notes": [
+    {
+      "packet": "027",
+      "id": "say:menu4_Beru_9c5a8915",
+      "action": "retain baseline",
+      "reason": "Schaffen can take Kokosnüsse zu sammeln as its infinitive complement across the two interrupted lines. The proposed change does not fix an objective error."
+    },
+    {
+      "packet": "029",
+      "id": "say:menu4_Beru_4b6dc0c9",
+      "reason": "The first proposal is still ambiguous as a command to get moving. The coconut must come loose.",
+      "replacement": "„Komm schon!!! Lös! Dich! Endlich!!!“"
+    },
+    {
+      "packet": "029",
+      "id": "say:menu4_Beru_60b5df08",
+      "reason": "Remove the added detail that Beru would land on Hisoka’s head.",
+      "replacement": "„Und dich klettern lassen? Wenn ich dich auffange und du auf mir landest, bin ich platt wie ein Pfannkuchen.“"
+    },
+    {
+      "packet": "041",
+      "id": "say:chapter3_56d065d3",
+      "reason": "The first proposal uses the wrong auxiliary for verwesen. Keep the process ongoing in the description.",
+      "replacement": "Übrig waren nur noch die Mulden, die die verwesenden Leichen im Boden hinterlassen hatten."
+    },
+    {
+      "packet": "048",
+      "id": "say:menu31_group_shenanigans_c2c73a1a",
+      "reason": "The baseline repeats the same inclusive admonition and is valid. The proposed register change is stylistic and turns the first inclusive clause into a second-person command.",
+      "action": "retain baseline"
+    },
+    {
+      "packet": "058",
+      "id": "say:menu312_camp_dff52b57",
+      "reason": "Use an idiomatic main clause to repair the draft’s grammar.",
+      "replacement": "Mir wurde irgendwie ganz warm ums Herz, weil er sich Sorgen um mich machte und das sogar aussprach."
+    }
+  ]
+}

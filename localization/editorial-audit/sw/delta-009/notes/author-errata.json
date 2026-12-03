@@ -1,0 +1,205 @@
+{
+  "locale": "sw",
+  "phase": "full",
+  "artifact": "3e2e03a443403608af391dc40338340a349e31dd011cc3fb473aa7a7fab1056a",
+  "pins": "69398d9850ba89c6d85cf68ef6299c82744a975630ebc1a057461c5bb36ccce7",
+  "review": "These findings supersede the specified proposals for candidate assembly. For a withdrawal retain the pinned baseline text. Coverage comes from the accepted packet receipts.",
+  "findings": [
+    {
+      "packet": "022",
+      "id": "say:menu4_Kim1_end_cbeb5689",
+      "reason": "Give each berry its own skin so the possessive cannot refer to Kim.",
+      "replacement": "Aliniuliza akitazama beri zilizokuwa viganjani mwake, akizizungusha huku ganda la kila beri likimeremeta juani.",
+      "context": [
+        "say:menu4_Kim1_end_c5f474c2",
+        "say:menu4_Kim1_end_925cdf0a",
+        "say:menu4_Kim1_end_c2801dd4"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "023",
+      "id": "say:menu4_Kim2_stop_c0326d57",
+      "reason": "In this context, sikuamini can be the present negative with a second-person object. Retain the original contextually valid wording.",
+      "replacement": "“Si kwamba sikuamini, ni kwamba tu…” ",
+      "context": [
+        "say:menu4_Kim2_stop_ae4c4114",
+        "say:menu4_Kim2_stop_ef0ebf3c",
+        "say:menu4_Kim2_stop_312229cd"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "withdraw"
+    },
+    {
+      "packet": "029",
+      "id": "say:menu4_Beru_b586732b",
+      "reason": "The immediate object of Hisoka's frustration is the single coconut he tries to pick.",
+      "replacement": "Ninalifokea tunda lile lisilo na uhai lililo mbele yangu, kisha ninanyoosha mkono kulivuta. Cha kushangaza, haikuwa rahisi kama nilivyodhani. Nazi ilikataa kuchomoka kwenye kikonyo chake.",
+      "context": [
+        "say:menu4_Beru_4b6dc0c9",
+        "say:menu4_Beru_7f102ad0",
+        "say:menu4_Beru_b66aabb4"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "045",
+      "id": "choice:game/chapter3.rpy:1239:2",
+      "reason": "Mkimbize can mean making Terry run. Retain Mkimbilie Terry, which also matches the checkpoint and corrected route hints in packet 139.",
+      "replacement": "Mkimbilie Terry",
+      "context": [
+        "say:chapter3_152a15f7",
+        "say:chapter3_8b928bf9",
+        "say:chapter3_884441d2",
+        "say:chapter3_572709aa"
+      ],
+      "bindings": [
+        "choice:game/chapter3.rpy:1239:1"
+      ],
+      "selectors": [],
+      "invalidates": [],
+      "action": "withdraw"
+    },
+    {
+      "packet": "061",
+      "id": "say:menu32_kim_35e006cf",
+      "reason": "Ukikoroga gives the sand the action of stirring. The sound is the scuff of sand under their feet.",
+      "replacement": "Nilimfuata Kim kwa karibu alipotembea mbali na kambi. Hewa ya usiku ilikuwa baridi, na tulisikia mawimbi yakipiga ufukoni taratibu na mkwaruzo wa mchanga chini ya nyayo zetu.",
+      "context": [
+        "say:menu32_kim_37269e80",
+        "say:menu32_kim_217de00e"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "064",
+      "id": "say:chapter4_e61e9202",
+      "reason": "Correct the spelling of aliojitengenezea.",
+      "replacement": "Alipaza sauti huku akisimama na kuchomeka ardhini kwa nguvu upande wa mpini wa mkuki aliojitengenezea.",
+      "context": [
+        "say:chapter4_5cc38bb8",
+        "say:chapter4_a2e198e8",
+        "say:chapter4_fb2bbe5d",
+        "say:chapter4_3744bd7a",
+        "say:chapter4_a2036804"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "090",
+      "id": "say:chapter5_waking_up_9569854b",
+      "reason": "Kuliamkia can suggest waking to meet the nightmare. Hisoka wants the nightmare to end upon waking.",
+      "replacement": "“(Kwa nini haya yasiwe jinamizi tu ambalo lingeisha nikiamka…)”",
+      "context": [
+        "say:chapter5_waking_up_cafedbec",
+        "say:chapter5_waking_up_cf1947c3"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "098",
+      "id": "say:chapter5_missing_sparks_3d583309",
+      "reason": "The source describes Beru's warmth and brightness without saying what his smile normally does to Hisoka.",
+      "replacement": "Tabasamu lake la kawaida, changamfu na lenye upole, lilitoweka kabisa, kana kwamba alibaki ganda tupu.",
+      "context": [
+        "say:chapter5_missing_sparks_8ed9fba9",
+        "say:chapter5_missing_sparks_d2bbf1f5",
+        "say:chapter5_missing_sparks_cd318e28"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "100",
+      "id": "say:chapter5_into_the_woods_b3fa5275",
+      "reason": "Beru repeatedly refuses assistance that is offered, before it has been given.",
+      "replacement": "Aliendelea kutembea kwa ukaidi licha ya jeraha la mguu wake, akikataa kila mara mtu alipojitolea kumsaidia.",
+      "context": [
+        "say:chapter5_into_the_woods_23f9057f",
+        "say:chapter5_into_the_woods_7ad0167f",
+        "say:chapter5_into_the_woods_fc165655",
+        "say:chapter5_into_the_woods_c8f732a0",
+        "say:chapter5_into_the_woods_95ae4aad"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "106",
+      "id": "say:chapter5_free_time_owen_d5bc4925",
+      "reason": "The clear water reveals the riverbed. Kitanda is a literal use of the English bed metaphor.",
+      "replacement": "Maji yalikuwa safi sana kiasi kwamba niliweza kuona chini kabisa ya mto huo wenye kina kifupi. Sehemu za kina kifupi zilijaa uhai, makundi ya samaki yakiogelea.",
+      "context": [
+        "say:chapter5_free_time_owen_342241d1",
+        "say:chapter5_free_time_owen_e100b1c1"
+      ],
+      "bindings": [],
+      "selectors": [],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "110",
+      "id": "say:chapter5_lucy_present_c6132f98",
+      "reason": "Ask after the feeling of missing home using an idiomatic phrase and maintain Lucy's hesitation.",
+      "replacement": "“Aah, una hamu ya kuwa nyumbani?”",
+      "context": [
+        "say:chapter5_lucy_present_3004f9a9",
+        "say:chapter5_lucy_present_165acca5"
+      ],
+      "bindings": [],
+      "selectors": [
+        {
+          "field": "source",
+          "literal": "do you miss your home"
+        }
+      ],
+      "invalidates": [],
+      "action": "replace"
+    },
+    {
+      "packet": "140",
+      "id": "literal:game/system.rpy:956:225",
+      "reason": "Express the unsuccessful rescue as a condition instead of ordering the player to fail.",
+      "replacement": "Ikiwa hukufanikiwa kumwokoa Beru katika Sura ya 4.",
+      "context": [
+        "literal:game/system.rpy:955:61",
+        "literal:game/system.rpy:955:223",
+        "literal:game/system.rpy:956:61"
+      ],
+      "bindings": [
+        "choice:game/chapter4.rpy:2437:1",
+        "literal:game/checkpoints.rpy:384:22"
+      ],
+      "selectors": [
+        {
+          "field": "source",
+          "literal": "Fail to save Beru in Chapter 4"
+        }
+      ],
+      "invalidates": [],
+      "action": "replace"
+    }
+  ]
+}

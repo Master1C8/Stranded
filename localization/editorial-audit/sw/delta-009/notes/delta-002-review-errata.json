@@ -1,0 +1,26 @@
+{
+  "phase": "delta-002",
+  "candidateSHA256": "cc8d6288afa943cad6333cc098aa8326e7699121803c42c064c55fe703e4643c",
+  "notes": [
+    {
+      "packet": "002",
+      "id": "say:menu31_terry_c7ef9094",
+      "action": "withdraw_proposal",
+      "reason": "The candidate describes pooled blood and thus retains the bruise. Mchubuko can be read as a scrape, which would introduce a different injury."
+    },
+    {
+      "packet": "002",
+      "id": "say:chapter4_a2036804",
+      "action": "withdraw_proposal",
+      "reason": "Mkuki correctly takes the demonstrative huu. The preceding lines establish the spear, and Beru’s RPG-style comparison is intelligible in the pinned candidate."
+    },
+    {
+      "packet": "003",
+      "id": "say:chapter4_beru_start_b6b96ed8",
+      "action": "replace_proposal",
+      "reason": "Use a grammatical predicate for the overglorified title. Preserve that Beru streams largely for personal enjoyment and likes interacting with new people.",
+      "replacement": "“Yaani, ukisikia streamer, unaweza kudhani ni cheo kikubwa sana, ilhali mimi nafanya hivyo hasa kwa kujifurahisha! Isitoshe, inapendeza kufahamiana na watu wapya.”"
+    }
+  ],
+  "receiptNote": "The innuendo finding for say:menu2_end_dc0ed23c in packet 001 depends on Owen’s preceding line, say:menu2_end_a80190ad. Review the two lines together. Owen’s candidate wording also explicitly names sex where the English lets the joke imply it."
+}

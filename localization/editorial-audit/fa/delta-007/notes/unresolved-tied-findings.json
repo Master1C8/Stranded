@@ -1,0 +1,36 @@
+{
+  "phase": "delta-006",
+  "candidateSHA256": "71a874775bd5069c24abd1fc6a2bf9a5b842be622e20c5fb823571ff26d2dcee",
+  "notes": [
+    {
+      "id": "literal:game/Image.rpy:516:20",
+      "reason": "The earlier Gone question is resolved by the script. Can the coordinator attach the resulting correction to the earlier accepted rows literal:game/Image.rpy:516:20, literal:game/Image.rpy:731:20 and literal:game/Image.rpy:932:20? Proposed replacement for all three display labels is «غیب‌شده». Those IDs are outside packet 012’s finding set.",
+      "context": [],
+      "bindings": [
+        "literal:game/Image.rpy:731:20",
+        "literal:game/Image.rpy:932:20"
+      ],
+      "selectors": []
+    },
+    {
+      "id": "literal:game/Image.rpy:731:20",
+      "reason": "The earlier Gone question is resolved by the script. Can the coordinator attach the resulting correction to the earlier accepted rows literal:game/Image.rpy:516:20, literal:game/Image.rpy:731:20 and literal:game/Image.rpy:932:20? Proposed replacement for all three display labels is «غیب‌شده». Those IDs are outside packet 012’s finding set.",
+      "context": [],
+      "bindings": [
+        "literal:game/Image.rpy:516:20",
+        "literal:game/Image.rpy:932:20"
+      ],
+      "selectors": []
+    },
+    {
+      "id": "literal:game/Image.rpy:932:20",
+      "reason": "The earlier Gone question is resolved by the script. Can the coordinator attach the resulting correction to the earlier accepted rows literal:game/Image.rpy:516:20, literal:game/Image.rpy:731:20 and literal:game/Image.rpy:932:20? Proposed replacement for all three display labels is «غیب‌شده». Those IDs are outside packet 012’s finding set.",
+      "context": [],
+      "bindings": [
+        "literal:game/Image.rpy:516:20",
+        "literal:game/Image.rpy:731:20"
+      ],
+      "selectors": []
+    }
+  ]
+}

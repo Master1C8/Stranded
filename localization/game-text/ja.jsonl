@@ -300,7 +300,7 @@
 {"id": "say:chapter1_41c99435", "text": "「分かった！　僕もすぐそっちに行くよ！」"}
 {"id": "say:chapter1_952bf0d3", "text": "ウサギは軽く頭を下げ、遠慮がちに微笑んでから、視界の外へと去っていった。"}
 {"id": "say:chapter1_b1766f8d", "text": "なんとか立ち上がろうとしたけど、体を支えきれなかった。{w=0.5} かすれた咳が出る。息は荒く……{w=0.5} 体中にずきずきと痛みが走った。"}
-{"id": "say:chapter1_8e87fbf7", "text": "「あまり動かないで。少し休んで、起きるなら僕に手伝わせて」"}
+{"id": "say:chapter1_8e87fbf7", "text": "「あまり動かないで。少し休んで。体を起こすのは僕が手伝うよ」"}
 {"id": "say:chapter1_3bd76c50", "text": "ゆっくり体を起こしてもらい、木にもたれかかるようにして座った。"}
 {"id": "say:chapter1_b5ccd390", "text": "「ここがどこだか分かる？」"}
 {"id": "say:chapter1_f0432af0", "text": "「僕にも分からない。{w=0.5} でも、周りを見る限り、人が住めるような場所には見えないね」"}
@@ -322,7 +322,7 @@
 {"id": "say:chapter1_bcf75c14", "text": "肉の塊のような内臓が山をなし、日の光を受けてぬらぬらと光っている。目の届く限り、真っ赤な血の染みや筋が見えた……"}
 {"id": "say:chapter1_50f538f7", "text": "波打ち際には、惨事の記念品とでもいうように破片が散らばっていた。機械油の強烈な悪臭が辺りに立ち込めていた。"}
 {"id": "say:chapter1_d3278919", "text": "悲しみと嫌悪が一気にこみ上げ、思わずむごたらしい光景から目をそらした。その先には背の高いココヤシや竹が列をなす、緑豊かな密林が広がっていた。"}
-{"id": "say:chapter1_f443b550", "text": "景色が突然変わったことに驚き、見慣れない草木の取り合わせを見つめているだけで、頭がくらくらした。"}
+{"id": "say:chapter1_f443b550", "text": "景色ががらりと変わって驚いた。見慣れない草木が入り混じる光景をただ見つめているだけで、戸惑いを覚えた。"}
 {"id": "say:chapter1_b68e1a3d", "text": "さまざまな色が入り交じっていた。今回の旅でこんな景色を見るとは思ってもいなかった……それでも、さっきの惨状に比べたら天国のようだった。"}
 {"id": "say:chapter1_474564dc", "text": "あれほどの光景を見ても、まだ現実を受け入れられなかった……でも、これはまぎれもない現実で、自分はそのただ中にいる。少なくとも、一人じゃない。"}
 {"id": "say:chapter1_4a130119", "text": "あのハスキーやウサギみたいに、ほかにも人がいる……"}
@@ -349,7 +349,7 @@
 {"id": "say:nameselect_dacff93e", "text": "べ、ベルがもう一人？　困ったな……名前がそっくりじゃ、どっちのハイスコアか分かんないよ！　べ、ベル2.0とかエッグベネディクトって呼んでいい？"}
 {"id": "say:nameselect_c40a36c1", "text": "あ、あの……ご、ごめんなさい。でも、そ、それは私の名前で……取らないでください……"}
 {"id": "say:nameselect_82da001f", "text": "あらあら～。俺の名前がそんなに気に入って、自分の名前にしちゃったの？　光栄だけど、イケてるオーウェンは一人だけ。それは俺さ、あはは！"}
-{"id": "say:nameselect_9bf69ea5", "text": "まさか人の名前を騙るとはな。訴えてやるぞ、クソが！"}
+{"id": "say:nameselect_9bf69ea5", "text": "なりすましは重大な問題だ。訴えてやるからな、クソが！"}
 {"id": "say:nameselect_7284b22b", "text": "「ああ、ごめん。名前は[povname]だよ」"}
 {"id": "say:nameselect_d45e3547", "text": "「よろしく、[povname]！　仲良くやっていけるといいね」"}
 {"id": "say:nameselect_3350709c", "text": "キムは満面の笑みを浮かべた。その表情は、波紋ひとつない静かな池のように、落ち着き払っていた。"}
@@ -363,7 +363,7 @@
 {"id": "say:nameselect_081bfd45", "text": "「こんな状況でも？」"}
 {"id": "say:nameselect_a69139b2", "text": "「まあ、{w=0.5} こんなことが自分の身に起こるなんて、僕だって思ってなかったよ」"}
 {"id": "say:nameselect_382ee07d", "text": "「……{w=0.5} それで……{w=0.5} 今のところ、生き残った人は何人いるの？」"}
-{"id": "say:nameselect_a8be20d4", "text": "「残念だけど、あまり多くない……{w=0.5} 惨状は見ただろうけど、犠牲になった人のほうがずっと多い……」"}
+{"id": "say:nameselect_a8be20d4", "text": "「残念だけど、あまり多くない……{w=0.5} 惨状は見ただろうけど、死傷者はあまりにも多い……」"}
 {"id": "say:nameselect_bf0924c4", "text": "「クソッ……」"}
 {"id": "say:nameselect_906fe370", "text": "「……」"}
 {"id": "say:nameselect_7f389ccc", "text": "何と言っていいか分からず、動揺したままキムの隣を歩いた。ほどなくして、人が集まっているところに近づいた。{w=0.5} 何か話し合っているようだった。"}
@@ -392,11 +392,11 @@
 {"id": "say:chapter1_first_meeting_618f3acf", "text": "「ね、ねえ、大丈夫だよ。落ち着いて。きっと何かできるって。方法を見つけよう」"}
 {"id": "say:chapter1_first_meeting_86e25354", "text": "「そ、そうだよ。みんなで乗り切って帰ろう……一人残らずな」"}
 {"id": "say:chapter1_first_meeting_08d89341", "text": "「わ、分かってます……ごめんなさい……」"}
-{"id": "say:chapter1_first_meeting_f89cd57c", "text": "「聞いてほしいんだ……その前に、助からなかった人たちに祈りを捧げたい」"}
+{"id": "say:chapter1_first_meeting_f89cd57c", "text": "「みんな、聞いてほしい……何よりも先に、助からなかった人たちに弔いの言葉を捧げたい」"}
 {"id": "say:chapter1_first_meeting_b035e3bf", "text": "そう言いながらみんなを見ると、どの顔も沈んでいた。キツネは相変わらず険しい顔をしていたが、何も言わなかった。"}
-{"id": "say:chapter1_first_meeting_ac373641", "text": "「加わりたくない人がいれば、今のうちに離れてくれ」"}
+{"id": "say:chapter1_first_meeting_ac373641", "text": "「加わりたくない人は、今のうちに遠慮なく抜けていい」"}
 {"id": "say:chapter1_first_meeting_80c63728", "text": "キツネ以外は全員、弔いのために頭を垂れた。キツネも、うんざりしたように息を吐いてから、みんなにならった。すぐに、亡くなった人たちに短い別れの言葉を捧げた。"}
-{"id": "say:chapter1_first_meeting_514d3143", "text": "「名も知らぬままでも、あなたたちを忘れはしません。名も知らぬ兄弟姉妹よ、どうか安らかにお眠りください」"}
+{"id": "say:chapter1_first_meeting_514d3143", "text": "「見知らぬ者同士でも、あなたたちのことは忘れません。名も知らぬ兄弟姉妹よ、どうか安らかにお眠りください」"}
 {"id": "say:chapter1_first_meeting_1e96f0ba", "text": "弔いの言葉のあと、しばらく気まずい沈黙が続いた。それでも、必要に迫られてハスキーが口を開いた。"}
 {"id": "say:chapter1_first_meeting_22ec7235", "text": "「みんなで、もっと島の奥へ行こう……墜落現場から離れるんだ。遺体を埋める時間はないし、{w=1.0} 僕も……{w=0.5} 今はその気になれるか分からない……」"}
 {"id": "say:chapter1_first_meeting_4bf54c27", "text": "浜辺の惨状をなるべく口にしないように、言葉を選んでいた。ほかのみんなは、そろってゆっくりうなずくばかりだった。"}
@@ -411,19 +411,19 @@
 {"id": "say:chapter1_first_meeting_4fbc417b", "text": "なぜか、木のてっぺんにいる姿がやけに鮮明に思い浮かぶ。カワウソって、いつからサルになったんだ？"}
 {"id": "say:chapter1_first_meeting_cf4d5435", "text": "……うーん{w=0.5}……{w=0.5}……{w=0.5}サルか……"}
 {"id": "say:chapter1_first_meeting_303552a7", "text": "「おまけに、携帯は圏外だ」"}
-{"id": "say:chapter1_first_meeting_a7f7c798", "text": "「アンテナがクソ一本も立ちゃしねえ！！！」"}
+{"id": "say:chapter1_first_meeting_a7f7c798", "text": "「アンテナ一本すら立ってねえぞ、クソッ！！！」"}
 {"id": "say:chapter1_first_meeting_f3589ad0", "text": "「じゃあ、本当に外の世界から孤立したんだ……」"}
 {"id": "say:chapter1_first_meeting_2ef42b4b", "text": "「……」"}
 {"id": "say:chapter1_first_meeting_240c623a", "text": "「とにかく、まずは生き延びることだ。いずれ捜索が来るはずだけど、{w=0.5} それまでは何から始めるべきだと思う？　[pov]、{w=0.5} 何か思いつくかい？」"}
 {"id": "choice:game/chapter1.rpy:438:1", "text": "「分からない」"}
 {"id": "say:chapter1_first_meeting_b0c6c008", "text": "「分からない……まだ……何がなんだか……」"}
-{"id": "say:chapter1_first_meeting_1cc71415", "text": "「まあ、{w=0.5} そう自分を責めんなよ。みんな同じ船に乗ってるんだからさ」"}
+{"id": "say:chapter1_first_meeting_1cc71415", "text": "「まあ、{w=0.5} そう自分を責めんなよ。ここじゃみんな、同じ船に乗り合わせてるんだからさ」"}
 {"id": "say:chapter1_first_meeting_a1cda268", "text": "「えっ、待って！　いつから船に乗ってたの！？」"}
 {"id": "say:chapter1_first_meeting_ea8bf3b1", "text": "「ええと……」"}
 {"id": "say:chapter1_first_meeting_e9f49e0c", "text": "{i}＊うめく＊{/i}{w=0.5} 「このバカどもといたら、ぜってえ死ぬな……」"}
 {"id": "choice:game/chapter1.rpy:438:2", "text": "飛行機から物資を回収する？"}
 {"id": "say:chapter1_first_meeting_eb52cd27", "text": "「波で物資が流される前に……飛行機から使えるものを集めたらどうかな」"}
-{"id": "say:cant_decide_6c0f89c1", "text": "「それで、誰か？」"}
+{"id": "say:cant_decide_6c0f89c1", "text": "「それで、誰か案はあるかい？」"}
 {"id": "say:cant_decide_e6443308", "text": "「ひ、{w=0.5} 飛行機から使えそうなものを回収したほうがいいんじゃないでしょうか？　そ、{w=0.5} その……{w=0.5} 波にさらわれる前に」"}
 {"id": "say:menu1_end_56b7d6c1", "text": "「それはいい考えだ！　手分けして、流される前に拾えるものを拾おう。終わったらここに集まっ――」{w=1}{nw}"}
 {"id": "say:menu1_end_5021367b", "text": "「俺は行かねえ」"}
@@ -481,14 +481,14 @@
 {"id": "say:checkpoint_story_prologue_campfire_intro_b39c526e", "text": "静かな夜に薪がはぜる音が響き、煙と灰が舞い上がった。"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_f946aceb", "text": "ほどなくして、ウサギが沈黙を破った。"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_4ee06c52", "text": "「あの……{w=0.5} た、たき火を作ってくれて、ありがとうございます……」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_6bbcde18", "text": "「お前らがあの飛行機の残骸で時間を無駄にしてなきゃいいけどな」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_6bbcde18", "text": "「飛行機の残骸をあさって時間を無駄にしただけじゃなきゃいいけどな」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_eff293a3", "text": "「あはは、いくつか使えるものは見つかったよ……」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_e22b1b64", "text": "「隣に座ってもいいかな？」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_4ac3f96c", "text": "{i}＊肩をすくめる＊{/i}{w=0.5} 「勝手にしろ」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_a7e9514d", "text": "みんな火を囲んで座り、少しずつ体が温まっていった。"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_14686070", "text": "「ああ～、あったかいってこんなに気持ちいいんだ！」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_14686070", "text": "「ああ～、あったかいっていいね。やっとほっとするよ！」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_968c2daa", "text": "「さっき、一晩中俺たちをあっためてやるって豪語してなかったか？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_d7d12efe", "text": "「まあね……{w=0.5} でも、火のあったかさには、かないませぇぇん～」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_d7d12efe", "text": "「まあね……{w=0.5} でも、このあったかさには何も勝てないよ。火ぃぃぃ～」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_f96c9ab5", "text": "ときどき、ばかばかしいおどけ方に思わず笑ってしまう。長くてきつい一日のあとには、ちょうどいい。"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_6a2d718d", "text": "みんな等間隔で火を囲んで座った。海に入ったせいで濡れた体を乾かそうとしている者もいた……"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_e9080143", "text": "一方、キツネは岩にもたれてくつろいでいた。{w=0.5} 空を見上げ、退屈そうに鼻先からため息を漏らした。"}
@@ -530,9 +530,9 @@
 {"id": "say:checkpoint_story_prologue_campfire_intro_0af5f411", "text": "「みんな、俺のことはオーウェンって呼んでくれ！」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_3b746cb4", "text": "「物心ついたときから親父の釣具屋を手伝ってる。だから海の魚を捕まえることなら、ちょっとは知ってるぜ」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_ddaa449d", "text": "「おお～、じゃあ、{w=0.5} 『海には魚がいくらでもいる』ってやつ？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_9d3df9fb", "text": "「それ、たぶん別の意味の魚だよ」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_9d3df9fb", "text": "「それ、恋愛のたとえに出てくる魚のことじゃないかな」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_fd0f5dae", "text": "「？？？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_e84cd2b1", "text": "オーウェンは、人生で一番のスピーチをやり遂げたとでもいうように胸を張った。{w=0.5} 満足そうだった。その顔を見ていたら、なぜかやる気が湧いてきた。"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_e84cd2b1", "text": "オーウェンは、人生で一番のスピーチをやり遂げたとでもいうように胸を張った。{w=0.5} 満足そうだった。その顔を見ていたら、なぜか決意がみなぎった。"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_444b2877", "text": "「じゃあ、食べる魚を捕るときは頼りにしてるよ！」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_db1c8bce", "text": "「任せとけ！{w=0.5} それと、次はお前の番だぞ」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_12fbfe5c", "text": "「あっ、じゃあ次は自分か。名前は[pov]で、それから……」"}
@@ -555,10 +555,10 @@
 {"id": "say:checkpoint_story_prologue_campfire_intro_d433b6bc_1", "text": "「チッ」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_776fcc85", "text": "オーウェンはキツネを見てニヤッと笑い、右手を左頬に添えた。手のひらを外に向け、もう片方の手でこっちを指さす。"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_f7eae760", "text": "「ここまでされちゃ断れないだろ？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_0285f46f", "text": "「そうだよ。こんな見るに忍びない頼みを断ったら失礼だろ？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_f66f9a71", "text": "「だよな！？　実に見るに忍びない！」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_20c42e5a", "text": "「み、見るに忍びないってどういう意味だよ？」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_c025a042", "text": "「そうそう、もう見てらんないよね！」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_0285f46f", "text": "「そうだよ。こんな哀れな頼みまで断ったら、失礼だろ？」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_f66f9a71", "text": "「だよな！？　実に哀れだ！」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_20c42e5a", "text": "「あ、哀れな頼みってどういう意味だよ？」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_c025a042", "text": "「そうそう、もう情けなさすぎるもんね！」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_72145d0b", "text": "「み、みんな……{w=0.5} 泣くよ？」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_9a6078fb", "text": "＊冷ややかな目を向ける＊"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_cbf4743f", "text": "「ルーシー……その沈黙が、みんなの言葉より痛いんだけど」"}
@@ -585,7 +585,7 @@
 {"id": "say:checkpoint_story_prologue_campfire_intro_94fc674e", "text": "「駄々こねて、気が済んだかよ？」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_a05dad56", "text": "「……」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_cf55ea84", "text": "「それで終わりか？{w=0.5} だったらよく聞け、ガキ。クソみてえな意見を求めた覚えも、『講評』を頼んだ覚えもねえ。このクソ島で俺に指図できると思うな。お前も、ほかの誰もだ」"}
-{"id": "say:checkpoint_story_prologue_campfire_intro_6a1245ec", "text": "「はい、二人ともそこまで。今は言い争いをしてる場合じゃないし、ここはその場でもない」"}
+{"id": "say:checkpoint_story_prologue_campfire_intro_6a1245ec", "text": "「はい、二人ともそこまで。こんなところで言い争ってる場合じゃないだろ」"}
 {"id": "say:checkpoint_story_prologue_campfire_intro_f3581fd9", "text": "「チッ……どうでもいい……」"}
 {"id": "literal:game/chapter1.rpy:1074:56", "text": "「テリー」の項目が解放されました！"}
 {"id": "say:menu2_end_4357496b", "text": "「名前はテリーだ。それだけ知ってりゃいい」"}
@@ -600,7 +600,7 @@
 {"id": "say:menu2_end_fbe6f3db", "text": "{i}＊グルルル＊{/i}"}
 {"id": "say:menu2_end_7a550a90", "text": "凶暴な獣でもいるのか、すぐそばで大きなうなり声がした。不意を突かれ、一気に身構えた。"}
 {"id": "say:menu2_end_445b9a4c", "text": "何の音かはともかく、確実にみんなの注意を引いたようだ。"}
-{"id": "say:menu2_end_ea1f71e9", "text": "「何の音だ、今の？」"}
+{"id": "say:menu2_end_ea1f71e9", "text": "「クソッ、今のは何の音だ！？」"}
 {"id": "say:menu2_end_cd309eee", "text": "「け、獣です！{w=0.5} 獣ですよ！{w=0.5} ほ、ほかに何だっていうんですか！？{w=0.5} みんな死んじゃう！！！」"}
 {"id": "say:menu2_end_733f96ac", "text": "「静かにしろ、バカ！」"}
 {"id": "say:menu2_end_bdd0278a", "text": "「ご、ごめんなさい」"}
@@ -629,8 +629,8 @@
 {"id": "say:menu2_end_212cd991", "text": "「うーん……この飛行機に缶詰が積んであったって、変だと思わない？」"}
 {"id": "say:menu2_end_7bbd1548", "text": "地面に並んだ缶詰を探りながら、そう声を上げた。"}
 {"id": "say:menu2_end_d75eaaec", "text": "「言われてみれば、たしかに……よく気がついたね、[pov]！」"}
-{"id": "say:menu2_end_90836b45", "text": "不意に頭に手が置かれ、優しく何度か撫でられた。"}
-{"id": "say:menu2_end_d8f0c6e8", "text": "{i}＊なでなで＊{/i}"}
+{"id": "say:menu2_end_90836b45", "text": "キムは不意に頭に手を置くと、優しく何度かぽんぽんとたたいた。"}
+{"id": "say:menu2_end_d8f0c6e8", "text": "{i}＊ぽん、ぽん＊{/i}"}
 {"id": "say:menu2_end_c333b5c2", "text": "頬が熱くなった。褒められて、なんて答えればいいか言葉を探した。"}
 {"id": "say:menu2_end_99ef3167", "text": "「あ、当たり前のことを……言っただけだよ」"}
 {"id": "say:menu2_end_dd036c20", "text": "「へへっ。まあ、どんな理由にせよ、食べ物があることを喜ぼうよ」"}
@@ -657,7 +657,7 @@
 {"id": "say:menu2_end_f8d72ca3", "text": "「僕？」"}
 {"id": "say:menu2_end_924823c1", "text": "どこに行ってたんだよ、ちくしょう！"}
 {"id": "say:menu2_end_4f14741d", "text": "「[pov]に聞いてるんだ。{w=0.5} あんたはよそで好きにしてろ」"}
-{"id": "say:menu2_end_416f527d", "text": "「ええっ！！　こっち！？」"}
+{"id": "say:menu2_end_416f527d", "text": "「ええっ！！　今の、自分に聞いてたの！？」"}
 {"id": "say:menu2_end_9f805998", "text": "「明日の朝にはクマを食う気にもならねえだろ。それで、どうするつもりだ？」"}
 {"id": "say:menu2_end_cdec78f4", "text": "「うーん……」"}
 {"id": "say:menu2_end_abaf4c9b", "text": "手をあごに当ててうつむき、座ったまま考え込んだ。"}
@@ -673,8 +673,8 @@
 {"id": "say:menu2_end_0d492978", "text": "「二人いても困らねえだろ」"}
 {"id": "say:menu2_end_2b3c7e2e", "text": "テリーはキムをちらっと見てそう言った。"}
 {"id": "say:menu2_end_82091822", "text": "……"}
-{"id": "say:menu2_end_704c1c26", "text": "「僕は……リ、リーダーだったことなんてないよ……」"}
-{"id": "say:menu2_end_685aa544", "text": "「そのつもりで振る舞ってただろ。うっとうしくなってきたんだよ」"}
+{"id": "say:menu2_end_704c1c26", "text": "「僕は……そもそもリ、リーダーじゃないよ……」"}
+{"id": "say:menu2_end_685aa544", "text": "「リーダーみてえに振る舞ってただろ。だんだん鼻についてきたんだよ」"}
 {"id": "say:menu2_end_7edb62b8", "text": "「……」"}
 {"id": "say:menu2_end_5e39d77f", "text": "「食料の割り振りは決まったし、次は誰と分けるか決めようぜ。俺から言うが、そこのブルーチーズさんはお断りだ！」"}
 {"id": "say:menu2_end_71dfc31b", "text": "「ブルーチーズ？」"}
@@ -695,7 +695,7 @@
 {"id": "choice:game/chapter1.rpy:1422:2", "text": "キムと分ける"}
 {"id": "choice:game/chapter1.rpy:1422:3", "text": "テリーと分ける"}
 {"id": "say:menu3_start_d4f5d17c", "text": "近づいたら噛みつかれそうだ……"}
-{"id": "say:menu3_start_f710e089", "text": "それに、今はこっちに近くにいてほしくないと思う……"}
+{"id": "say:menu3_start_f710e089", "text": "それに、今はテリーも、俺にそばにいてほしくないだろうし……"}
 {"id": "say:menu3_start_703c1f97", "text": "まあ、キムほど嫌がられてないだろうけど。"}
 {"id": "say:menu3_start_6d71adf7", "text": "今はほかの人を選ばないと！"}
 {"id": "choice:game/chapter1.rpy:1443:1", "text": "ベル"}
@@ -710,8 +710,8 @@
 {"id": "say:menu3_Beru_1aa851e5", "text": "「また、たぶんって言ってる」"}
 {"id": "say:menu3_Beru_6c773a95", "text": "「僕は半分でも平気だよ、{w=0.5} たぶん」"}
 {"id": "say:menu3_Beru_60f4d5e8", "text": "「だから、たぶんって何だよ！」"}
-{"id": "say:menu3_Beru_e3bcfa44", "text": "「本当に平気だって！{w=0.5} 口いっぱいに食べ物を頬張りたいとか……{w=0.5} いっぱいに頬張りたいとか、思ってないもん……」"}
-{"id": "say:menu3_Beru_226ed439", "text": "「いっぱいに頬張りたい」って二回言ったよ。"}
+{"id": "say:menu3_Beru_e3bcfa44", "text": "「本当に平気だって！{w=0.5} 食べ物をお腹いっぱい食べたいとか……{w=0.5} お腹いっぱい食べたいとか、思ってないもん……」"}
+{"id": "say:menu3_Beru_226ed439", "text": "「お腹いっぱい食べたい」って二回言ったよ。"}
 {"id": "say:menu3_Beru_ea6152b7", "text": "{i}＊ため息＊{/i} 「こっちは四分の一で十分なんだけど」"}
 {"id": "say:menu3_Beru_5825105d", "text": "「えっ？？？{w=0.5} 本気で言ってるの？{w=0.5} お腹が空いちゃうんじゃない？」"}
 {"id": "say:menu3_Beru_0b3c0079", "text": "「大丈夫だって、ベル。信じて。{w=0.5} こっちより、君のほうが食べなきゃ。明日はベルの力が必要なんだ、覚えてるだろ？{w=0.5} だから食べて」"}
@@ -737,11 +737,11 @@
 {"id": "say:menu3_Kim_eb4bb915", "text": "ベル、いなくなったら寂しくなるよ。君の犠牲は無駄にはしない！"}
 {"id": "say:menu3_Kim_9981826e", "text": "「大丈夫だよ、{w=0.5} たぶん」"}
 {"id": "say:menu3_Kim_df864ea0", "text": "あんまり自信がなさそうだけど。"}
-{"id": "say:menu3_Kim_c14edf33", "text": "「とにかく、よかったら僕の半分も食べていいよ」"}
+{"id": "say:menu3_Kim_c14edf33", "text": "「とにかく、半分は僕の取り分だけど、よかったらそっちも食べていいよ」"}
 {"id": "say:menu3_Kim_8c370fe5", "text": "「はあ！？　何言ってんの！　キムは何を食べるんだよ？」"}
 {"id": "say:menu3_Kim_5d457fd2", "text": "「いやいや、僕なら平気だよ！　一晩くらい何も食べなくても生きていけるよ」"}
-{"id": "say:menu3_Kim_aa37de45", "text": "「そうだとしても、ほかのみんなに不公平だろ。{w=0.5} 自分で食べるか、こっちが食べさせるかだよ」"}
-{"id": "say:menu3_Kim_bc26a09e", "text": "「分かった、分かった！　自分の分は食べるよ。いいだろ？{w=0.5} まったく、手厳しいな……」"}
+{"id": "say:menu3_Kim_aa37de45", "text": "「そうだとしても、ほかのみんなに不公平だろ。{w=0.5} 自分の分はちゃんと食べて。でなきゃ食べさせるよ」"}
+{"id": "say:menu3_Kim_bc26a09e", "text": "「分かった、分かった！　半分は僕がちゃんと食べるよ。いいだろ？{w=0.5} まったく、このガキ……」"}
 {"id": "say:menu3_Kim_d425ab23", "text": "キムは缶を開け、手製のスプーンで中身をすくった。そのスプーンをこっちに差し出してきた。"}
 {"id": "say:menu3_Kim_b2d1097f", "text": "「あーん～」"}
 {"id": "say:menu3_Kim_a05dad56", "text": "「……」"}
@@ -790,7 +790,7 @@
 {"id": "say:done_eating_5d9053a3", "text": "「楽しい夕飯じゃなかったことだけは確かだな！」"}
 {"id": "say:done_eating_84b6d551", "text": "「……」"}
 {"id": "say:done_eating_73dcd2b9", "text": "「まあ、何もないよりはいいよ。少なくとも今夜は何か食べられたし」"}
-{"id": "say:done_eating_b97192ac", "text": "「だ、大丈夫でした。{w=0.5} た、ただ、{w=0.5} オーウェンが自分の分まで私に食べさせようとして」"}
+{"id": "say:done_eating_b97192ac", "text": "「だ、大丈夫でした。{w=0.5} た、ただ、{w=0.5} オーウェンが何度も、自分の分まで私に食べさせてきて」"}
 {"id": "say:done_eating_157b9e2e", "text": "「はいご迷惑をおかけしてすみません次からはもっと気をつけます……」"}
 {"id": "say:done_eating_cdbef16d", "text": "「オ、オーウェン？{w=0.5} 大丈夫？」"}
 {"id": "say:done_eating_c31fc44d", "text": "「はいまったく問題ありませんご心配ありがとうございます……」"}
@@ -799,7 +799,7 @@
 {"id": "say:done_eating_863326e1", "text": "「そ、それで、{w=0.5} これからどうする？」"}
 {"id": "say:done_eating_66b70d4a", "text": "「どうせ暗すぎて歩き回れないし、明日に備えて体力を温存しよう」"}
 {"id": "say:done_eating_9b00d5c3", "text": "「そうだね……みんなかなり疲れてるはずだ。{w=0.5} 休んで明日に備えたほうがいい」"}
-{"id": "say:done_eating_9e9788fa", "text": "「ああ、そりゃ結構だ。各自その場で、おやすみ」"}
+{"id": "say:done_eating_9e9788fa", "text": "「ああ、そりゃ結構だ。お前らはそれぞれそこにいろ。じゃ、おやすみ」"}
 {"id": "say:done_eating_199f36bf", "text": "鼻で笑うと、いつもの場所に戻り、こちらに背を向けて横になった。"}
 {"id": "say:done_eating_8e1d83b0", "text": "ため息をついて伸びをした。みんな、火から少し離れたところに寝場所を見つけ、{w=0.5} 互いに同じくらいの間隔を空けた。石や飛行機から拾ってきた濡れたバッグなど、見つかるものは何でも枕代わりにした。"}
 {"id": "say:done_eating_259053a9", "text": "ベルはあっという間に寝入った。オーウェンは少しルーシーと話してから立ち去り、そのあとにルーシーも続いた。"}
@@ -818,7 +818,7 @@
 {"id": "say:done_eating_ec33c4b2", "text": "こっちが眠りにつくまでには、もう少しかかった。"}
 {"id": "say:done_eating_60c0ad16", "text": "これが……"}
 {"id": "say:done_eating_cc48c789", "text": "……夢だったら……"}
-{"id": "say:done_eating_c66d9793", "text": "{w=1}。{w=1}。{w=1}。{w=1}{nw}"}
+{"id": "say:done_eating_c66d9793", "text": "{w=1}・{w=1}・{w=1}・{w=1}{nw}"}
 {"id": "say:done_eating_1cb9766c", "text": "……お願いだから、夢であってくれ……"}
 {"id": "say:chapter2_b090eae8", "text": "まぶた越しに朝日のまぶしさを感じ、顔をしかめて何度かまばたきすると、目が覚めた。"}
 {"id": "say:chapter2_d0332fc4", "text": "あくびをして伸びをすると、残っていた疲れが抜けていった。"}
@@ -843,19 +843,19 @@
 {"id": "say:chapter2_625be4a6", "text": "「うん、眠れたよ……」"}
 {"id": "say:chapter2_c3ca3180", "text": "……"}
 {"id": "say:chapter2_fed54d0f", "text": "「ほかのみんなより早起きだね……」"}
-{"id": "say:chapter2_27ebe7ae", "text": "「テリーにも同じことを言ってもらいたいな。そういえば、あのキツネ、どこに行ったの？　朝日で目が覚めたけど、寝てた場所にいなかったんだ……」"}
+{"id": "say:chapter2_27ebe7ae", "text": "「テリーもそう言うかな。そういえば、あのキツネはどこへ行ったの？　朝日で目が覚めたとき、寝てた場所にいなかったんだ……」"}
 {"id": "say:chapter2_ff8c8c04", "text": "テリーがひょっとして黙って聞き耳を立てているかもと思い、もう一度野営地を振り返った。"}
 {"id": "say:chapter2_858b0435", "text": "やっぱりいない……"}
 {"id": "say:chapter2_d54e13ee", "text": "「ああ、出ていく前に少しだけ話してた……考えたいことがあるとか何とか。なだめようとはしたんだけど……」"}
 {"id": "say:chapter2_e5a52f0a", "text": "「したんだけど……？」"}
 {"id": "say:chapter2_db2f7021", "text": "キムは口をつぐみ、次に何を言うか考え込んだ。目を閉じて、何度か深呼吸した。"}
-{"id": "say:chapter2_03c4d380", "text": "また目を開けると、少し力を抜き、両肘を砂について後ろにもたれた。"}
+{"id": "say:chapter2_03c4d380", "text": "また目を開けると、少し力を抜き、両肘を砂について体を後ろに倒した。"}
 {"id": "say:chapter2_4bad8bce", "text": "落ち着きを取り戻したように見えたが、引き締まった胸がまだ不規則に上下していた。"}
 {"id": "say:chapter2_3b95cd95", "text": "「大丈夫だよ。さっきはちょっと取り乱してごめん。テリーはどこかへ行ったけど、ここからあまり遠くに行かないようにはしておいた」"}
 {"id": "say:chapter2_38307adc", "text": "今度は気落ちした声だった。最後の言葉を口にする頃には、自信のある声が、聞き取れないほど低いつぶやきになっていた……"}
 {"id": "say:chapter2_1f33436e", "text": "「あの……大丈夫？　なんだか……上の空みたいだけど」"}
 {"id": "say:chapter2_abd79e5e", "text": "「大丈夫だよ」"}
-{"id": "say:chapter2_ee14afad", "text": "「大丈夫には聞こえな――」{w=0.6}{nw}"}
+{"id": "say:chapter2_ee14afad", "text": "「そうは聞こえな――」{w=0.6}{nw}"}
 {"id": "say:chapter2_ff18c51e", "text": "「大丈夫だって言ってるだろ！」"}
 {"id": "say:chapter2_cd2001dc", "text": "キムはきつい口調で言い返した。いつものキムからは考えにくい反応だった。"}
 {"id": "say:chapter2_d39484e5", "text": "昨日は「心が落ち着けば、頭も冴える」なんて言っていた人が、一晩で、あんなに明るかったのが嘘みたいにひどく不機嫌になっている。"}
@@ -877,15 +877,15 @@
 {"id": "say:chapter2_edbc1a18", "text": "キムは黙り込み、少し考えた。ふと我に返ったときには、さっきより自信を取り戻したように見えた。"}
 {"id": "say:chapter2_8f3682af", "text": "「ありがとう。でも、大丈夫だよ」"}
 {"id": "say:chapter2_75cb3810", "text": "返事にはほとんどためらいがなく、さっきのような平板で力のない声でもなかった。少しの間だけでも、よくなったのは確かだ。"}
-{"id": "say:chapter2_b1177799", "text": "「僕のこんな姿は、見慣れてないかもしれないね……時々、『あの人』みたいな言い方をするなんて……僕はあの人みたいにはならない。一度だって、絶対に……」"}
+{"id": "say:chapter2_b1177799", "text": "「僕のこんなところ、見慣れてないかもしれないね……時々、『あの人』みたいに振る舞うなんて……僕はあの人みたいにはならない。一度だって、絶対に……」"}
 {"id": "say:chapter2_ed0f057f", "text": "言葉の終わりは小声だったが、今度は感情がこもっていた。キム自身にも認めがたいことみたいだった。隣で静かに耳を傾け、思うままに話してもらった。"}
-{"id": "say:chapter2_ab4c9662", "text": "「僕には無理だと思っていた相手に、間違っていたって証明する。僕はそんな人間になってみせる。全員、無事に人の暮らすところまで連れて帰る。もう誰も失わない……僕が見ている限りは」"}
+{"id": "say:chapter2_ab4c9662", "text": "「僕にはなれないと『あの人』が思っていた人間に、なってみせる。間違っていたと証明するんだ。全員、無事に人の暮らすところまで連れて帰る。もう誰も失わない……僕がみんなを預かっている間は」"}
 {"id": "say:chapter2_b0cf129c", "text": "落ち着いた、はっきりした口調だった。どんなに不利でも前に進む、という決意と熱がその声にこもっていた。"}
 {"id": "say:chapter2_b5c13240", "text": "本気でそう思っていることは、これ以上説明されなくても分かった。それでも……"}
 {"id": "say:chapter2_727e7b5d", "text": "「誰も失わないって、どういうこと？」"}
 {"id": "say:chapter2_a6c2455a", "text": "キムはまた、目を閉じたまま首を横に振るだけだった。"}
 {"id": "say:chapter2_e2d5e2c3", "text": "「まだ話せることじゃないんだ……それに、やることがある」"}
-{"id": "say:chapter2_c76612ae", "text": "そう言ってハスキーは立ち上がり、手を差し伸べてくれた。その手を取って立ち上がった。キムが口にしたのが誰であれ、キムの心に深く食い込んだようで、気がかりだった。"}
+{"id": "say:chapter2_c76612ae", "text": "そう言ってハスキーは立ち上がり、手を差し伸べてくれた。その手を取って立ち上がった。相手が誰であれ、その人の言動はキムの心に響いたらしい。それが気にかかった。"}
 {"id": "say:chapter2_6d4a3f68", "text": "もしテリーなら、キムに何を言ったのか、気になってしまう。"}
 {"id": "say:chapter2_f5305e30", "text": "「何があっても、今日を乗り切るには頭を冷静に保たないとね」"}
 {"id": "say:chapter2_5cc54777", "text": "下半身についた砂を払うのに気を取られていたら、その言葉が聞こえてきて、顔を上げた。"}
@@ -905,7 +905,7 @@
 {"id": "say:chapter2_f57643d1", "text": "「それで、どうするんですか？」"}
 {"id": "say:chapter2_d189ff96", "text": "「みんなの意見も聞きたいところだね。どう思う？」"}
 {"id": "say:chapter2_71e9c082", "text": "そう言いながら二人のほうを向くと、危なっかしい姿勢で互いにもたれ合っていた。"}
-{"id": "say:chapter2_b41a3c8f", "text": "今にも閉じそうなまぶたを垂らし、ぼんやりこちらを見ている。眠気と闘いながら、頭が前後にこくこく揺れていた。"}
+{"id": "say:chapter2_b41a3c8f", "text": "二人は今にも目が閉じそうなほど眠たげに、ぼんやりこちらを見ていた。なんとか起きていようとしても、頭が前後にこくこく揺れていた。"}
 {"id": "say:chapter2_d4cddd6a", "text": "「……」"}
 {"id": "say:chapter2_fc5417ea", "text": "「……」"}
 {"id": "say:chapter2_d7728960", "text": "ルーシーはうんざりしたようにため息をついて立ち上がり、昨夜捨てた空き缶を拾った。最初は何をするのかと思った……"}
@@ -929,7 +929,7 @@
 {"id": "say:chapter2_fe10c160", "text": "「平気だって。任せてくれ！」"}
 {"id": "say:chapter2_6b19a48a", "text": "「うーん……」"}
 {"id": "say:chapter2_8d443182", "text": "「ベル？　その計画、何か問題ある？」"}
-{"id": "say:chapter2_dd15f960", "text": "ベルは真剣に、考えにふけっていた。両手でマズルを覆ったまま砂をじっと見つめ、やがて手を離した。顔が真剣そのものだった。"}
+{"id": "say:chapter2_dd15f960", "text": "ベルはすっかり考え込んでいた。両手でマズルを覆ったまま砂をじっと見つめ、やがて手を離した。眉間にしわを寄せ、真剣な顔をしていた。"}
 {"id": "say:chapter2_3a6a4bd8", "text": "「そんなに真剣な顔するなんて珍しいね……ベル、大丈夫？」"}
 {"id": "say:chapter2_2c4271a8", "text": "「コ、ココナッツって果物？　それともナッツ？」"}
 {"id": "say:chapter2_0148d928", "text": "「……え？」"}
@@ -941,7 +941,7 @@
 {"id": "say:chapter2_1f97977d", "text": "「いやいや、ベルの言うとおりだ。ナッツだよ！」"}
 {"id": "say:chapter2_ccc43f3a", "text": "「じ、実はですね……{w=1}{nw}」"}
 {"id": "say:chapter2_4466d5f0", "text": "「やっぱり！」"}
-{"id": "say:chapter2_49ab60b8", "text": "「その気にさせないでよ！」"}
+{"id": "say:chapter2_49ab60b8", "text": "「変に乗せないでよ！」"}
 {"id": "say:chapter2_4be063b9", "text": "「はいはい、ナッツの話はもういい。話がそれてるよ。まだ二組に分かれないと」"}
 {"id": "say:chapter2_27b4dfa1", "text": "「うん、そうだね……それはそうと、{w=1}{nw}」"}
 {"id": "say:chapter2_99eb0318", "text": "「うん、そうだね……それはそうと、{fast}ルーシー、さっき何を言おうとしたの？　いろいろあって、よく聞こえなかったんだけど」"}
@@ -981,7 +981,7 @@
 {"id": "say:menu4_Kim_e04d1caf", "text": "ベルは凍りついた。白い毛がますます青白く見え、ごくりと唾を飲んだ。"}
 {"id": "say:menu4_Kim_bf41affa", "text": "「は、はい、分かりました！！」"}
 {"id": "say:menu4_Kim_f03d31cd", "text": "ベルはおとなしく答え、立ち上がってルーシーの後についていった。"}
-{"id": "say:menu4_Kim_ba8e00d8", "text": "あんな大きな体が、あんな小さなウサギに手なずけられるとは、なかなかの見ものだった……今の光景が、壊れたレコードのように頭の中で繰り返された。"}
+{"id": "say:menu4_Kim_ba8e00d8", "text": "あんな大きなクマが、あんな小さなウサギに手なずけられるとは、なかなかの見ものだった……今の光景が、壊れたレコードみたいに頭の中で繰り返された。"}
 {"id": "say:menu4_Kim_e96bf735", "text": "遠ざかっていく二人を、信じられない思いで見つめることしかできなかった。"}
 {"id": "say:menu4_Kim_d40c8f91", "text": "キムと二人、黙って立ち尽くしていると、不意に聞き慣れた声がした。"}
 {"id": "say:menu4_Kim_a351b7f8", "text": "「じゃ、そっちはそっちで楽しめよ。俺は魚を捕りに行くから！　バイビーってやつ～！」"}
@@ -992,7 +992,7 @@
 {"id": "say:menu4_Kim_89fe53c4", "text": "「見つけた……んだよ。で、このかっこいい釣り竿を作った！　使いに行く前に見せびらかしたくなってさ！」"}
 {"id": "say:menu4_Kim_5d1ebc7b", "text": "カワウソの口ぶりは、一生に一度のお買い得品を売り込もうとする中古車屋さながらだった。"}
 {"id": "say:menu4_Kim_a899ca13", "text": "「『見つけた』……？」"}
-{"id": "say:menu4_Kim_e1ddb3cf", "text": "「ちぇっ、褒め言葉でも釣れればと思ったんだけどな。\nとにかくうん見つけたんだじゃ二人とも楽しめよ～」{w=2}{nw}"}
+{"id": "say:menu4_Kim_e1ddb3cf", "text": "「ちぇっ、褒め言葉の一つでも釣れるかと思ったんだけどな。\nとにかくうん見つけたんだじゃ二人とも楽しめよ～」{w=2}{nw}"}
 {"id": "say:menu4_Kim_3344acff", "text": "「じゃあな～！」"}
 {"id": "say:menu4_Kim_0bdd26d5", "text": "返事をする暇もなく、オーウェンは浜辺の端へと足早に去った。"}
 {"id": "say:menu4_Kim_51a1886f", "text": "「ま、待って！　『見つけた』ってどういう意味だよ？　オーウェン！？」"}
@@ -1000,7 +1000,7 @@
 {"id": "say:menu4_Kim_58d0e48b", "text": "「僕たちもずいぶん時間を無駄にしたね。そろそろ始めよう」"}
 {"id": "say:menu4_Kim_f333aad7", "text": "キムのほうを向いて微笑んだ。今は二人きりだ。普段は落ち着いているのに、今日はどこか様子が違う……原因はテリーか、こっちのどちらかだろう。"}
 {"id": "say:menu4_Kim_7c3570e9", "text": "「じゃあ、先に行ってくれる？」"}
-{"id": "say:menu4_Kim_75d3fd0e", "text": "「いいよ、先に行こう。遅れずについてきてね？」"}
+{"id": "say:menu4_Kim_75d3fd0e", "text": "「いいよ、僕が先を行く。遅れずについてきてね？」"}
 {"id": "say:menu4_Kim_62695af1", "text": "冗談めかしてそう言い、こっちに笑みを向けたキムは、ルーシーとベルとは逆の方向へ森の中に入っていった。伸びた枝葉をかき分けて進む、その後をついていった。"}
 {"id": "say:menu4_Kim_f66c3ed5", "text": "ここまでは静かで、何事もなく進んでいた。草木はそれほど生い茂っておらず、歩きやすい。木々の間から木漏れ日が差し、行く先を明るく照らしていた。"}
 {"id": "say:menu4_Kim_a6e2fc3c", "text": "先へ進みながら、見つけた野生の果物を片端から集めた。"}
@@ -1016,7 +1016,7 @@
 {"id": "say:menu4_Kim_23fd96be", "text": "キムに背を向けたまま、目の前の葉をかき分けて木の実を探しながら、話を切り出した。"}
 {"id": "say:menu4_Kim_dd7bbe23", "text": "「ああ、聞きたいのはそれだと思ってたよ」"}
 {"id": "say:menu4_Kim_a0de735e", "text": "「……ごめん……」"}
-{"id": "say:menu4_Kim_bdb69157", "text": "頭では、謝ってこのまま放っておくべきだと分かっていた。でも、気になって、もっと知りたかった。"}
+{"id": "say:menu4_Kim_bdb69157", "text": "頭では、謝ったらこの話は切り上げるべきだと思っていた。でも、キムが心配で、もっと話を聞きたかった。"}
 {"id": "say:menu4_Kim_651f8215", "text": "「……それで、そのことが何？」"}
 {"id": "say:menu4_Kim_92ae62aa", "text": "いつもどおり落ち着いた声で答えて、今度はこっちに尋ねる機会をくれた。"}
 {"id": "say:menu4_Kim_e3f169a4", "text": "「キムとテリーの間に……何があったの？」"}
@@ -1027,7 +1027,7 @@
 {"id": "say:menu4_Kim_fbcc1431", "text": "「……何て言われたの？」"}
 {"id": "say:menu4_Kim_224222a6", "text": "また聞いてしまった。せっかく眠りから引っぱり出した獣の腹を、さらに突くようなものだ。不安になって言ったことを後悔しかけたが、分からないままにしておけず、今のうちに聞こうと思った。"}
 {"id": "say:menu4_Kim_4a7175c8", "text": "「僕があまりにうまく場を仕切ってるから、みんなを自分の思いどおりにしたいんだろうって。う、裏があるとか、そんなことを」"}
-{"id": "say:menu4_Kim_f92cbb07", "text": "そう言いながら、木の実の茂みの枝を握りしめた。表情は見えなかったけど、声がわずかに震えている。"}
+{"id": "say:menu4_Kim_f92cbb07", "text": "そう言いながら、実のなった低木の枝を握りしめた。表情は見えなかったけど、声がわずかに震えている。"}
 {"id": "say:menu4_Kim_000842a3", "text": "「そんなの……ぼ、僕はそんな人間じゃない！　ち、違うよね？」"}
 {"id": "say:menu4_Kim_cac2f1b9", "text": "そう打ち明ける途中で、落ち着かない笑いを漏らしながら、こっちに尋ねた。"}
 {"id": "say:menu4_Kim1_agree_ed269c35", "text": "何と言うべきか考え、少し間をおいて答えた。"}
@@ -1040,14 +1040,14 @@
 {"id": "say:menu4_Kim1_agree_4c78a8c7", "text": "「うーん……」"}
 {"id": "say:menu4_Kim1_agree_4bd424ff", "text": "「テリーが間違ってるよ、キム。初めて会ったときからずっと、みんながばらばらな中、必死でまとめてきたじゃないか。悪いことなんて何もしてないよ」"}
 {"id": "say:menu4_Kim1_agree_02b931d0", "text": "「それに正直、テリーのほうこそ、誰かを助けることに何か引っかかりがあるんだと思う」"}
-{"id": "say:menu4_Kim1_agree_039b5e31", "text": "キムは木の実の茂みの前でしばらく動きを止め、こっちの言葉をかみしめていた。"}
+{"id": "say:menu4_Kim1_agree_039b5e31", "text": "キムは実のなった低木の前でしばらく動きを止め、こっちの言葉をかみしめていた。"}
 {"id": "say:menu4_Kim1_agree_4f8369ea", "text": "「あいつには本当に手を焼くよね……そう思わない？」"}
 {"id": "say:menu4_Kim1_agree_08f573fd", "text": "すっかり気落ちした様子で、ふっと笑った。"}
 {"id": "say:menu4_Kim1_agree_c7f5f60c", "text": "「そこは誰もが100%%同意するよ。あのキツネ、絶対みんなをイラつかせるのが好きなんだ」"}
 {"id": "say:menu4_Kim1_agree_7bc7db12", "text": "「それでも、いいところはあるよ。テリーがいなかったら、昨日は寒い中で寝る羽目になってた」"}
 {"id": "say:menu4_Kim1_agree_341a25aa", "text": "「確かにね……ときどき気を遣ってくれることもあるし」"}
 {"id": "say:menu4_Kim1_agree_cc163356", "text": "「へえ？　どんなふうに？」"}
-{"id": "say:menu4_Kim1_agree_5949c5d0", "text": "「昨夜、テリーが自分の分を多めに分けてくれたんだ。だから、そこまで嫌な奴じゃないよね？」"}
+{"id": "say:menu4_Kim1_agree_5949c5d0", "text": "「昨夜、テリーが自分の食べ物を分けてくれたんだ。俺には普通の取り分より多めに残してくれてさ。だから、そこまで嫌な奴じゃないよね？」"}
 {"id": "say:menu4_Kim1_agree_564d050f", "text": "テリーがそこまで悪い奴じゃないとキムに分かってもらいたくて、そう聞いた。"}
 {"id": "say:menu4_Kim1_agree_07182e82", "text": "たいていは嫌な奴だし、あの言い方もどうかとは思う……でも、生き延びるには全員の助けが必要なんだ……"}
 {"id": "say:menu4_Kim1_agree_6e893080", "text": "難しい話ではあった。でもキムの気持ちを動かせなければ、二人の溝は広がるばかりだ。"}
@@ -1071,7 +1071,7 @@
 {"id": "say:menu4_Kim1_disagree_444c0c03", "text": "真実が少しでもこたえないようにと、笑みを浮かべて肩を軽くたたきながら言った。キムは何も言わず、うなだれた顔でその腕を肩から振り払った。"}
 {"id": "say:menu4_Kim1_disagree_906fe370", "text": "「……」"}
 {"id": "say:menu4_Kim1_disagree_297dfb33", "text": "「キム？」"}
-{"id": "say:menu4_Kim1_disagree_5eef1b4b", "text": "「僕をそんなふうに思ってたの？　僕のことが……それだけにしか見えないの？」"}
+{"id": "say:menu4_Kim1_disagree_5eef1b4b", "text": "「僕をそんなふうに思ってたの？　僕のこと……そういう面しか見てなかったの？」"}
 {"id": "say:menu4_Kim1_disagree_a05dad56", "text": "「……」"}
 {"id": "say:menu4_Kim1_disagree_93f73bf5", "text": "「こうするのが正しいと思っただけだよ……そうだろ？」"}
 {"id": "say:menu4_Kim1_disagree_906fe370_1", "text": "「……」"}
@@ -1080,17 +1080,17 @@
 {"id": "say:menu4_Kim1_disagree_eea84982", "text": "落胆と動揺が声ににじむのを押し殺すようにそう言い、鼻を鳴らした。"}
 {"id": "say:menu4_Kim1_disagree_6bc3932c", "text": "「そのとおりだよ……」"}
 {"id": "say:menu4_Kim1_disagree_82278ac6", "text": "「え？」"}
-{"id": "say:menu4_Kim1_disagree_837e5c67", "text": "「落ち着き方がどれだけ変に見えても、そのおかげで助かってる。初めて会ったときからずっと、みんながばらばらな中、必死でまとめてくれたよね」"}
+{"id": "say:menu4_Kim1_disagree_837e5c67", "text": "「妙に落ち着いてるとは思うけど、それでも助かってるし、感謝してる。初めて会ったときからずっと、みんながばらばらな中、必死でまとめてくれたよね」"}
 {"id": "say:menu4_Kim1_disagree_668e6d93", "text": "「キムは本当に変わってる。でも、それでもみんなに希望を持たせてくれた。自分にも。いつか本当に……家に帰れるかもしれないって」"}
 {"id": "say:menu4_Kim1_disagree_906fe370_2", "text": "「……」"}
 {"id": "say:menu4_Kim1_disagree_bebd097e", "text": "「それで……今からでも、テリーと落ち着いて話す気はある？」"}
 {"id": "say:menu4_Kim1_disagree_56f448a4", "text": "この会話でみんなの間にもっと大きな溝ができていないことを願いながら、そう尋ねた。"}
 {"id": "say:menu4_Kim1_disagree_37052473", "text": "「はあ、リーダーなら、みんなのことを考えないとね」"}
 {"id": "say:menu4_Kim1_disagree_e574e074", "text": "「じゃあ、それって……」"}
-{"id": "say:menu4_Kim1_disagree_3b9e5de2", "text": "「うん。今までどおり、テリーには我慢してみるよ。あいつに謝ってほしいなんて思ってないし……」"}
+{"id": "say:menu4_Kim1_disagree_3b9e5de2", "text": "「うん。今までどおり、テリーのことは多少大目に見るよ。あいつが謝ってくるなんて期待してないし……」"}
 {"id": "say:menu4_Kim1_disagree_ee2b94a5", "text": "「心が落ち着けば、頭も冴える。」"}
 {"id": "say:menu4_Kim1_disagree_243726f3", "text": "「ぷっ、僕の決めゼリフを取るなよ！　さあ、サボってないで仕事に戻れ、『子分』」"}
-{"id": "say:menu4_Kim1_disagree_434f8773", "text": "キムはからかい半分にそう言った。また吹き出しそうになりながらも、自分の木の実の作業に戻っていった。"}
+{"id": "say:menu4_Kim1_disagree_434f8773", "text": "キムはからかうようにそう言った。また吹き出しそうになりながらも、持ち場に戻って実を摘み始めた。"}
 {"id": "say:menu4_Kim1_disagree_e15043ae", "text": "「おい！　誰の子分でもないよ！」"}
 {"id": "say:menu4_Kim1_end_98e0772d", "text": "木の実を摘んでいた一角の作業がようやく終わり、ふっと息を吐いた。途中からキムと手分けして、森にほかに何があるか探していた。"}
 {"id": "say:menu4_Kim1_end_d4acac17", "text": "とはいえ、お互いあまり離れないように気をつけた。"}
@@ -1104,15 +1104,15 @@
 {"id": "say:menu4_Kim1_end_644d2a13", "text": "うわっ、なんて色っぽいダディ――"}
 {"id": "say:menu4_Kim1_end_65339807", "text": "「大丈夫かい？　なんか……顔が赤いよ」"}
 {"id": "say:menu4_Kim1_end_290ce4e7", "text": "「あ、いや、うん！　だ、大丈夫」"}
-{"id": "say:menu4_Kim1_end_ec33f2b0", "text": "「ねえ、僕の目はこっち、上だよ」"}
-{"id": "say:menu4_Kim1_end_7153b00e", "text": "この遠慮知らずに暴れ回るホルモンめ！"}
+{"id": "say:menu4_Kim1_end_ec33f2b0", "text": "「ほら、もっと上。僕の目を見てよ」"}
+{"id": "say:menu4_Kim1_end_7153b00e", "text": "この歯止めのきかないホルモンめ！"}
 {"id": "literal:game/chapter2.rpy:1030:57", "text": "上半身裸の衣装が解放されました！"}
 {"id": "say:menu4_Kim1_end_73086dad", "text": "「こ、こっちはいいから。どうして上半身裸なの？」"}
 {"id": "say:menu4_Kim1_end_266699d8", "text": "「ほら、たくさん採れたから、もう一つ『袋』が要ったんだ……だからシャツを使ったのさ～！　それに上着は君に渡しただろ？」"}
 {"id": "say:menu4_Kim1_end_45ba83d5", "text": "「はあ、そこまで考えてなかった……」"}
 {"id": "say:menu4_Kim1_end_e47e9f38", "text": "「いいって～。おかげで、こんなかわいいやり取りができたし」"}
 {"id": "say:menu4_Kim1_end_b5d3d313", "text": "「ううう……{w=0.5} 誰か、お願い……息の根を止めて……」"}
-{"id": "say:menu4_Kim1_end_ccc70ed5", "text": "キムにからかわれて、頬が一気に熱くなりながらそう言った。恥ずかしすぎて、穴があったら入りたかった。"}
+{"id": "say:menu4_Kim1_end_ccc70ed5", "text": "そう言いながら、頬が一気に熱くなるのを感じた。キムにからかわれて、恥ずかしさのあまり穴があったら入りたかった。"}
 {"id": "say:menu4_Kim1_end_390a0a2a", "text": "「じゃあ、そろそろ戻ろうか？」"}
 {"id": "say:menu4_Kim1_end_06389281", "text": "あの間の抜けた満面の笑みを浮かべたまま、そう言った。"}
 {"id": "say:menu4_Kim1_end_076d945f", "text": "赤くなった顔を隠そうと、キムを見ないように地面を見つめた。"}
@@ -1173,7 +1173,7 @@
 {"id": "say:menu4_Kim2_stop_d1b71d3c", "text": "「せめてもうちょっと待とうよ！」"}
 {"id": "say:menu4_Kim2_stop_61da94ba", "text": "「やだね～。さっき約束したもん」"}
 {"id": "say:menu4_Kim2_stop_f1eefe9f", "text": "「毒があるかどうかも分かってないんだよ」"}
-{"id": "say:menu4_Kim2_stop_42ac9f53", "text": "「気にしないで。何をしてるか分かってるよ。この件は僕を信じてくれないか？」"}
+{"id": "say:menu4_Kim2_stop_42ac9f53", "text": "「心配いらないよ。考えなしにやってるわけじゃない。ここは僕を信じてくれないか？」"}
 {"id": "say:menu4_Kim2_stop_42011db6", "text": "「みんなを待ったほうがよくない？　特にルーシーなら、こっちが知らないことを知ってるかもしれないし」"}
 {"id": "say:menu4_Kim2_stop_2c70c0cf", "text": "「いつ戻ってくるかも分からないんだよ」"}
 {"id": "say:menu4_Kim2_stop_ae4c4114", "text": "「もし毒があったら、キムが具合を悪くして、ほかのみんなの足を引っ張るかもしれない……」"}
@@ -1202,7 +1202,7 @@
 {"id": "say:menu4_Kim2_end_010b75e8", "text": "「早く！　押し戻すんだ！」"}
 {"id": "say:menu4_Kim2_end_8e4f6d1a", "text": "「お、大きな棒を持ってきました！」"}
 {"id": "say:menu4_Kim2_end_688e7a9a", "text": "「それで何をするつもりなんだよ！！！」"}
-{"id": "say:menu4_Kim2_end_75426c9c", "text": "「た、叩いて、魂が戻るまで追い込むんです」"}
+{"id": "say:menu4_Kim2_end_75426c9c", "text": "「た、魂を棒で叩いて、体に戻すのはどうでしょう」"}
 {"id": "say:menu4_Kim2_end_946d2a4b", "text": "「それはダメだって！　キム、ダメだって言ってあげて」"}
 {"id": "say:menu4_Kim2_end_745d2651", "text": "「……」"}
 {"id": "say:menu4_Kim2_end_775f61ea", "text": "「キ、キム？」"}
@@ -1244,9 +1244,9 @@
 {"id": "say:berry_bad_ending_4feab63e", "text": "「[pov]！　お願い！　今、頼れるのはあなただけなんです！」"}
 {"id": "say:berry_bad_ending_2792a545", "text": "ルーシーはそう懇願し、見えるように実を近づけてきた。"}
 {"id": "say:berry_bad_ending_26abcdf6", "text": "（キム……キムはどうなったんだ……）"}
-{"id": "say:berry_bad_ending_74605ddd", "text": "声にしようとしても出てこなくて、小さくつぶやいた。"}
+{"id": "say:berry_bad_ending_74605ddd", "text": "つぶやいてみたが、まともな声にはならなかった。"}
 {"id": "say:berry_bad_ending_c9664f42", "text": "視界の端に、見えたのは……"}
-{"id": "say:berry_bad_ending_3ef1501a", "text": "地面で激しくのたうつ人影。大きく息を吸い込み、必死に空気を求める音が聞こえた。最悪の事態を恐れながら、頭の中では疑問が次々と浮かんだ。"}
+{"id": "say:berry_bad_ending_3ef1501a", "text": "地面で激しくのたうつ人影。大きく息を吸い込み、必死にあえぐ音が聞こえた。最悪の事態を恐れながら、頭の中では疑問が次々と浮かんだ。"}
 {"id": "say:berry_bad_ending_f84f9ec1", "text": "やっとの思いで深く息を吸い込み、ルーシーに目の焦点を合わせようとした。一瞬、視界がはっきりした隙に、食べた覚えのある実に一番似ているものを素早く指さした。"}
 {"id": "say:berry_bad_ending_ef11b31d", "text": "「……」"}
 {"id": "say:berry_bad_ending_6df42399", "text": "ああ、この顔は知ってる。悪い知らせを伝えに来た人が、よくこんな顔をする。"}
@@ -1273,10 +1273,10 @@
 {"id": "say:berry_bad_ending_9f02ffbb", "text": "案ずることはありません。もう一度、機会を授けましょう……{w=5.5}{nw}"}
 {"id": "say:berry_bad_ending_c8b1c88a", "text": "いずれまた、お会いしましょう……{w=5.5}{nw}"}
 {"id": "say:berry_bad_ending_28c46f50", "text": "よりふさわしい時に。{w=4}{nw}"}
-{"id": "say:berry_bad_ending_188a074e", "text": "さらばです。{w=2}{nw}"}
+{"id": "say:berry_bad_ending_188a074e", "text": "さらば。{w=2}{nw}"}
 {"id": "say:berry_bad_ending_f3625e61", "text": "（……）"}
 {"id": "say:berry_bad_ending_4b83a394", "text": "（……え？）"}
-{"id": "say:berry_bad_ending_c109de90", "text": "（今、何をしてたんだ？）"}
+{"id": "say:berry_bad_ending_c109de90", "text": "（今、何を……？）"}
 {"id": "say:berry_bad_ending_2876b3bb", "text": "「おーい！　早くおいでー！　みんなに心配かけたくないよ！」"}
 {"id": "say:berry_bad_ending_98a9de04", "text": "「い、今行く！」"}
 {"id": "say:berry_bad_ending_a431645a", "text": "（……）"}
@@ -1299,7 +1299,7 @@
 {"id": "say:berry_good_ending_14de1e09", "text": "「い、いないけど？」"}
 {"id": "say:berry_good_ending_aa5cb864", "text": "「……じゃあ、どうして食べたんですか？　毒があるかもしれないのに」"}
 {"id": "say:berry_good_ending_0f3c254d", "text": "「だ、だって、キムが大丈夫だって言ったから……それで、つい……」"}
-{"id": "say:berry_good_ending_3fc916dc", "text": "ルーシーは困惑した顔でこっちをじっと見た。その視線がとても居心地悪くて、何度も身じろぎした。何かを見極めようとしているみたいだった。"}
+{"id": "say:berry_good_ending_3fc916dc", "text": "ルーシーは困惑した顔でこっちをじっと見た。見つめられるのがいたたまれず、何度も身じろぎした。何かを見極めようとしているみたいだった。"}
 {"id": "say:berry_good_ending_81242eab", "text": "「僕のせいだ。家の裏庭に生えてる実にそっくりだったから、大丈夫だと思ったんだ。違いがよく分からなくて。普通のブルーベリーにしか見えなかったよ」"}
 {"id": "say:berry_good_ending_0ec27483", "text": "ルーシーはもう一瞬だけこっちを見つめ、それからキムに向き直った。"}
 {"id": "say:berry_good_ending_523006bd", "text": "「二人とも、運が良すぎます……奇跡ですよ……」"}
@@ -1310,13 +1310,13 @@
 {"id": "say:ch2_nightshade_b8d1d826", "text": "「……幻覚が見えたり、体にさまざまな症状が出るそうです。それだけでなく、子供なら二粒以上食べると……」"}
 {"id": "say:ch2_nightshade_3a3bff01", "text": "「死ぬんだ」"}
 {"id": "say:ch2_nightshade_1d36265c", "text": "「＊ため息＊　まだ誰も食べていなくて幸いでした」"}
-{"id": "say:ch2_nightshade_cfc31025", "text": "「キ、キムが食べるのを止めればよかった……みんなを毒に当たらせるかもしれないなんて、考えてなかった……」"}
+{"id": "say:ch2_nightshade_cfc31025", "text": "「キ、キムが食べるのを止めればよかった……あのままじゃ、みんなに毒を食べさせることになるなんて、考えてもみなかった……」"}
 {"id": "say:ch2_nightshade_60be2f2d", "text": "「せっかく集めたのに……時間を無駄にした。それどころか、知らないうちにみんなに毒を食べさせるところだった……キムが食べるのを止めてなかったら……」"}
 {"id": "say:ch2_nightshade_635ce7ff", "text": "「い、いや、責任は全部僕にある。もっとよく考えるべきだった。自分の行動で、まさか……」"}
 {"id": "say:ch2_nightshade_587a5759", "text": "「……全員死ぬところだった、ってか？」"}
 {"id": "say:ch2_nightshade_038f860d", "text": "「そう言うつもりだったんだろ？」"}
 {"id": "say:ch2_nightshade_a754bb69", "text": "聞き覚えのある声はテリーだった。今朝、目が覚めたときには、一人でどこかへ行っていたあのテリーだ。"}
-{"id": "say:ch2_nightshade_d22c55df", "text": "みんながアカギツネに目を向けた。ただ一人、キムだけは背を向けて、そこにいないふりをした。"}
+{"id": "say:ch2_nightshade_d22c55df", "text": "みんながアカギツネに目を向けた。ただ、キムだけは背を向けて、テリーがそこにいないかのように振る舞った。"}
 {"id": "say:ch2_nightshade_6d7b8b05", "text": "テリーは帰りに集めてきたらしい乾いた薪を、どさりと地面に落とした。一人で物資を探しに出ていたようだ。"}
 {"id": "say:ch2_nightshade_e0dcfe2c", "text": "「テリー……」"}
 {"id": "say:ch2_nightshade_8187ecbb", "text": "「みんなを引っ張っていくって、あれだけ大口叩いてたんじゃねえのか？　危うく全員に毒を食わせるとこだったなんて、笑えねえな」"}
@@ -1324,9 +1324,9 @@
 {"id": "say:ch2_nightshade_579f4114", "text": "「落ち着け……だと？」"}
 {"id": "say:ch2_nightshade_73119b0d", "text": "「墜落で脳みそ死んだのか！？　そいつのせいで全員死ぬところだったんだぞ！！！　ウサギだってそう言っただろ！」"}
 {"id": "say:ch2_nightshade_b1e5263e", "text": "「もういいよ、テリー。何があったか知らないくせに！」"}
-{"id": "say:ch2_nightshade_59490804", "text": "「じゃあ当ててやろうか。そいつが採集を仕切り、実は大丈夫だって言った。自分の指示とやら、サバイバルの知識とやらを信じさせたかった」"}
+{"id": "say:ch2_nightshade_59490804", "text": "「じゃあ当ててやろうか。そいつが採集を仕切って、この実は大丈夫だって言った。自分の仕切り方も、ご自慢のサバイバル知識も信じてほしかったんだろ」"}
 {"id": "say:ch2_nightshade_a64b1d7b", "text": "「で、お前が怪しいと思ってても、信じろって言ってきた。疑う必要はないって、しつこく言い張ったんだろ」"}
-{"id": "say:ch2_nightshade_70d27bb6", "text": "「今回はたまたま運が良かったのかもしれねえ。だが運が尽きて、とんでもないお荷物になってたらどうする？」"}
+{"id": "say:ch2_nightshade_70d27bb6", "text": "「今回はたまたま運が良かったのかもしれねえ。だがそうじゃなくて、とんでもないお荷物になってたらどうする？」"}
 {"id": "say:ch2_nightshade_ca96fa39", "text": "「それは……」"}
 {"id": "say:ch2_nightshade_306a4587", "text": "「お前の疑いが正しかったって分かって、こいつがお前の命を、それどころか全員の命を危険にさらしたってのに、まだかばうのか。心の底じゃ疑ってたのに、わざわざ目をつぶったんだろ」"}
 {"id": "say:ch2_nightshade_95e432d4", "text": "「それでも、こっちは――」{w=1}{nw}"}
@@ -1361,13 +1361,13 @@
 {"id": "say:menu4_Beru_76887153", "text": "「そんなに遠慮しなくていいんだよ。いつもどおりでいてよ！」"}
 {"id": "say:menu4_Beru_cab6595c_1", "text": "「……」"}
 {"id": "say:menu4_Beru_ca6c9113", "text": "「ほ、本当に？」"}
-{"id": "say:menu4_Beru_26057a6b", "text": "「ほら、相手は自分だよ……気にすることなんてないよ」"}
+{"id": "say:menu4_Beru_26057a6b", "text": "「ほら、そんなに気を遣うような相手じゃないでしょ……何も心配いらないよ」"}
 {"id": "say:menu4_Beru_bcc97243", "text": "ベルは少し考え込んだあと、小さく笑った。"}
 {"id": "say:menu4_Beru_4dbb39a4", "text": "自分が何をしたのか分からないけど、少なくとも、少し心を開いてくれたらしい。"}
 {"id": "say:menu4_Beru_a0ec286f", "text": "「じゃあ、分かった。役に立てるか分からないけど、相棒として精いっぱい頑張るよ」"}
 {"id": "say:menu4_Beru_07952225", "text": "ベルが握手しようと手を差し出した。"}
 {"id": "say:menu4_Beru_c429f6d5", "text": "「ぷっ、相棒って？　そんな呼び方をされたの、初めてだよ」"}
-{"id": "say:menu4_Beru_d9d78499", "text": "いったい何に足を踏み入れたのか分からないまま、手を差し出して握手を返した。"}
+{"id": "say:menu4_Beru_d9d78499", "text": "この先何が待っているかも知らず、こちらも手を差し出してベルと握手した。"}
 {"id": "say:menu4_Beru_7746f8a0", "text": "「僕？？？」"}
 {"id": "say:menu4_Beru_d700481c", "text": "「うん！　前はゆっくり知り合う機会がなかったし、いいでしょ？」"}
 {"id": "say:menu4_Beru_cab6595c_2", "text": "「……」"}
@@ -1430,8 +1430,8 @@
 {"id": "say:menu4_Beru_ad410b65", "text": "「木に登ったことある？」"}
 {"id": "say:menu4_Beru_479e0649", "text": "「ない」"}
 {"id": "say:menu4_Beru_cab6595c_6", "text": "「……」"}
-{"id": "say:menu4_Beru_c439ec76", "text": "がっかりした視線は無視して、木の根元からてっぺんまで見上げた。登れそうにも、手ごわそうにも見えた。数少ない食料が、あまりにも手の届かないところにある。"}
-{"id": "say:menu4_Beru_b1a82756", "text": "木の実を見つめるベルを、物珍しさからちらっと見た。クマは立派なお腹をさすって確かめながら、実を見てよだれを垂らしていた。もう食べることを考えてるな。"}
+{"id": "say:menu4_Beru_c439ec76", "text": "がっかりした視線は無視して、木の根元からてっぺんまで見上げた。誘われるような気もしたが、同時に気おくれもした。数少ない食料が、あんなにも手の届かないところにある。"}
+{"id": "say:menu4_Beru_b1a82756", "text": "木の上のココナッツを眺めるベルが気になって、ちらっと目をやった。クマは実を見てよだれを垂らしながら、大きなお腹の具合を手で確かめていた。もう食べることを考えてるな。"}
 {"id": "say:menu4_Beru_6708f019", "text": "「うーん……登ってみようかな……」"}
 {"id": "say:menu4_Beru_d5794b1a", "text": "「木に登ったことないって言わなかった？」"}
 {"id": "say:menu4_Beru_e4fa21ab", "text": "「まあ、今から覚えたって遅くないでしょ」"}
@@ -1441,7 +1441,7 @@
 {"id": "say:menu4_Beru_cf91514b", "text": "どういうことか分からなかったが、目の前の仕事に集中し直した。てっぺんにある大きめのココナッツに目を凝らす。急にやる気が湧いてきて、登ってみようという気になった。"}
 {"id": "literal:game/chapter2.rpy:2390:22", "text": "クエストを更新しました！"}
 {"id": "say:menu4_Beru_b57ca4e8", "text": "＊パーティーがクエストの目的地に到着。ココナッツを10個集めよう！＊"}
-{"id": "say:menu4_Beru_748080f8", "text": "後ろでベルが口でビートを刻むのを聞き流し、獲物から目を離さずに木へ近づいた。腕で幹を抱きしめると、硬い木肌が体に押しつけられた。"}
+{"id": "say:menu4_Beru_748080f8", "text": "後ろでベルが口で刻むビートを聞き流し、獲物から目を離さずに木へ近づいた。幹に腕を回すと、硬い木肌が肌に食い込んだ。"}
 {"id": "say:menu4_Beru_41770c76", "text": "しばらくもたつきながら、ようやく地面からほんの少し浮いた。一動作ごとに体は重く、もどかしかったが、じわじわと目標に近づいていった。"}
 {"id": "say:menu4_Beru_1d446c28", "text": "「もう半分まで来たよ！　いけるいける！」"}
 {"id": "say:menu4_Beru_0e9cc6d5", "text": "ベルのゲームじみた声援でなぜかさらに自信が湧き、次第に登るリズムをつかんできた。無心で登るうちに、最初より速く進めるようになった。"}
@@ -1476,7 +1476,7 @@
 {"id": "say:menu4_Beru_feffe2d8", "text": "「へへ。何かあったら守るって、言ったでしょ……」"}
 {"id": "say:menu4_Beru_67e3e548", "text": "クマがこっちを腕に抱いて、心配そうに微笑んだ。ベルの顔はほんのすぐそこにあり、両手で全体重を軽々と支えていた。"}
 {"id": "say:menu4_Beru_ee93a290", "text": "「大丈夫、[pov]？」"}
-{"id": "say:menu4_Beru_fe104158", "text": "返事がないのを見て、心配そうに尋ねられた。注意を引こうと、優しい腕が軽く揺れる。つやのある白い毛が顔に触れて、安心した。"}
+{"id": "say:menu4_Beru_fe104158", "text": "返事がないのを見て、ベルは心配そうに尋ねた。こっちの注意を引こうと、抱えている腕をそっと揺すった。つやのある白い毛が顔に触れて、安心した。"}
 {"id": "say:menu4_Beru_38a1af4c", "text": "「柔らかい……」"}
 {"id": "say:menu4_Beru_d1a90a8e", "text": "夢見心地でつぶやくと、落ちたときの興奮がすっと引いていく。力が抜けて手足がぐったりしたのか、このクマの居心地のいい腕の中に、自分から身を委ねていたのか。"}
 {"id": "say:menu4_Beru_fc7c8832", "text": "「あ、あの……[pov]？」"}
@@ -1507,17 +1507,17 @@
 {"id": "say:menu4_Beru_21f40949", "text": "クマはその光景を思い浮かべて、くすっと笑った。"}
 {"id": "say:menu4_Beru_35c322ca", "text": "「ほかの物資も、もう少し探す？」"}
 {"id": "say:menu4_Beru_d61afad7", "text": "「いいよ。でも、取れたやつは？」"}
-{"id": "say:menu4_Beru_63be851d", "text": "ベルがさっき登った木の下を指さした。"}
+{"id": "say:menu4_Beru_63be851d", "text": "ベルは、俺がさっきよじ登った木の下を指さした。"}
 {"id": "say:menu4_Beru_05215a1f", "text": "「うわあ……」"}
 {"id": "say:menu4_Beru_950d4811", "text": "落ちたとき、いくつかのココナッツを道連れにしていたらしい。"}
 {"id": "say:menu4_Beru_a8a3e3ec", "text": "「うん！　無駄じゃなかったってことだね！」"}
 {"id": "say:menu4_Beru_2232d7a4", "text": "クマは満面の笑みで、親しげに肩を叩いてくれた。それでも、その気遣いがうれしかった。"}
 {"id": "literal:game/chapter2.rpy:2675:22", "text": "クエスト達成！"}
 {"id": "say:menu4_Beru_90e8e1bb", "text": "ココナッツを手に入れた！！"}
-{"id": "say:menu4_Beru_5fc80ee7", "text": "「ココナッツを飲んでお祝いしない？」"}
+{"id": "say:menu4_Beru_5fc80ee7", "text": "「ココナッツウォーターで乾杯しない？」"}
 {"id": "say:menu4_Beru_e7ccd129", "text": "「今？」"}
 {"id": "say:menu4_Beru_e03f8224", "text": "「思い立ったが吉日だよ」"}
-{"id": "say:menu4_Beru_f550d18e", "text": "ベルは得意げな顔で、ココナッツを二つずつ持っていた。"}
+{"id": "say:menu4_Beru_f550d18e", "text": "ベルは得意げな顔で、ココナッツを二組、合わせて四つ持っていた。"}
 {"id": "say:menu4_Beru_fd012635", "text": "「まあ、二人とも一つずつ飲むくらいはいいか」"}
 {"id": "say:menu4_Beru_b49edd8b", "text": "「やった！」"}
 {"id": "say:menu4_Beru_92f0b220", "text": "「で、ココナッツの割り方は知ってる？」"}
@@ -1562,11 +1562,11 @@
 {"id": "say:menu5_beru_coconut_rock_8ccecaf8", "text": "「うーん……鼻の骨は折れてなさそうだし、よかった。ちょっと顔は赤いけど」"}
 {"id": "say:menu5_beru_coconut_rock_974dcccc", "text": "ベルは目をそらし、まだ少し痛そうにしていた。"}
 {"id": "say:menu5_beru_coconut_rock_7a32d91c", "text": "「大丈夫……ありがとう……」"}
-{"id": "say:menu5_beru_coconut_rock_0760f963", "text": "起き上がると、ぶつかったココナッツをさっと拾い上げた。"}
+{"id": "say:menu5_beru_coconut_rock_0760f963", "text": "ベルは起き上がると、顔に当たったのと同じココナッツをさっと拾い上げた。"}
 {"id": "say:menu5_beru_coconut_rock_211d7a26", "text": "「おお、やった！　叩きつけるの、うまくいったよ！」"}
 {"id": "say:menu5_beru_coconut_rock_3739b4fc", "text": "ベルがココナッツを差し出した。叩きつけたおかげで外皮は確かにゆるんでいて、ずっと剥がしやすくなっていた。"}
 {"id": "say:menu5_beru_coconut_rock_2058be04", "text": "「やみくもに岩に叩きつける前に、外皮を取ることを考えるべきだったね」"}
-{"id": "say:menu5_beru_coconut_rock_36950154", "text": "「あ、そっか。失敗したけど……成功？」"}
+{"id": "say:menu5_beru_coconut_rock_36950154", "text": "「あ、そっか。タスクの失敗に成功……ってこと？」"}
 {"id": "literal:game/chapter2.rpy:2950:22", "text": "＊実績：勝利？＊"}
 {"id": "say:menu5_beru_coconut_rock_e1d1bce9", "text": "勝利……でも、その代償は？"}
 {"id": "say:menu5_beru_coconut_rock_d9c50478", "text": "柔らかい外皮を剥いて硬い殻を露出させると、ベルは再び岩の前に立った。頭上に振りかぶり……"}
@@ -1622,7 +1622,7 @@
 {"id": "say:menu5_beru_coconut_end_29fbb614", "text": "「うん、でも、そうやって遊ぶものじゃないよ」"}
 {"id": "say:menu5_beru_coconut_end_51fa2ef4", "text": "「あはは、別にいいじゃん。楽しかったなら、それでいいんだよ」"}
 {"id": "say:menu5_beru_coconut_end_24f21888", "text": "浜に打ち寄せる波の音が、ベルの笑い声をかき消していった。もう少し違う状況だったら、心が安らぐようなひとときだった。"}
-{"id": "say:menu5_beru_coconut_end_9b2cd9aa", "text": "楽しい時間は続かない。そろそろ野営地に戻らないと。"}
+{"id": "say:menu5_beru_coconut_end_9b2cd9aa", "text": "楽しかったけれど、そろそろ野営地に戻る時間だ。"}
 {"id": "say:menu5_beru_coconut_end_2427782d", "text": "「もう行こう。ほかのみんなも、そろそろ戻ってくるはずだよ」"}
 {"id": "say:menu5_beru_coconut_end_556f495f", "text": "ベルは両腕を伸ばし、浜辺に響くほど大きなあくびをした。"}
 {"id": "say:menu5_beru_coconut_end_88c677b3", "text": "「これだけで足りるかな？」"}
@@ -1730,7 +1730,7 @@
 {"id": "say:menu6_beru_rpg_menu_4_a556d6c2", "text": "「それで、僕と[pov]は物資を探すクエストに出て――」"}
 {"id": "say:menu6_beru_rpg_menu_4_26babc90", "text": "「何でそうするんだ？」"}
 {"id": "say:menu6_beru_rpg_menu_4_7b10ca3c", "text": "「え？」"}
-{"id": "say:menu6_beru_rpg_menu_4_083e084c", "text": "「俺と話しちゃいるが、同時に、俺のことが本当には『見えて』ねえ気がするんだよ。フィルター越しに世界を見てるみてえだ。いいご身分だな」"}
+{"id": "say:menu6_beru_rpg_menu_4_083e084c", "text": "「俺と話しちゃいるが、本当の俺は『見えて』ねえ気がするんだよ。フィルター越しに世界を見てるみてえだ。そりゃ気楽でいいな」"}
 {"id": "say:menu6_beru_rpg_menu_4_cab6595c_1", "text": "「……」"}
 {"id": "say:menu6_beru_rpg_menu_4_a5702ff8", "text": "「何でもねえ。つらいことのやり過ごし方は人それぞれだって分かってる。だから口出しはしねえ」"}
 {"id": "say:menu6_beru_rpg_menu_4_ae3e2b8d", "text": "「ただな……」"}
@@ -1758,7 +1758,7 @@
 {"id": "say:menu6_beru_rpg_end_a2cd135a_1", "text": "＊ガサガサ＊"}
 {"id": "say:menu6_beru_rpg_end_93c4eb14", "text": "二つの葉っぱのプロペラが、隣り合って堂々と立っていた。ベルが作ったほうは、海から吹く風を受けてきれいに回っている。"}
 {"id": "say:menu6_beru_rpg_end_d1eb7856", "text": "こっちのは思ったように回らない。でもベルのおかげで、また違ったよさがあると気づいた。いつも思いどおりにいくわけじゃないけど、それでいいんだ！"}
-{"id": "say:menu6_beru_rpg_end_47cc6070", "text": "「ほら、これで二人が思い出せる目印になる」"}
+{"id": "say:menu6_beru_rpg_end_47cc6070", "text": "「ほら、これで二人で過ごした時間を思い出す目印になるね」"}
 {"id": "say:menu6_beru_rpg_end_58e3dedc", "text": "「目印？」"}
 {"id": "say:menu6_beru_rpg_end_2ef6ed92", "text": "「うん。くだらない思い入れだって分かってるし、どうせ自然に壊されたり、風でばらばらに吹き飛ばされたりするかもしれないけど……」"}
 {"id": "say:menu6_beru_rpg_end_3e5ce2ed", "text": "「二人でやったことは全部、頭の中ででっち上げた偽物の現実じゃなくて、本当のことだったと思いたいんだ。これがその証拠」"}
@@ -1789,12 +1789,12 @@
 {"id": "say:menu6_beru_return_to_group_216a6201", "text": "「そっちはどう？　ココナッツ、手伝おうか？」"}
 {"id": "say:menu6_beru_return_to_group_e37d58f6", "text": "個人的な話は伏せて、ベルとの採集がどうだったかを簡単に話した。その間に、二人で置いてきた残りの物資も取りに戻り、持ち帰ってまとめて仕分けた。"}
 {"id": "say:menu4_end_a9f72432", "text": "「ふう、これじゃ長くは持たないね。もっといい方法で食料を手に入れないと」"}
-{"id": "say:menu4_end_8f032a93", "text": "そう言って仰向けに寝転がり、テリーが置いていった木材の山に気づいた。よく見れば、一山どころじゃない。乾いた木に竹の棒、それにココヤシの葉もたくさんあった。"}
+{"id": "say:menu4_end_8f032a93", "text": "そう言って仰向けに寝転がると、テリーが置いていった木切れの山が目に入った。よく見れば、一山どころじゃない。乾いた木に竹の棒、それにココヤシの葉もたくさんあった。"}
 {"id": "say:menu4_end_89626c94", "text": "「なんか、ずいぶんいろいろあるね。これ全部、テリーが一人で持ってきたの？」"}
 {"id": "say:menu4_end_76208e73", "text": "「うん、僕も気づいたよ。シェルターを作ろうとしてるのかな？」"}
 {"id": "say:menu4_end_0575b5e4", "text": "「そこまで頭が回るなら、さっさと作り始めたらどうだ？　お前らは知らねえが、俺はもう砂の上じゃ寝ねえ」"}
 {"id": "say:menu4_end_e5d43fe2", "text": "ちょうどその話をしていたところへ、テリーが不意に現れた。"}
-{"id": "say:menu4_end_e2c0ef6a", "text": "「ほんと、いつも急に現れるよね……」"}
+{"id": "say:menu4_end_e2c0ef6a", "text": "「ほんと、いつも気配もなく現れるよね……」"}
 {"id": "say:menu4_end_bf9fd25d", "text": "「忍び寄ってる暇なんかねえよ。お前が油断してるだけだ」"}
 {"id": "say:menu4_end_d1b5d7aa", "text": "「それで、本当にシェルターを作るつもりなの？」"}
 {"id": "say:menu4_end_f0ab5242", "text": "「わァ、なァんて賢いんだァ……どォして分かったのかなァ？」"}
@@ -1848,8 +1848,8 @@
 {"id": "say:chapter2_helicopter_sighting_a49f9f3f", "text": "顔が少しずつ近づくのが分かり、胸がどきどきした。温かい息が顔を優しく撫でた。"}
 {"id": "say:chapter2_helicopter_sighting_f0569ee8", "text": "そしてテリーは素早くルーシーの眼鏡を外し、ルーシーはきょとんとした。"}
 {"id": "say:chapter2_helicopter_sighting_4e2fdb7a", "text": "「え、えっ？」"}
-{"id": "say:chapter2_helicopter_sighting_52b5941d", "text": "テリーはまばたきもせず、さっきのことなどお構いなしに、ほとんど計算ずくといった動きでキムのほうを向いた。"}
-{"id": "say:chapter2_helicopter_sighting_da3c64a7", "text": "ルーシーの眼鏡を手に、キツネはキムの隣まで歩いていき、葉の山の上にしゃがんだ。"}
+{"id": "say:chapter2_helicopter_sighting_52b5941d", "text": "テリーはまばたきひとつせず、さっきのことなどお構いなしに、計算していたかのような無駄のない動きでキムのほうを向いた。"}
+{"id": "say:chapter2_helicopter_sighting_da3c64a7", "text": "キツネはルーシーの眼鏡を手にキムの隣まで歩いていき、葉の山をのぞき込むようにしゃがんだ。"}
 {"id": "say:chapter2_helicopter_sighting_e939d883", "text": "テリーはルーシーの眼鏡を傾け、レンズの片方を枝や葉の山の上で調整して、虫眼鏡のように日差しを一点に集めた。"}
 {"id": "say:chapter2_helicopter_sighting_21bbbb05", "text": "葉の山から細い煙が一筋立ちのぼり、火種にテリーが息を吹きかけると、すぐに炎が上がった。"}
 {"id": "say:chapter2_helicopter_sighting_3f5af0a3", "text": "一分もしないうちに、太い煙の柱が空へ昇っていた。"}
@@ -1886,10 +1886,10 @@
 {"id": "say:chapter2_helicopter_sighting_3e1b4f99", "text": "「シャツを頭上で振り回せ。大して役に立たねえだろうが、気づかれる可能性は少しは上がる」"}
 {"id": "say:chapter2_helicopter_sighting_13b23fb9", "text": "言葉尻は、口の中でつぶやくように消えていった。テリーはまた火の番に戻り、煙でヘリにもっとよく合図を送ろうとした。"}
 {"id": "say:chapter2_helicopter_sighting_6c28158b", "text": "「了解！」"}
-{"id": "say:chapter2_helicopter_sighting_7fe0d963", "text": "ようやく役目をもらって、オーウェンの顔がぱっと輝いた。一番近くの背の高い木に登ると、頭上でシャツを振り回しながら、みんなが耳をすくめるほどけたたましく叫んだ。"}
+{"id": "say:chapter2_helicopter_sighting_7fe0d963", "text": "ようやく役目をもらって、オーウェンの顔がぱっと輝いた。一番近くの背の高い木に登ると、頭上でシャツを振り回し、みんなが思わず耳を伏せるほどけたたましく叫んだ。"}
 {"id": "say:chapter2_helicopter_sighting_92c94e12", "text": "「き、木に登れって……言ったの？」"}
 {"id": "say:chapter2_helicopter_sighting_00dbc520", "text": "「＊うめき声＊　いや……」"}
-{"id": "say:chapter2_helicopter_sighting_a3454788", "text": "あれだけの煙と、天をも貫くような叫び声が上がったのに、ヘリの操縦士には、何もない土地を通り過ぎただけだったようだ。ヘリは頭上を飛び去り、水平線に向かって徐々に小さくなった。"}
+{"id": "say:chapter2_helicopter_sighting_a3454788", "text": "あれだけの煙と、天をも貫くような叫び声が上がったのに、操縦士にはここがただの荒れ地に見えたらしい。ヘリは頭上を飛び去り、水平線に向かって徐々に小さくなった。"}
 {"id": "say:chapter2_helicopter_sighting_3a61e552", "text": "「ど、どこへ行くんですか？　き、気づかなかったんでしょうか？」"}
 {"id": "say:chapter2_helicopter_sighting_463ab33d", "text": "「あり得ねえ。俺たちの真上を飛んだんだぞ」"}
 {"id": "say:chapter2_helicopter_sighting_8eb2de9b", "text": "「まるで、私たちなんていないみたい……」"}
@@ -1946,13 +1946,13 @@
 {"id": "say:chapter2_terry_kim_argument_a7ad19c4", "text": "言葉の終わりに少しいら立ちがにじみ、テリーはわずかに足を動かした。二人はにらみ合い、どちらも一言も発しなかった。"}
 {"id": "say:chapter2_terry_kim_argument_96207e31", "text": "「キム、テリーが……付き合いやすい相手じゃないのは分かる。まあ、だいたいいつもそうだけど」"}
 {"id": "say:chapter2_terry_kim_argument_cfd15120", "text": "「おい、俺はまだここにいるんだぞ」"}
-{"id": "say:chapter2_terry_kim_argument_a17fcdce", "text": "「でも、言いたいのは……テリーがやってくれたことを、見過ごしちゃいけないってこと。今もこうしていられるのは、お互いがいるからだよ。全員が」"}
+{"id": "say:chapter2_terry_kim_argument_a17fcdce", "text": "「でも、言いたいのは……テリーがやってくれたことを、見過ごしちゃいけないってこと。今もこうしていられるのは、お互いに支え合ってきたからだよ。一人残らずね」"}
 {"id": "say:chapter2_terry_kim_argument_15a7da7e", "text": "二人を交互に見ながらそう言った。キムは何も言わなかったが、同意するように何度かうなずいた。"}
 {"id": "say:chapter2_terry_kim_argument_efe6731f", "text": "「それでテリー、キムに何か言うことはない？」"}
 {"id": "say:chapter2_terry_kim_argument_1d8f2dee", "text": "「何で俺がわざわざ時間を無駄に――」{w=2}{nw}"}
 {"id": "say:chapter2_terry_kim_argument_c82bfc1a", "text": "「時間の無駄じゃないよ」"}
 {"id": "say:chapter2_terry_kim_argument_62a1eb46", "text": "「……」"}
-{"id": "say:chapter2_terry_kim_argument_e96a2d2c", "text": "「言っただろ。今もこうしていられるのは、お互いがいるからだ。足りないところを、みんなで精いっぱい補ってきた。こんなことに備えてた人なんていない。誰一人！」"}
+{"id": "say:chapter2_terry_kim_argument_e96a2d2c", "text": "「言っただろ。今もこうしていられるのは、お互いに支え合ってきたからだ。足りないところを、みんなで精いっぱい補ってきた。こんなことに備えてた人なんていない。誰一人！」"}
 {"id": "say:chapter2_terry_kim_argument_d836d73f", "text": "「誰もこんなところに来たくなかった。でも、自分で選べることじゃなかった！　ここにいるしかないし、協力するしかないんだ！　キムがいなかったら、みんな――」{w=3}{nw}"}
 {"id": "say:chapter2_terry_kim_argument_f2516a8a", "text": "「もういい」"}
 {"id": "say:chapter2_terry_kim_argument_190d293e", "text": "「でも――」{w=1}{nw}"}
@@ -1966,7 +1966,7 @@
 {"id": "say:chapter2_terry_kim_argument_0868f55b", "text": "「みんなには、リーダーとしてのお前が必要だ。お前がいなきゃ生き延びられねえ。だから、あいつらの希望を無駄にするな」"}
 {"id": "say:chapter2_terry_kim_argument_26d62217", "text": "「が、頑張るよ」"}
 {"id": "say:chapter2_terry_kim_argument_a3f8fefe", "text": "「ふん、それでも嫌いだけどな」"}
-{"id": "say:chapter2_terry_kim_argument_9632520e", "text": "「あはは……はいはい、それはもう聞いたと思うよ」"}
+{"id": "say:chapter2_terry_kim_argument_9632520e", "text": "「あはは……はいはい。もう聞いたって」"}
 {"id": "say:chapter2_terry_kim_argument_824f6415", "text": "ハスキーは笑いながら、握手しようとテリーに手を差し出した。"}
 {"id": "say:chapter2_terry_kim_argument_2d51618e", "text": "（何がどうなったか分からないけど、うまくいったかな？）"}
 {"id": "say:chapter2_terry_kim_argument_e5abe1d5", "text": "「お前の小汚ねえ手なんか握らねえよ。臭えし」"}
@@ -1983,7 +1983,7 @@
 {"id": "say:chapter2_terry_kim_argument_cabb4111", "text": "「＊ため息＊　分かった。明日、何か考えよう。どうせもう遅い」"}
 {"id": "say:chapter2_terry_kim_argument_4398fe4e", "text": "テリーは頭に手を置き、慰めるように優しく撫でてくれた。テリーがそんなことをするとは思わなかったが、うれしかった。"}
 {"id": "say:chapter2_terry_kim_argument_d92db96a", "text": "「僕も、埋葬したほうがいいと思う。野生動物が寄ってくるのを防げるかもしれないし。先にみんなに伝えてくるよ」"}
-{"id": "say:chapter2_terry_kim_argument_58713c74", "text": "キムが二人に背を向け、みんなのところへ歩いていくのを見送った。残ったのはテリーと二人だけだった。遠ざかっていくキムの背中から、まだ目を離せなかった。"}
+{"id": "say:chapter2_terry_kim_argument_58713c74", "text": "キムが二人に背を向け、みんなのところへ歩いていくのを見送った。残ったのはテリーと自分だけだった。遠ざかっていくキムの背中から、まだ目を離せなかった。"}
 {"id": "say:chapter2_terry_kim_argument_8eaec0bc", "text": "「どうしてキムのことがそんなに嫌いなのか、分からなかった」"}
 {"id": "say:chapter2_terry_kim_argument_62a1eb46_1", "text": "「……」"}
 {"id": "say:chapter2_terry_kim_argument_68bc62d1", "text": "「二人が協力すれば、きっと――」{w=1}{nw}"}
@@ -1999,7 +1999,7 @@
 {"id": "say:chapter2_terry_kim_argument_08336e22", "text": "そう言いながら、キムは両腕を大きく伸ばした。テリーと少し話したあとで追いつけたので、キムと並んで歩きながらもう少し話せた。"}
 {"id": "say:chapter2_terry_kim_argument_4a404098", "text": "「ねえ、[pov]？　その……僕たちにああやって話をさせてくれて、ありがとう……」"}
 {"id": "say:chapter2_terry_kim_argument_60346b83", "text": "「ん？　ああ、気にしないで。大したことじゃないよ。うまくいってよかった」"}
-{"id": "say:chapter2_terry_kim_argument_a2a873d4", "text": "ふざけてキムを肘でつつきながら答えると、小さく笑われた。"}
+{"id": "say:chapter2_terry_kim_argument_a2a873d4", "text": "ふざけてキムを肘でつつきながら答えると、キムはくすっと笑った。"}
 {"id": "say:chapter2_terry_kim_argument_24dd02c3", "text": "「本当にね。想像以上にうまくいったよ。あのときは、また言い合いになるかと思った」"}
 {"id": "say:chapter2_terry_kim_argument_6f0eefa7", "text": "ゆっくり歩き続けるなか、青いハスキーはそっと息を吐いた。"}
 {"id": "say:chapter2_terry_kim_argument_2a9f81ac", "text": "「でも、君が向き合わせてくれなかったら、一生テリーの顔も見なかったと思う……」"}
@@ -2036,7 +2036,7 @@
 {"id": "say:chapter3_beafcb69", "text": "「こ、ここ！？\nま、また？？？」"}
 {"id": "say:chapter3_04f5aec5", "text": "「な、なんで！？\nどうしてここにいるんだ？！」"}
 {"id": "say:chapter3_7ebca7c0", "text": "けたたましく鳴り響く警報に、両手で頭を抱えた。"}
-{"id": "say:chapter3_51bb5f8d", "text": "混乱の音はあり得ないほど大きくなり、まるで地獄の口が頭の中に直接叫び声を浴びせているようだった。"}
+{"id": "say:chapter3_51bb5f8d", "text": "悲鳴や物音は信じられないほど凄まじくなり、まるで地獄そのものが大口を開け、頭の中で絶叫しているようだった。"}
 {"id": "say:chapter3_9438664c", "text": "どうしようもない恐怖に、涙がとめどなく流れた。"}
 {"id": "say:chapter3_79c818a6", "text": "も、もうやめてくれ……止めてくれ。\nクソッ、もうやめろ！\nお願いだ、もう二度とこんな目に遭いたくない！！"}
 {"id": "say:chapter3_73965072", "text": "やめろ！！！"}
@@ -2044,7 +2044,7 @@
 {"id": "say:chapter3_da124bbb", "text": "「はあ……はっ――ゴホッ、ゴホッ」"}
 {"id": "say:chapter3_3d2339f7", "text": "水は勢いよく、際限なく流れ出て、膝の上を水浸しにした。刺すような海水の塩辛さが感覚を覆い尽くす。肺に水が流れ込み、吐きそうになってむせ返った。"}
 {"id": "say:chapter3_f9bb82ca", "text": "「ぐるっ――ゴホッ、ゴホッ」"}
-{"id": "say:chapter3_df15410e", "text": "「＊むせる＊　ぐっ、ぐうっ――＊息をあえぐ＊」"}
+{"id": "say:chapter3_df15410e", "text": "「＊むせる＊　ぐっ、ぐうっ――＊あえぐ＊」"}
 {"id": "say:chapter3_99d88d84", "text": "必死で空気を求めても無駄だった。頭に浮かぶのは死ぬことだけ。でも死はすんなり訪れてはくれず、魂だけが体の中に閉じ込められ、息が詰まっていくようだった。"}
 {"id": "say:chapter3_03b58f1c", "text": "周りの水位が上がっていく……"}
 {"id": "say:chapter3_7cba7546", "text": "……ゆっくりと客室をのみ込んで……"}
@@ -2065,7 +2065,7 @@
 {"id": "say:chapter3_cbcf4f96", "text": "「それはいいんです、[pov]。よく眠れましたか？」"}
 {"id": "say:chapter3_5c3d2e66", "text": "「先に起きたら、体がこわばっていて……\nな、何かぶつぶつ言ってましたが、何を言ってるのかほとんど分からなくて……」"}
 {"id": "say:chapter3_b32a15ea", "text": "ルーシーはそう尋ねながら近づき、手の甲を額に当てて熱を確かめた。"}
-{"id": "say:chapter3_0f445ecb", "text": "うなずくだけで立ち上がると、オーウェンが転がり落ちて、砂地に顔をぶつけた。"}
+{"id": "say:chapter3_0f445ecb", "text": "黙ってうなずき、立ち上がると、オーウェンが転がり落ちて、砂地に顔をぶつけた。"}
 {"id": "say:chapter3_e698e5c1", "text": "「あっ――」"}
 {"id": "say:chapter3_bcb75058", "text": "「ドォッ！」"}
 {"id": "say:chapter3_24799e02", "text": "「（ドォッ！って、『ザ・シンプソンズ』のネタ？）」"}
@@ -2081,7 +2081,7 @@
 {"id": "say:chapter3_a110fae5", "text": "「全部、なくなってたんだよ！！！」"}
 {"id": "say:chapter3_234ed0c0", "text": "クマの毛は死んだように青白く、ずっと平静を保とうとして、もう限界なのが明らかだった。"}
 {"id": "say:chapter3_d1e519db", "text": "「……なくなった？　どういう意味だよ？」"}
-{"id": "say:chapter3_0ffa03eb", "text": "みんなの顔を見るたびに希望がしぼんでいき、表情は暗くなる一方だった。さっき無理に浮かべたかすかな笑みも消えた。"}
+{"id": "say:chapter3_0ffa03eb", "text": "そう答えながら、みんなの顔を見ていると、刻一刻と希望がしぼんでいった。みんなの表情は暗くなる一方で、さっき無理に浮かべたかすかな笑みも消えた。"}
 {"id": "say:chapter3_17c3e8d8", "text": "「チッ」"}
 {"id": "say:chapter3_95e6a522", "text": "テリーはいら立ち始めていた。こっちの反応が悪かったのか、さっき話を遮られたせいか。状況をもう一度説明する気分でないのは明らかだった。"}
 {"id": "say:chapter3_9138c4e6", "text": "「なくなったって意味だよ！　ほかにどう言えっつうんだ――」"}
@@ -2111,13 +2111,13 @@
 {"id": "say:chapter3_5be28ecb", "text": "「うわ、またくだらねえ話かよ……」"}
 {"id": "say:chapter3_f09ba94c", "text": "「え……」"}
 {"id": "say:chapter3_2bfb21b1", "text": "「……幽霊……？」"}
-{"id": "say:chapter3_d7e7b7d7", "text": "ルーシーは怖がるよりも、がっかりした顔だった。口ぶりも、あまり面白いとは思っていないようだった。"}
+{"id": "say:chapter3_d7e7b7d7", "text": "ルーシーは怖がるよりも、がっかりした顔だった。口ぶりも、どうにも白けていた。"}
 {"id": "say:chapter3_c28ba800", "text": "あんなに怖がりなのに、ベルの話をこうも軽く受け止めるのは少し意外だった。でも、みんなが話を続けるのを聞きながら、不思議に思うだけだった。"}
 {"id": "say:chapter3_dbaa161d", "text": "「おいおい、ベル～。また悪夢でも見たんだろ？」"}
 {"id": "say:chapter3_e76a7df0", "text": "「でも本当なんだって！！！　昨夜遅くにおしっこで起きて、すぐそこの木まで行ったら、見たんだよ！！！」"}
 {"id": "say:chapter3_8c16d9bf", "text": "「み、見たって……何を？」"}
 {"id": "say:chapter3_e4fb1bbc", "text": "キムはルーシーよりは信じているようだった。"}
-{"id": "say:chapter3_a3bc4e51", "text": "「幽霊だよ！！！　遠くでぴかぴか光ってたから、いないふりをして、全速力で野営地に帰ったんだ」"}
+{"id": "say:chapter3_a3bc4e51", "text": "「幽霊だよ！！！　遠くでぴかぴか光ってたから、見なかったことにして、全速力で野営地に帰ったんだ」"}
 {"id": "say:chapter3_e11f78aa", "text": "「ほ、ほら、霊とか、ゆ、幽霊に会ったらそうしなさいって、おばあちゃんが言ってたから！」"}
 {"id": "say:chapter3_b722e361", "text": "「はあ……」"}
 {"id": "say:chapter3_92105b73", "text": "オーウェンは大きなため息をつき、片腕をベルの背中に回し、空いた手でクマの腕をそっと引いた。"}
@@ -2136,11 +2136,11 @@
 {"id": "say:chapter3_5f8ebb9e", "text": "「間違いないよ！　父さんからサバイバルの訓練を少し受けたし、信用していいよ」"}
 {"id": "say:chapter3_3bcb16b1", "text": "「……そうですか」"}
 {"id": "say:chapter3_d8448622", "text": "「……」"}
-{"id": "say:chapter3_d5e7d9ef", "text": "「出発の支度をして、別の場所にシェルターを作ろう」"}
+{"id": "say:chapter3_d5e7d9ef", "text": "「出発の支度をして、雨風をしのげる別の場所を探そう」"}
 {"id": "say:chapter3_7bcf94a1", "text": "「な、何だって？　やっとあそこに全部そろえたばっかりなのに！」"}
 {"id": "say:chapter3_b24be7e6", "text": "「分かってる。でも、二晩寝ただけの場所に未練を感じてる場合じゃないよ。それに、きれいな水が手に入らない」"}
 {"id": "say:chapter3_93cf0bad", "text": "「で、でも……」"}
-{"id": "say:chapter3_7073efe8", "text": "「野営の支度は簡単だよ。本当に難しいのは、もっといい、人目につかない場所を探すことだ」"}
+{"id": "say:chapter3_7073efe8", "text": "「野営の支度は簡単だよ。本当に難しいのは、今より条件がよくて、ひっそりと身を隠せる場所を探すことだ」"}
 {"id": "say:chapter3_d8448622_1", "text": "「……」"}
 {"id": "say:chapter3_a48a463a", "text": "（「テリー？」）"}
 {"id": "say:chapter3_59564423", "text": "「ブ、ブルーチーズの言うとおりだ。俺たちは……」"}
@@ -2158,7 +2158,7 @@
 {"id": "say:chapter3_3a3d74a0", "text": "「ああ、クソッ！　また幽霊かよ！」"}
 {"id": "say:chapter3_14f9a9fd", "text": "そうぼやいて、荒々しい足取りで野営地へ戻っていった。みんなも後に続き、埋葬するはずだった場所を後にして、野営地で腹ごしらえをすることにした。"}
 {"id": "say:chapter3_df7d28c3", "text": "ベルもそれに続いた。しょげたまま棒立ちになったオーウェンを抱えている。"}
-{"id": "say:chapter3_58bf661e", "text": "帰り道は張りつめていた。それでも、もっと安全で人目につかない野営地のことを考えると、重苦しさが少し和らいだ。"}
+{"id": "say:chapter3_58bf661e", "text": "帰り道は張りつめていた。それでも、もっと安全で、ひっそりと身を隠せる野営地のことがふと頭をよぎると、重苦しさが少し和らいだ。"}
 {"id": "say:chapter3_31d6c6aa", "text": "道すがら、遺体が魔法みたいに戻っていないかと時々振り返ったが、ただの願望だった。"}
 {"id": "say:chapter3_f19763c7", "text": "気味の悪い話だけど、こんな状況では、死んだ肉がその場で腐っているほうが、動くはずのないものが謎の消失を遂げるより自然に思えた。"}
 {"id": "say:chapter3_b92406ac", "text": "ルーシーと歩調を合わせて歩いていた。何か思い悩んでいるように見えた。"}
@@ -2178,9 +2178,9 @@
 {"id": "say:chapter3_26e510d2", "text": "「そうですか。その可能性はありますが、私は違うと思います」"}
 {"id": "say:chapter3_bdf5a12e", "text": "「ど、どういう……こと？」"}
 {"id": "say:chapter3_0f1bc3ac", "text": "「私の推測では、野生動物の仕業とは考えにくいです。遺体の痕跡も、ほんのひとかけらすら残っていなかったので」"}
-{"id": "say:chapter3_b531c55e", "text": "「あの場所は……きれいすぎるんです。私たちのもの以外、足跡一つないんですよ」"}
+{"id": "say:chapter3_b531c55e", "text": "「あの場所は……きれいでした……私には、きれいすぎるように思えます。私たちのもの以外、足跡一つないんですよ」"}
 {"id": "say:chapter3_f50f5f08", "text": "「ベルが言ってた幽霊のせいだったりする？」"}
-{"id": "say:chapter3_2f79e5da", "text": "「いいえ、その可能性はあり得ません。そんなことを言うなんて、がっかりです」"}
+{"id": "say:chapter3_2f79e5da", "text": "「いいえ、幽霊なんてあり得ません。そんなことを言うなんて、がっかりです」"}
 {"id": "say:chapter3_a05dad56", "text": "「……」"}
 {"id": "say:chapter3_565b2bfb", "text": "「ルーシー、幽霊が怖いの？」"}
 {"id": "say:chapter3_6ce3b6c1", "text": "「もちろん怖くありません。幽霊話を信じるくらいなら、野生動物の仕業だと思っていてもらうほうがいいです。大事な判断を、根拠のない話で鈍らせるわけにはいきません」"}
@@ -2193,7 +2193,7 @@
 {"id": "say:chapter3_b106b2f5", "text": "「遺体の動かされ方からして、野生動物の仕業ではあり得ません」"}
 {"id": "say:chapter3_09cce204", "text": "「じゃ、じゃあ、それって……」"}
 {"id": "say:chapter3_2b43344f", "text": "「そうです……」"}
-{"id": "say:chapter3_29ea3cd3", "text": "学者らしく筋道を立てて話していたが、ルーシーの顔から少し血の気が引くのが見えた。こんな見捨てられた島で、見えない何かにつけ狙われている。そう思った途端、背筋が寒くなった。"}
+{"id": "say:chapter3_29ea3cd3", "text": "ルーシーの顔は少し青ざめていたが、学者らしい口ぶりで考えを筋道立てて話していた。こんなろくでもない島で、正体の見えない何かにつけ狙われている。そう思った途端、背筋が寒くなった。"}
 {"id": "say:chapter3_07dcb370", "text": "「ま、待って！　自分たちと同じ生存者だったら？　それなら――」"}
 {"id": "say:chapter3_1ea7f5d6", "text": "「ほかに生き残った人がいれば、もう私たちのところへ来ているはずでは？　私たちを無視して、わざわざ遺体の片づけだけをするとは思えません」"}
 {"id": "say:chapter3_595692d7_1", "text": "「……」"}
@@ -2205,7 +2205,7 @@
 {"id": "say:chapter3_36ef01a9", "text": "「野生動物の仕業だと見誤るほど、キムはそそっかしいと思いますか？」"}
 {"id": "say:chapter3_937d332e", "text": "「あの……キムが嘘をついたって言いたいの！？」"}
 {"id": "say:chapter3_64ab531b_5", "text": "「……」"}
-{"id": "say:chapter3_f9557ce2", "text": "「いいですか……なぜ隠しているのかは分かりません。でも、もっと人目につかない野営地を優先するのは正しいと思います。今の場所はあまりに無防備で、丸見えですから」"}
+{"id": "say:chapter3_f9557ce2", "text": "「いいですか……なぜ隠しているのかは分かりません。でも、もっとひっそりと身を隠せる場所に野営地を作るのを優先するのは正しいと思います。今の場所はあまりに無防備で、丸見えですから」"}
 {"id": "say:chapter3_3d830278", "text": "「もしかして……キムは、みんなを怖がらせたくないだけじゃ？」"}
 {"id": "say:chapter3_d65599fb", "text": "「かもしれません……でも、理由はそれだけでしょうか？」"}
 {"id": "say:chapter3_a9818bc6", "text": "「だって、それ以外にどうして――」"}
@@ -2236,7 +2236,7 @@
 {"id": "say:chapter3_4d87b457", "text": "「あとで食べる分が、少しでも残ってればと思ったんだけど」"}
 {"id": "say:chapter3_3b46fa3c", "text": "「ええぇ……でも、お腹がもっと欲しいって……」"}
 {"id": "say:chapter3_be65f628", "text": "「じゃあ何かで腹を満たせばいいだろ？」"}
-{"id": "say:chapter3_5607131f", "text": "「おっ？　何で？」"}
+{"id": "say:chapter3_5607131f", "text": "「おっ？　何を食べればいいの？」"}
 {"id": "say:chapter3_9a00cd8e", "text": "「ほら、周りには砂がいくらでもあるだろ。代わりに腹いっぱい食ってこい！\nすぐに満腹になるぞ」"}
 {"id": "say:chapter3_999cb846", "text": "「で、でも死んじゃうよ！」"}
 {"id": "say:chapter3_130b93e5", "text": "「まあまあ、落ち着いて、テリー……」"}
@@ -2252,7 +2252,7 @@
 {"id": "say:chapter3_423ce314", "text": "（……野生動物……）"}
 {"id": "say:chapter3_62a1eb46_1", "text": "「……」"}
 {"id": "say:chapter3_164bf8a3", "text": "「……」"}
-{"id": "say:chapter3_364684c9", "text": "「し、島の奥に行ってみませんか？　も、もっと人目につきにくいですし、何か食べられるものがあるはずです。飲み水も……」"}
+{"id": "say:chapter3_364684c9", "text": "「し、島の奥に行ってみませんか？　も、もっと身を隠しやすいですし、何か食べられるものがあるはずです。飲み水も……」"}
 {"id": "say:chapter3_00f5801a", "text": "「みんなで組んで、食べられるものを探せばいいかと。た、ただ、お互いにあまり離れないほうがいいと思います……」"}
 {"id": "say:chapter3_26c56774", "text": "「それも手だね。次の拠点はもっと目立たないようにしないといけないし」"}
 {"id": "say:chapter3_930b5f8a", "text": "「あの深い森の中で、お、お互い離れすぎてしまわないか、し、心配なんです……」"}
@@ -2282,7 +2282,7 @@
 {"id": "say:chapter3_62a1eb46_5", "text": "「……」"}
 {"id": "say:chapter3_fab8c63a", "text": "「おい！　ど、どこ見てんだよ？！」"}
 {"id": "say:chapter3_45f7566a", "text": "「こっちが話してるときくらい、目を合わせろよ！」"}
-{"id": "say:chapter3_e40abd5e", "text": "「ああ、悪いな。お前らの話に興味がねえか、その辺を探してたんだ。やっぱり、これっぽっちもねえ」"}
+{"id": "say:chapter3_e40abd5e", "text": "「ん？　ああ、悪いな。お前らの話を気にかけてやる気が、どっかに落ちてねえか探してたんだよ」"}
 {"id": "say:chapter3_f3d20136", "text": "「て、てめえ……」"}
 {"id": "say:chapter3_0c3848f4", "text": "（まずい。このままだと……）"}
 {"id": "say:chapter3_a3399c06", "text": "「＊ため息＊　ねえ、独自の考えがあるのは分かるけど、ここはもう安全じゃないんだ、テリー……」"}
@@ -2299,7 +2299,7 @@
 {"id": "say:chapter3_22dfa875", "text": "「ほんのちょっとでいいから黙れ、このクソ野郎！！！」"}
 {"id": "say:chapter3_6a6107f1", "text": "「何でもねえよ！　考える時間が欲しいんだ。他に頭使ってる奴なんて、どう見てもいねえからな！！！」"}
 {"id": "say:chapter3_f590ef02", "text": "「てめえらはいつもみたいにクソみてえな……物探しとか探検とか、何でも勝手にやってろ！！！」"}
-{"id": "say:chapter3_85c97045", "text": "オーウェンは歯を食いしばり、両手を拳に握った。今日はキツネの扱いづらさに、とうとう我慢が切れたようだ。"}
+{"id": "say:chapter3_85c97045", "text": "オーウェンは歯を食いしばり、両手をぎゅっと握りしめた。今日のキツネの態度には、もう我慢の限界だった。"}
 {"id": "say:chapter3_dce169a9", "text": "「おい、よく聞け。この石頭――」"}
 {"id": "say:chapter3_da31db4f", "text": "続けようとしたところで、肩にそっと手を置かれて止まった。オーウェンが見上げると、ベルが首を横に振った。"}
 {"id": "say:chapter3_330b18af", "text": "クマが反対の方角を示すと、オーウェンはしぶしぶため息をついた。"}
@@ -2310,7 +2310,7 @@
 {"id": "say:chapter3_8b928bf9", "text": "「テ、テリー！」"}
 {"id": "say:chapter3_884441d2", "text": "名前を呼んでも、無視された。"}
 {"id": "say:chapter3_90922e49", "text": "「ねえ……君も行く、[pov]？」"}
-{"id": "say:chapter3_572709aa", "text": "青いハスキーに声をかけられ、すぐにテリーを追う足が止まった。"}
+{"id": "say:chapter3_572709aa", "text": "青いハスキーに声をかけられ、テリーを追いかけようとしたところで足が止まった。"}
 {"id": "say:chapter3_32915f99_1", "text": "「え、えっ……？」"}
 {"id": "say:chapter3_0877c778", "text": "「新しい野営地にできそうなところを探しに行くんだ。君はどうする？」"}
 {"id": "choice:game/chapter3.rpy:1239:1", "text": "キムについていく"}
@@ -2351,7 +2351,7 @@
 {"id": "say:menu31_kim_24dd952b", "text": "「クソッ！」"}
 {"id": "say:menu31_group_runoff_ec54f69c", "text": "真っ先にオーウェンがルーシーを追いかけ、残りのみんなも追いつこうと走り出した。"}
 {"id": "say:menu31_group_runoff_a2cd135a", "text": "＊ガサガサ＊"}
-{"id": "say:menu31_group_runoff_007d1500", "text": "下草の間を駆け抜けるたび、茂みがざわめき、枝が折れた。ついにはオーウェンもルーシーも見失い、残ったみんなだけが取り残された。"}
+{"id": "say:menu31_group_runoff_007d1500", "text": "下草の間を駆け抜けるたび、茂みがざわめき、枝が折れた。ついにはオーウェンもルーシーも見失い、追いかけていたこっちだけが取り残された。"}
 {"id": "say:menu31_group_runoff_00465792", "text": "「＊はあ、はあ＊　くそ、どこ行ったんだ？」"}
 {"id": "say:menu31_group_runoff_60e46e36", "text": "慌てて辺りを見回し、オーウェンがどちらへ向かったか見当をつけようとした。"}
 {"id": "say:menu31_group_runoff_a01d6da2", "text": "「（まずい。はぐれるのは危なすぎる。二人に何かあったら……）」"}
@@ -2413,7 +2413,7 @@
 {"id": "say:menu31_group_runoff_d5287937", "text": "心からの笑みが、ルーシーの顔に浮かんだ。"}
 {"id": "say:menu31_group_runoff_1871659b", "text": "「ばか……」"}
 {"id": "say:menu31_group_runoff_6eaccede", "text": "「あはは。それじゃ、このばかを、ほんの少しでいいから信じてみないか？」"}
-{"id": "say:menu31_group_runoff_43fcf04a", "text": "どんな状況でも、一人きりだと感じていい人なんていない。まして、こんな島では。"}
+{"id": "say:menu31_group_runoff_43fcf04a", "text": "どんな状況でも、自分は一人きりだなんて、誰にも感じてほしくない。まして、こんな島では。"}
 {"id": "say:menu31_group_runoff_a20cefa7", "text": "……"}
 {"id": "say:menu31_group_runoff_555281c5", "text": "一方、残った生存者たちは……"}
 {"id": "say:menu31_group_runoff_08e1ff98", "text": "「こっちに行こうって言ってるんだよ」"}
@@ -2438,7 +2438,7 @@
 {"id": "say:menu31_group_runoff_6c77e5ea", "text": "「ああ、そうだ。ルーシーを追いかけてるとき、川のそばを通ったよ」"}
 {"id": "say:menu31_group_runoff_96c5dc49", "text": "「それはよかった！　まだ道を覚えてる？」"}
 {"id": "say:menu31_group_runoff_f1fe3065", "text": "「ああ、ついてきてくれ」"}
-{"id": "say:menu31_group_runoff_57b22606", "text": "さっきまでより希望が湧いた。オーウェンを先頭に、みんなで茂った森のさらに奥へ入った。一歩ずつ、目指す場所へと向かった。"}
+{"id": "say:menu31_group_runoff_57b22606", "text": "さっきより希望を取り戻したオーウェンはみんなを連れて、木々の茂る森のさらに奥へと進んだ。一歩ずつ、目指す場所へと向かった。"}
 {"id": "say:menu31_group_runoff_a2cd135a_1", "text": "＊ガサガサ＊"}
 {"id": "say:menu31_group_runoff_7cd831f6", "text": "「この木を過ぎたら、たしか……」"}
 {"id": "say:menu31_group_runoff_224feed5", "text": "「ほら、ここだ！」"}
@@ -2446,7 +2446,7 @@
 {"id": "say:menu31_group_runoff_ad263873", "text": "「はい、到着～」"}
 {"id": "say:menu31_group_runoff_752570e4", "text": "みんな歩き疲れて、少し休んだ。ルーシーは木陰でひと休みしていた。オーウェンとベルは、冷たい川の水でゆっくり涼を取っていた。"}
 {"id": "say:menu31_group_runoff_5eb96419", "text": "「おお！　やっと塩水とおさらばだ！」"}
-{"id": "say:menu31_group_runoff_65e61914", "text": "ベルは川を見つけて大喜びだった。もちろん、白いクマと同じ気持ちの者は大勢いた。"}
+{"id": "say:menu31_group_runoff_65e61914", "text": "ベルは川を見つけて大喜びだった。もちろん、白いクマと同じ気持ちの仲間は少なくなかった。"}
 {"id": "say:menu31_group_runoff_e609ff29", "text": "みんながたまにこうして息をつけるのは、いいことだ。"}
 {"id": "say:menu31_group_runoff_a05dad56_1", "text": "「……」"}
 {"id": "say:menu31_group_runoff_838af7ea", "text": "（でも、あいつはどうしてるだろう……）"}
@@ -2461,10 +2461,10 @@
 {"id": "say:menu31_group_runoff_1e40be74", "text": "地面は平らで柔らかな草に覆われ、分厚い茂みも少なかった。この場所の自然の美しさに、みんなすっかり見とれた。"}
 {"id": "say:menu31_group_runoff_8cd81e3a", "text": "「ここ、どう思う？　使える場所はずっと広いし、川から真水が手に入る」"}
 {"id": "say:menu31_group_runoff_8a9cff51", "text": "「腰を落ち着けるには、絶好の場所だよ」"}
-{"id": "say:menu31_group_runoff_47e5413e", "text": "「いいと――」"}
+{"id": "say:menu31_group_runoff_47e5413e", "text": "「ここなら――」"}
 {"id": "say:menu31_group_runoff_2a447c25", "text": "「滝だー！　やったー！！！」"}
 {"id": "say:menu31_group_runoff_b4459c6d", "text": "「やったー！！！」"}
-{"id": "say:menu31_group_runoff_6e56ca22", "text": "「＊ため息＊　あれだけ歩いて、よくそんな元気が残ってるね……」"}
+{"id": "say:menu31_group_runoff_6e56ca22", "text": "「＊ため息＊　あれだけ歩いたあとで、それだけ元気が残ってたらなあ……」"}
 {"id": "say:menu31_group_runoff_b954a0ac", "text": "「まあ、みんなが元気なのはいいことだよ。特に今はね」"}
 {"id": "say:menu31_group_runoff_0c356033", "text": "「ここに小さなたき火、あそこにシェルターとか、想像できるよ」"}
 {"id": "say:menu31_group_runoff_6785524b", "text": "「それと、川に魚がいるのも見かけたんだ。オーウェンなら、みんなの分を捕まえられるかも」"}
@@ -2482,13 +2482,13 @@
 {"id": "say:menu31_group_runoff_f87bb54b", "text": "キムはこちらを見て、心からの笑みを浮かべた。でも繰り返す気はないようで、また目をそらした。"}
 {"id": "say:menu31_group_runoff_b7776e79", "text": "黙ったままそこに立って、穏やかな滝の景色を見つめていた。"}
 {"id": "say:menu31_group_runoff_9985cfcd_1", "text": "「……」"}
-{"id": "say:menu31_group_runoff_2dff4ffe", "text": "しばらくして、キムはまた口を開いた。声はいつもより柔らかく、物思いに沈んでいた。何かをつぶやく唇が見えたけど、滝の音が大きくて聞こえなかった。"}
+{"id": "say:menu31_group_runoff_2dff4ffe", "text": "しばらくして、キムはまた口を開いた。いつもより柔らかい声に、物思いにふけるような響きがあった。何かをつぶやいているのは唇の動きで分かったけど、滝の音が大きくて聞き取れなかった。"}
 {"id": "say:menu31_group_runoff_55758cef", "text": "本当は、聞かせるつもりはないんだろう。"}
 {"id": "say:menu31_group_runoff_ae740afa", "text": "「一瞬、ここに取り残されてることを忘れそうだった……」"}
 {"id": "say:menu31_group_runoff_adac89fd", "text": "「ここに来てから、やることが次から次へとあって……」"}
 {"id": "say:menu31_group_runoff_8f64deaf", "text": "「頭の中は大きな声でいっぱいだ。僕に向かって叫んでる……」"}
 {"id": "say:menu31_group_runoff_775b9c18", "text": "「それが、ずっと止まらないんだ」"}
-{"id": "say:menu31_group_runoff_326132c4", "text": "絶えずとどろく滝の音は、ゆっくり息をつくキムの内側の混乱を映しているようだった。"}
+{"id": "say:menu31_group_runoff_326132c4", "text": "キムがゆっくり息をつく間も、滝は絶えずとどろいていた。その音は、キムの心のざわめきを映しているようだった。"}
 {"id": "say:menu31_group_runoff_906fe370_1", "text": "「……」"}
 {"id": "say:menu31_group_runoff_6a54ddf7", "text": "「でもここでは、その声がもう聞こえない……」"}
 {"id": "say:menu31_group_runoff_37ef2bbd", "text": "「いいな、ここ……」"}
@@ -2506,12 +2506,12 @@
 {"id": "say:chapter3_calm_mind_906fe370", "text": "「……」"}
 {"id": "say:chapter3_calm_mind_963b4fc0", "text": "「僕ならできる。（声が……また戻ってくる……）」"}
 {"id": "say:chapter3_calm_mind_3c94339c", "text": "重しで押さえつけられるかのように胸を押さえた。呼吸は浅く、速くなっていった。"}
-{"id": "say:chapter3_calm_mind_474aa4c4", "text": "「強くいなきゃいけなかった。どうしても。僕が、ちゃんと……」"}
+{"id": "say:chapter3_calm_mind_474aa4c4", "text": "「強くいなきゃいけなかった。そうしなきゃいけなかったんだ。今も、そうしなきゃ……」"}
 {"id": "say:chapter3_calm_mind_78822409", "text": "ゆっくりと、周りのことが意識から遠ざかっていった。"}
 {"id": "say:chapter3_calm_mind_fa0ccf4d", "text": "「（うるさい）」"}
 {"id": "say:chapter3_calm_mind_1fcc160e", "text": "「心が落ち着けば、頭も冴える。（自分の声が聞こえない……）」"}
 {"id": "say:chapter3_calm_mind_29e161a2", "text": "「心が落ち着けば、頭も冴える。心が落ち着けば、頭も冴える……心が落ち着けば、頭も冴える……心が落ち着けば、頭も冴える……心が落ち着けば、頭も冴える……」"}
-{"id": "say:chapter3_calm_mind_bd0b65b3", "text": "聞き慣れた言葉がまた響く。壊れた録音みたいに同じ言葉を唱え続けるうちに、言葉はすっかり意味を失っていく。"}
+{"id": "say:chapter3_calm_mind_bd0b65b3", "text": "聞き慣れた言葉がまた響く。壊れたレコードみたいに同じ言葉を唱え続けるうちに、言葉はすっかり意味を失っていく。"}
 {"id": "say:chapter3_calm_mind_304bb929", "text": "「心が落ち着けば、頭も冴える。{color=#c00}（誰か……）{/color}」"}
 {"id": "say:chapter3_calm_mind_d2920e3d", "text": "{color=#c00}「（……終わらせてくれ……）」{/color}"}
 {"id": "say:chapter3_calm_mind_8c943f16", "text": "オーウェンと現場に着くなり、慌てて状況を把握しようとした。急いで駆けつける間、オーウェンは何があったか何も教えてくれなかった。"}
@@ -2522,7 +2522,7 @@
 {"id": "say:chapter3_calm_mind_f9d93952", "text": "ベルに何かあったんじゃないかと怖くなって、示された方向へゆっくり近づいた。"}
 {"id": "say:chapter3_calm_mind_c654397f", "text": "でも、これから見るものは、いくら心の準備をしたって予想できなかった。"}
 {"id": "say:chapter3_calm_mind_a20cefa7", "text": "……"}
-{"id": "say:menu31_group_shenanigans_d36a6fa3", "text": "「ううん、やあ、[pov]……」"}
+{"id": "say:menu31_group_shenanigans_d36a6fa3", "text": "「ううっ、やあ、[pov]……」"}
 {"id": "say:menu31_group_shenanigans_3ebada9c", "text": "目の前にいたのは、つるにぐるぐる巻きにされ、どう見ても無防備すぎる姿勢のベルだった。わざとでも、あんな格好はまず思いつかない。"}
 {"id": "say:menu31_group_shenanigans_a05dad56", "text": "「……」"}
 {"id": "say:menu31_group_shenanigans_ba368774", "text": "「どうやって……なんで？　どうやったらそうなるの！？」"}
@@ -2533,7 +2533,7 @@
 {"id": "say:menu31_group_shenanigans_72627110", "text": "隣でオーウェンが吹き出した。ずっと笑いをこらえていたらしい。ルーシーのほうはというと……"}
 {"id": "say:menu31_group_shenanigans_164bf8a3", "text": "「……」"}
 {"id": "say:menu31_group_shenanigans_805551e2", "text": "見る限り、どちらかといえば呆れているみたいだ。さっきあまり何も言わなかったのはそのせいか。"}
-{"id": "say:menu31_group_shenanigans_754e0eb9", "text": "「ううん、ねえみんな……早く助けてよ……」"}
+{"id": "say:menu31_group_shenanigans_754e0eb9", "text": "「ううっ、ねえみんな……早く助けてよ……」"}
 {"id": "say:menu31_group_shenanigans_e8e28cde", "text": "岩場に気をつけて足を運び、ゆっくりベルに近づいた。"}
 {"id": "say:menu31_group_shenanigans_d1c50abc", "text": "「ベルが縁のほうを見回してたら、岩で足を滑らせて、あんなふうに引っかかったんだよ。あはは」"}
 {"id": "say:menu31_group_shenanigans_763f6504", "text": "「引っ張り上げようとしたんだけど、重すぎてさ。それで助けを呼んだんだ」"}
@@ -2564,15 +2564,15 @@
 {"id": "say:menu31_group_shenanigans_83402bfe", "text": "いつもの笑みを向けてきた。"}
 {"id": "say:menu31_group_shenanigans_993ed2c9", "text": "「後ろにいると思ってた。何があったの？」"}
 {"id": "say:menu31_group_shenanigans_d063ebb3", "text": "「ああ、いたよ。追いつこうとしたら、岩で滑っちゃって」"}
-{"id": "say:menu31_group_shenanigans_18bdfbd3", "text": "「でしょ？　岩が滑るんだよ。僕が悪いんじゃない！」"}
+{"id": "say:menu31_group_shenanigans_18bdfbd3", "text": "「でしょ？　岩が滑りやすいんだよ。僕が悪いんじゃない！」"}
 {"id": "say:menu31_group_shenanigans_152d82d0", "text": "「お前も見ればよかったのに。最高に面白かったぞ」"}
 {"id": "say:menu31_group_shenanigans_be54070d", "text": "「キムも、きわどい格好でつるに絡まったりした？」"}
 {"id": "say:menu31_group_shenanigans_aa0a3186", "text": "「え、えっ？　そうでもなかったと思うけど？」"}
 {"id": "say:menu31_group_shenanigans_f15401e1", "text": "「何？　僕がそんな格好をしてるところが見たいの？」"}
 {"id": "say:menu31_group_shenanigans_855ce5b6", "text": "「え、ええっ！？　あ、あの……」"}
 {"id": "say:menu31_group_shenanigans_8405db9a", "text": "「ぷっ、あはは！　本気にしないでよ。冗談だって……」"}
-{"id": "say:menu31_group_shenanigans_5855f885", "text": "「なんてね～」"}
-{"id": "say:menu31_group_shenanigans_5c1c927b", "text": "キムは時刻を見当づけるように、空を見上げた。"}
+{"id": "say:menu31_group_shenanigans_5855f885", "text": "「……本当に冗談かな～？」"}
+{"id": "say:menu31_group_shenanigans_5c1c927b", "text": "キムは今が何時ごろか確かめるように、空を見上げた。"}
 {"id": "say:menu31_group_shenanigans_8abd4757", "text": "「で、ここまでの感想はどう？　ここを新しい拠点にしようか？」"}
 {"id": "say:menu31_group_shenanigans_5ddeb1ca", "text": "「最高だな。捕れる魚がいくらでもいる！」"}
 {"id": "say:menu31_group_shenanigans_69e1038e", "text": "「真水がたくさんあるなんて、想像以上です」"}
@@ -2592,7 +2592,7 @@
 {"id": "say:menu31_group_shenanigans_ea694c12", "text": "「素手で」"}
 {"id": "say:menu31_group_shenanigans_4be7ff52", "text": "「マジで？　すごい！」"}
 {"id": "say:menu31_group_shenanigans_353aef6f", "text": "「どうもどうも～。もっと褒めてもいいんだぜ～」"}
-{"id": "say:menu31_group_shenanigans_7255a730", "text": "「よくやったね、オーウェン！　少なくとも、夕飯が何かは決まったよ」"}
+{"id": "say:menu31_group_shenanigans_7255a730", "text": "「よくやったね、オーウェン！　これで夕飯は魚に決まりだね」"}
 {"id": "say:menu31_group_shenanigans_61c64ef1", "text": "「たまたま運が良くてさ。手ぶらで帰るよりいいだろ？」"}
 {"id": "say:menu31_group_shenanigans_fe66354c", "text": "「そのうち、少し教えてくれるかい？」"}
 {"id": "say:menu31_group_shenanigans_98de4ba2", "text": "「僕も！」"}
@@ -2613,7 +2613,7 @@
 {"id": "say:ch3_follow_returncamp_5c9a8a9b", "text": "「まあ、帰りに迷わなくてよかったよ」"}
 {"id": "say:ch3_follow_returncamp_0870a5b8", "text": "「それに、さっきのは大発見だったしね」"}
 {"id": "say:ch3_follow_returncamp_28095464", "text": "「ずいぶん楽しかったみてえだな」"}
-{"id": "say:ch3_follow_returncamp_46f37005", "text": "声の主は、ほかでもない、おなじみのキツネだった。"}
+{"id": "say:ch3_follow_returncamp_46f37005", "text": "声の主は、ほかでもない、みんな大好きなあのキツネだった。"}
 {"id": "say:ch3_follow_returncamp_62a1eb46", "text": "「……」"}
 {"id": "say:ch3_follow_returncamp_ff6e6c4f", "text": "テリーは腕にバナナの房を抱えたまま、それ以上何も言おうとしなかった。"}
 {"id": "say:ch3_follow_returncamp_314f9f4a", "text": "「あれ？　テリー。何を――」"}
@@ -2635,7 +2635,7 @@
 {"id": "say:ch3_follow_returncamp_f81aa819", "text": "「それ、どこで手に入れたんですか、テリー？」"}
 {"id": "say:ch3_follow_returncamp_3fd83ee7", "text": "「あっちに向かって、もっと森の奥へ行ったところで見つけた。一人で持って帰れたのはそんだけだ」"}
 {"id": "say:ch3_follow_returncamp_7768cae4", "text": "「ふん、俺たちも持って帰ったものがあるぞ！　しかも、俺が一人で捕ったんだ～」"}
-{"id": "say:ch3_follow_returncamp_05c7bb42", "text": "オーウェンは釣果を得意げに自慢した。"}
+{"id": "say:ch3_follow_returncamp_05c7bb42", "text": "オーウェンは、自分で捕まえた魚を得意げに自慢した。"}
 {"id": "say:ch3_follow_returncamp_4938c13b", "text": "「おう、やっと役に立ったんだな？」"}
 {"id": "say:ch3_follow_returncamp_a27ee9e6", "text": "「はい、自慢はそこまで。少し落ち着こう」"}
 {"id": "say:ch3_follow_returncamp_17f169ac", "text": "「チッ」"}
@@ -2661,7 +2661,7 @@
 {"id": "say:ch3_follow_returncamp_0265c58b", "text": "テリーが急に考えを変えるとは誰も思っていなかったので、みんな呆気に取られた。"}
 {"id": "say:ch3_follow_returncamp_4c5397f0", "text": "「じゃ、じゃあ明日、もう一度あの滝を探して、新しい野営地へ移る準備をしよう」"}
 {"id": "say:ch3_follow_returncamp_a7e04043", "text": "「みんな、今夜の支度をして、今のうちに体力を温存しよう。明日は長い一日になるよ」"}
-{"id": "say:ch3_follow_returncamp_b7b54c94", "text": "「やっとだ！　お腹が鳴りすぎて、自分の腹を食べ始めるかと思ったよ」"}
+{"id": "say:ch3_follow_returncamp_b7b54c94", "text": "「やっとだ！　あんまりお腹が鳴るから、胃袋が自分で自分を食べ始めるかと思ったよ」"}
 {"id": "say:ch3_follow_returncamp_fce1285c", "text": "クマはそう言いながら、バナナをむしゃむしゃ食べていた。"}
 {"id": "say:ch3_follow_returncamp_2e10eb88", "text": "「おい！　一人で全部食うなよ！」"}
 {"id": "say:ch3_follow_returncamp_4c968b1d", "text": "オーウェンは敵意むき出しでクマに飛びかかった。"}
@@ -2674,7 +2674,7 @@
 {"id": "say:ch3_follow_returncamp_62a1eb46_3", "text": "「……」"}
 {"id": "say:ch3_follow_returncamp_3f6abd0b", "text": "「お前らが魚を焼けるように、たき火の薪をもっと取ってくる」"}
 {"id": "say:ch3_follow_returncamp_61e409b7", "text": "「あ、ああ！」"}
-{"id": "say:ch3_follow_returncamp_767f934e", "text": "テリーはみんなを置いて、すぐにどこかへ行ってしまった。夜が更けても、ベルの悲鳴は背後で響き続けていた。"}
+{"id": "say:ch3_follow_returncamp_767f934e", "text": "テリーはみんなを置いて、すぐにどこかへ行ってしまった。日が暮れていく間も、ベルの悲鳴は背後で響き続けていた。"}
 {"id": "say:ch3_follow_returncamp_0e124105", "text": "食べ物がみんなに公平に行き渡ると、満足そうなため息がそろって漏れた。みんなはたき火の周りから散って、それぞれの場所でようやく休むことにした。"}
 {"id": "say:ch3_follow_returncamp_0eb6cdcb", "text": "自分だけが残ってキムの向かいに座った。二人の間で、たき火が黙って見守っていた。"}
 {"id": "say:ch3_follow_returncamp_b85700ec", "text": "「まあ、うまくいったね……」"}
@@ -2682,12 +2682,12 @@
 {"id": "say:ch3_follow_returncamp_78e7b436", "text": "「何があって、気が変わったんだろう」"}
 {"id": "say:ch3_follow_returncamp_a05dad56_1", "text": "「……」"}
 {"id": "say:ch3_follow_returncamp_6df54425", "text": "「うん……」"}
-{"id": "say:ch3_follow_returncamp_09d203cb", "text": "テリーの妙な心変わりは気になったが、それ以上は聞かなかった。キムと火のそばに残り、暖を取りながら、冷たい夜がゆっくり過ぎていった。"}
+{"id": "say:ch3_follow_returncamp_09d203cb", "text": "テリーの妙な心変わりは気になったが、それ以上は聞かなかった。冷え込む夜がゆっくり過ぎるなか、キムと火のそばに残って暖を取った。"}
 {"id": "say:menu31_terry_e613d65e", "text": "心を決め、深く息を吸った。"}
 {"id": "say:menu31_terry_4baa18e6", "text": "「[pov]？」"}
 {"id": "say:menu31_terry_a7fd271b", "text": "「みんなで探しに行って。こっちはテリーの様子を見てくる」"}
 {"id": "say:menu31_terry_7a1b42fa", "text": "気が進む決断ではなかった。でも今日は、テリーがいつもと違うと直感した。それに、今さらほかの誰かが追いかけていくとは思えなかった。"}
-{"id": "say:menu31_terry_b5bda122", "text": "（「テリーには助けが必要だ。受け入れられないなら、無理にでも分かってもらうしかない」）"}
+{"id": "say:menu31_terry_b5bda122", "text": "（「テリーにはこっちの助けが必要だ。受け入れられないなら、無理にでも分かってもらうしかない」）"}
 {"id": "say:menu31_terry_906fe370", "text": "「……」"}
 {"id": "say:menu31_terry_ff2570f6", "text": "「そっか……」"}
 {"id": "say:menu31_terry_aa129f99", "text": "キムはおとなしくうなずいて微笑んだ。テリーを追って歩き出し、キムとの間に距離ができた。何か言いたそうだったけど、ただでさえ微妙な状況をこじらせたくなかったのだろう。"}
@@ -2703,7 +2703,7 @@
 {"id": "say:menu31_terry_d0d10eac", "text": "「テリー……今日はどうしたの？　なんか、いつもと――」{w=1}{nw}"}
 {"id": "say:menu31_terry_4a59d408", "text": "「離せ……」"}
 {"id": "say:menu31_terry_ffd30e35", "text": "低いうなり声に近い、すごみのある声だった。"}
-{"id": "say:menu31_terry_1d585620", "text": "「テリー、お願いだ！　何か気になってるんだろ！　話してよ！！」"}
+{"id": "say:menu31_terry_1d585620", "text": "「テリー、お願いだ！　何か悩んでるんだろ！　話してよ！！」"}
 {"id": "say:menu31_terry_cea4ac67", "text": "必死で言い返し、腕をさらに強く引っ張った。"}
 {"id": "say:menu31_terry_a900ad14", "text": "{color=#CA3232}「手を、離せ」{/color}"}
 {"id": "say:menu31_terry_e3c61604", "text": "もう一度言った。今度の声には、むき出しの敵意がこもっていた。"}
@@ -2722,7 +2722,7 @@
 {"id": "say:menu31_terry_7546c54e", "text": "「くだらねえこと言ってんじゃねえ！　誰かのことを心配するふりをしてるのが丸見えなんだよ。そんな見え透いた嘘が、いつまでも通ると思うな！」"}
 {"id": "say:menu31_terry_aabc21fd", "text": "「てめえみてえな奴を、毎日何百人も見てきた。自分の得になるなら、何でも踏み台にしてのし上がる。心配してるような口をきいて、得にならなくなった途端に真っ先に逃げるんだ！」"}
 {"id": "say:menu31_terry_f028d3a0", "text": "「それとも、何しても許されるとでも思って、人が踏み込まれたくないところに平気でずかずか入っていくのか？」"}
-{"id": "say:menu31_terry_db0197fe", "text": "「俺が、クソみてえな冗談にでも見えんのか？！」"}
+{"id": "say:menu31_terry_db0197fe", "text": "「俺はてめえにとっちゃ、いい笑いもんなのかよ？！」"}
 {"id": "say:menu31_terry_96a1302f", "text": "「……」"}
 {"id": "say:menu31_terry_38548385", "text": "「だからお前みたいなゴマすりが一番{color=#CA3232}嫌い{/color}なんだよ！」"}
 {"id": "say:menu31_terry_a05dad56", "text": "「……」"}
@@ -2730,7 +2730,7 @@
 {"id": "say:menu31_terry_d53b70c7", "text": "返事もできないうちに、テリーは森の奥へ入っていった。浜辺に残され、痛む腹を押さえながら、あの言葉を考えた。"}
 {"id": "say:menu31_terry_490b34e1", "text": "何を言い返しても同じだった。聞く気分じゃなかったんだ。それでも……"}
 {"id": "say:menu31_terry_ea947d7c", "text": "胸が痛んだ。"}
-{"id": "say:menu31_terry_9f3cdae3", "text": "テリーの言うとおりだ。少し強引に近づきすぎたかもしれない。プライバシーに踏み込んでいることに、無頓着だった。"}
+{"id": "say:menu31_terry_9f3cdae3", "text": "テリーの言うとおりだ。少し強引に近づきすぎたかもしれない。あいつが踏み込まれたくないところに入り込んでるって、気づいてなかった。"}
 {"id": "say:menu31_terry_1e4efa77", "text": "でも、間違ってもいた。気にかけるふりをしていたとしても、たとえ少しでも、テリーやみんなのことは本当に気にかけていた。"}
 {"id": "say:menu31_terry_b35eace9", "text": "こんなところで死にたくない。みんなだって同じだ。ほかのみんながどう思おうと、今のテリーにどう思われようと、テリーを嫌うつもりは一度もなかった。"}
 {"id": "say:menu31_terry_f641433a", "text": "でも、何より……"}
@@ -2754,7 +2754,7 @@
 {"id": "say:menu31_terry_291f82bd", "text": "一言も出なかった。心配だった。でも、今日初めて、どうでもいいふりをするあの態度が崩れたのを見て、心の奥が少しざわついた。"}
 {"id": "say:menu31_terry_5c887d31", "text": "テリーは手を固く握りしめた。痣のできた拳から血が滴った。"}
 {"id": "say:menu31_terry_b186a0bb", "text": "「俺はただ……もう一度、そばに戻りたかったんだ……」"}
-{"id": "say:menu31_terry_7750fe18", "text": "こらえきれず泣き出して、全身が震えた。いつものような小賢しさも、無表情もなかった。言葉を絞り出すテリーは、無防備で苦しそうだった。"}
+{"id": "say:menu31_terry_7750fe18", "text": "こらえきれず泣き出して、全身が震えた。何か企んでいるような顔でも、平然とした顔でもなかった。言葉を絞り出すテリーは、無防備で苦しそうだった。"}
 {"id": "say:menu31_terry_bc35ed00", "text": "「教えてくれ……」"}
 {"id": "say:menu31_terry_1d6b7ab5", "text": "「俺はどうすればいいんだ、{color=#F7D178}カヤ{/color}……」"}
 {"id": "say:menu31_terry_62a1eb46_3", "text": "「……」"}
@@ -2772,7 +2772,7 @@
 {"id": "say:menu31_terry_62a1eb46_4", "text": "「……」"}
 {"id": "say:menu31_terry_b74ce737", "text": "「それで？　それが何だよ？」"}
 {"id": "say:menu31_terry_94a33d32", "text": "キツネはこちらを射抜くような視線でそう言うと、急に荒く息を吐いた。"}
-{"id": "say:menu31_terry_544c677e", "text": "「は、話したくないなら、分かるよ！」"}
+{"id": "say:menu31_terry_544c677e", "text": "「は、話したくないなら、無理に聞いたりしないよ！」"}
 {"id": "say:menu31_terry_86f687d2", "text": "また怒り出しそうなのを感じ、とっさにそう言った。慌てて立ち上がり、数歩後ずさって、もう行くと示した。"}
 {"id": "say:menu31_terry_a7ddc1d0", "text": "「チッ。だったら、どうして放っとけねえんだよ……」"}
 {"id": "say:menu31_terry_fcbb04db", "text": "感情を抑えきれなかった自分を責めるようなつぶやきだった。"}
@@ -2781,7 +2781,7 @@
 {"id": "say:menu31_terry_5c78bd88", "text": "テリーが言い終わらないうちに、唾を飛ばして怒鳴った。喉が痛くなり、自分の声の余韻で両耳がきんきんした。"}
 {"id": "say:menu31_terry_90675e92", "text": "胸の中に火がついた。引き金に指をかけた銃みたいに、今にも全部ぶちまけそうだった。"}
 {"id": "say:menu31_terry_3f6ec4b3", "text": "「向こうでのささやかな暮らしが、こっちには大事だったんだ。少しでも長く生きようともがいて、何が悪い！」"}
-{"id": "say:menu31_terry_037a2f31", "text": "「こっちのこと、さんざんクソみたいに言ってくれたけど、気持ちなんか分かってないだろ！？　このクソみたいな島に取り残されたみんなと、自分は何が違うっていうんだよ！？」"}
+{"id": "say:menu31_terry_037a2f31", "text": "「こっちのことをさんざん悪く言ってくれたけど、どんな気持ちかなんて分かってないだろ！？　このクソみたいな島に取り残されたほかのみんなと、テリーは何が違うっていうんだよ！？」"}
 {"id": "say:menu31_terry_798326be", "text": "鬼教官のようにまくしたてながら、顔を突き出した。テリーの顔まで、あとほんの数センチだった。"}
 {"id": "say:menu31_terry_7b0f0dac", "text": "「言うとおり、少し立ち入りすぎたかもしれない……でも心配だからに決まってるだろ！　みんなのことはまだよく知らないけど、平気で人を見捨てられるほど冷酷な化け物じゃない！」"}
 {"id": "say:menu31_terry_e788bd87", "text": "「テリーみたいに一人で出ていって、みんながどうなろうが放っておくなんて、こっちにはできない」"}
@@ -2806,7 +2806,7 @@
 {"id": "say:menu31_terry_599ac803", "text": "「いつもの意地悪に付き合う気分じゃないよ、キツネ。何か考えてるなら、さっさと言ってくれない？　時間がもったいないんだ」"}
 {"id": "say:menu31_terry_70dd7528", "text": "いらいらしながら言った。このクソ野郎は、いきなり腹を殴ったことを悪いとも思ってない。何で、まだこんな奴と一緒にいるんだっけ？"}
 {"id": "say:menu31_terry_354e4b30", "text": "「一言、ごめんって言ってくれればいいんだけどね」"}
-{"id": "say:menu31_terry_d751d5fe", "text": "「謝ってもらって当然と思ってるとはな、そりゃ気の毒に」"}
+{"id": "say:menu31_terry_d751d5fe", "text": "「ごめんな。謝ってもらって当然だと思ってるなんて、気の毒でな」"}
 {"id": "say:menu31_terry_895d8cbf", "text": "テリーはそう突っぱね、また横を向いた。"}
 {"id": "say:menu31_terry_1dda3909", "text": "（「この図々しいキツネめ！」）"}
 {"id": "say:menu31_terry_f3f6b9ec", "text": "「＊ため息＊　そろそろ、何か役に立つことをしようよ」"}
@@ -2820,7 +2820,7 @@
 {"id": "say:menu31_terry_1a3c807a", "text": "「チッ、今度は何だよ！？」"}
 {"id": "say:menu31_terry_d25aecd6", "text": "「あっちの森、前に探ったことある？」"}
 {"id": "say:menu31_terry_a722b68c", "text": "つまずきながらも急いで距離を詰め、大声で尋ねた。"}
-{"id": "say:menu31_terry_d2cc3c9a", "text": "突然、痛みで声が漏れた。腹の辺りがひりひりして、シャツがこすれるだけでも不快だった。"}
+{"id": "say:menu31_terry_d2cc3c9a", "text": "突然、痛みで思わず声が出た。腹の辺りは、シャツで擦れたときみたいにひりひりしていた。"}
 {"id": "say:menu31_terry_53525854", "text": "（「ちっ、とんでもない痣になってるな」）"}
 {"id": "say:menu31_terry_bd7dbc7a", "text": "思わず口に出し、一瞬立ち止まって痛むところを手のひらでなぞった。声を聞いて、テリーが立ち止まり、こちらを見た。"}
 {"id": "say:menu31_terry_62a1eb46_6", "text": "「……」"}
@@ -2846,7 +2846,7 @@
 {"id": "say:menu312_follow_d8e26949", "text": "「ヘビだって？！」"}
 {"id": "say:menu312_follow_5a9d4ccd", "text": "とっさに飛び上がり、テリーを肉の盾にでもするように、がばっとその背後に隠れた。"}
 {"id": "say:menu312_follow_d78b0465", "text": "「ど、どこ！？　どこにいるんだ？！」"}
-{"id": "say:menu312_follow_dad4ad86", "text": "怖くてたまらずそう叫び、腰を固くつかんで、必死で背中にしがみついた。"}
+{"id": "say:menu312_follow_dad4ad86", "text": "怖くてたまらずそう叫び、テリーの腰をぎゅっとつかんで、必死で背中にしがみついた。"}
 {"id": "say:menu312_follow_e1cd1d40", "text": "「落ち着けっつうの！　ただの枝だ、ほら」"}
 {"id": "say:menu312_follow_a96dd864", "text": "そう言って、その枝を遠くへ蹴り飛ばした。"}
 {"id": "say:menu312_follow_75b09b80", "text": "「えっ？？？」"}
@@ -2860,7 +2860,7 @@
 {"id": "say:menu312_follow_4076698d", "text": "恥ずかしさでゆっくり顔を覆い、心の中で泣いた。"}
 {"id": "say:menu312_follow_b4e5f08c", "text": "「今日の騒ぎはもう十分だな。野営地に戻るぞ」"}
 {"id": "say:menu312_follow_2674b695", "text": "渋々ぶつぶつ言いながらも、顔にはあの間抜けなニヤつきが張りついたままだった。"}
-{"id": "say:menu312_follow_d588014b", "text": "うなずくだけで両腕を下ろした。恥ずかしさがまだひりひりして、頬が赤かった。"}
+{"id": "say:menu312_follow_d588014b", "text": "黙ってうなずき、両腕を下ろした。恥ずかしさで、赤くなった頬がまだひりひりした。"}
 {"id": "say:menu312_follow_b9033cf8", "text": "目を合わせるだけでも、腹が立ちそうだった。"}
 {"id": "say:menu312_follow_98bfc721", "text": "「ん？」"}
 {"id": "say:menu312_follow_09fbf85a", "text": "「何を待ってんだ、バカ。さっさと行くぞ」"}
@@ -2871,17 +2871,17 @@
 {"id": "say:menu312_follow_e76938b9", "text": "「な、何でこっちが？」"}
 {"id": "say:menu312_follow_0ac1f46d", "text": "できるだけ心細そうな顔をして、そう言った。"}
 {"id": "say:menu312_follow_6a520eff", "text": "「何だよ～？　ヘビかもしれないって怖いのか～？」"}
-{"id": "say:menu312_follow_911cba9c", "text": "「はあ！？　何で怖がるんだよ！？　いいリーダーは何も怖くない！」"}
-{"id": "say:menu312_follow_11e6052d", "text": "「へえ～。枝一本で俺の後ろに隠れるのが、いいリーダーのやり方ってわけか」"}
+{"id": "say:menu312_follow_911cba9c", "text": "「はあ！？　何で怖がるんだよ！？　こっちは立派なリーダーだぞ。怖いものなんかない！」"}
+{"id": "say:menu312_follow_11e6052d", "text": "「へえ～。枝一本で俺の後ろに隠れるのが、立派なリーダーのやり方ってわけか」"}
 {"id": "say:menu312_follow_af8e33f5", "text": "「た、試しただけだよ！　このおバカ！　あんな分かりやすい手に、まんまと――」"}
 {"id": "say:menu312_follow_ccc2e786", "text": "「じゃあ、お前が立派に噛まれてこいよ～！」"}
-{"id": "say:menu312_follow_a196319c", "text": "からかいながら、軽く押された。"}
+{"id": "say:menu312_follow_a196319c", "text": "テリーはからかうように言って、こっちを軽く押した。"}
 {"id": "say:menu312_follow_f9af9825", "text": "「ま、待って待って！　冗談だよ！　ダメなリーダーだ！　ダメなリーダーです！！！」"}
 {"id": "say:menu312_follow_94d08ef8", "text": "押されてよろめき、叫んだ。何歩かよろよろ前に出て、体勢を立て直した。数メートル前にあるものは、動いていないようだった。"}
 {"id": "say:menu312_follow_83352746", "text": "鮮やかな黄色が木の幹の陰からのぞき、思い浮かんだのは……"}
 {"id": "say:menu312_follow_a75be0ea", "text": "「で、何があった～？　本当にヘビか？」"}
 {"id": "say:menu312_follow_b2bba504", "text": "からかう声が飛んできた。"}
-{"id": "say:menu312_follow_2b96044c", "text": "「ち、違うと思う？！　そうは見えない……そうだといいけど」"}
+{"id": "say:menu312_follow_2b96044c", "text": "「ち、違うと思う？！　ヘビには見えない……違うといいけど」"}
 {"id": "say:menu312_follow_ad596b17_1", "text": "「へっ」"}
 {"id": "say:menu312_follow_a812311a", "text": "用心して木の裏側に回ると、バナナの房らしきものが目に入った。皮は陽の光のように黄色くつやめき、今こそ取り頃に見えた。"}
 {"id": "say:menu312_follow_a2cd135a", "text": "＊ガサガサ＊"}
@@ -2916,7 +2916,7 @@
 {"id": "say:menu312_follow_e72e5150", "text": "「さっき、腹に軽く一発くらっただけで痛いって鳴いてたろ？　痛い目に遭うのが趣味とは思わなかったな」"}
 {"id": "say:menu312_follow_e4d3536b", "text": "「こんなふうに殴られたら、そりゃ痛いよ！！！」"}
 {"id": "say:menu312_follow_78c0cf39", "text": "＊ドスッ＊"}
-{"id": "say:menu312_follow_4c23a79e", "text": "そう言いながら、拳をテリーの肩に当てた。面白くなって笑ったところで、何をしたかに気づいた。"}
+{"id": "say:menu312_follow_4c23a79e", "text": "そう言いながら、拳でテリーの肩を小突いた。面白くてつい笑ったが、そこで何をしたかに気づいた。"}
 {"id": "say:menu312_follow_5a7fc218", "text": "（「やばい、殺される」）"}
 {"id": "say:menu312_follow_62a1eb46_1", "text": "「……」"}
 {"id": "say:menu312_follow_604ec90a", "text": "「い、今のは……その……」"}
@@ -2937,7 +2937,7 @@
 {"id": "say:menu312_follow_a05dad56_1", "text": "「……」"}
 {"id": "say:menu312_follow_b2e41b0f", "text": "「日が沈むまで一時間くらいだな。長くはねえが、ぎりぎり間に合う。火を起こすには焚きつけがいるぞ」"}
 {"id": "say:menu312_follow_e155ed51", "text": "「太陽の位置を見ただけで、時間が分かるの？」"}
-{"id": "say:menu312_follow_cf32287a", "text": "「ああ。お前の脳みそに細胞が一個あれば、それでも覚えられる」"}
+{"id": "say:menu312_follow_cf32287a", "text": "「ああ。お前のたった一個の脳細胞でも覚えられるさ」"}
 {"id": "say:menu312_follow_e2b01e5f", "text": "「腕を目いっぱい前に伸ばして、指を水平線と平行に構えろ。太陽と水平線の間に指が何本入るか数えるんだ」"}
 {"id": "say:menu312_follow_45c1c6c9", "text": "「指一本で十五分。今は四本だ。あとはさすがに計算できるだろ」"}
 {"id": "say:menu312_follow_a05dad56_2", "text": "「……」"}
@@ -2947,13 +2947,13 @@
 {"id": "say:menu312_follow_cabcaa6a", "text": "「頼むよ！　じゃあ、最後のところだけでも？」"}
 {"id": "say:menu312_follow_5a714ba7", "text": "「ダメだ。話をそらしてねえで、火をつけるための枯れ葉を集めろ」"}
 {"id": "say:menu312_follow_2fcc8c29", "text": "言い返そうかと思ったけど、さっきの言い合いがろくな結果にならなかったことを思い出した。ため息をついて、ちょっとした枯れ葉探しに出た。"}
-{"id": "say:menu312_follow_7bafa7d3", "text": "クエストは大して時間がかからなかった。あっという間に、ひと抱えの枯れ葉を手に戻った。野営地の炉の前にひざをつく。案の定、今は燃えるものもなく、火も消えていた。"}
+{"id": "say:menu312_follow_7bafa7d3", "text": "クエストは大して時間がかからなかった。あっという間に、ひとつかみの枯れ葉を手に戻った。野営地の炉の前にひざをつく。案の定、今は燃えるものもなく、火も消えていた。"}
 {"id": "say:menu312_follow_3cf35603", "text": "「じゃあ、せめてたき火の起こし方を教えてくれる？　ここで火を起こせるのがテリーだけじゃ、面倒でしょ」"}
 {"id": "say:menu312_follow_bfc3a85e", "text": "テリーは最初、目を細めた。やがて考え込むような顔になり、長いため息をついた。足先で地面をせわしなく叩きながら、真剣に考えているようだった。"}
 {"id": "say:menu312_follow_1d17d302", "text": "「チッ、火の起こし方を教えたら、もう俺に絡まねえか？」"}
 {"id": "say:menu312_follow_a0ca5836", "text": "にっと歯を見せて笑った。急にわくわくして、毛がぞわぞわした。満面の笑みのまま、すぐにうなずいた。"}
 {"id": "say:menu312_follow_4298f873", "text": "「約束する！」"}
-{"id": "say:menu312_follow_57d9db51", "text": "テリーは、今までで一番疑わしそうな顔でこっちを見た。"}
+{"id": "say:menu312_follow_57d9db51", "text": "テリーは、今まで見たことがないほど疑いのこもった目でこっちを見た。"}
 {"id": "say:menu312_follow_62a1eb46_3", "text": "「……」"}
 {"id": "say:menu312_follow_56407e6c", "text": "「ああ、信じられるかよ。あと、下がれ。お前のデカい尻で手元が暗い」"}
 {"id": "say:menu312_follow_7c03599a", "text": "目をぐるりと回しながら言った。"}
@@ -2981,7 +2981,7 @@
 {"id": "say:terrycutchance_d2182615", "text": "「水、水がいる！」"}
 {"id": "say:terrycutchance_5d30dba0", "text": "すぐに立ち上がり、きれいな水を求めて野営地を駆け回った。幸い、寝場所のそばのボトルに飲み水が残っていた。"}
 {"id": "say:terrycutchance_fc1c8c83", "text": "ボトルを持って、すぐにテリーのもとへ駆け戻った。"}
-{"id": "say:terrycutchance_e0909e98", "text": "「手を貸して！」"}
+{"id": "say:terrycutchance_e0909e98", "text": "「その手、出して！」"}
 {"id": "say:terrycutchance_ed6d1c01", "text": "「はあ！？　大丈夫だっつっただろ！」"}
 {"id": "say:terrycutchance_8afb120e", "text": "二度も聞く気はなく、テリーの腕をひったくるようにつかんだ。血の出ている親指を見て、きれいな水を傷にかけた。"}
 {"id": "say:terrycutchance_88c12fcb", "text": "「……」"}
@@ -3000,7 +3000,7 @@
 {"id": "say:ch3_day_catch_knife_11946467", "text": "「とっさによく動いたな。それくらいは認めてやるよ……」"}
 {"id": "say:after_terrycut_62a1eb46", "text": "「……」"}
 {"id": "say:after_terrycut_45cd9b89", "text": "「ありがとよ……」"}
-{"id": "say:after_terrycut_a9630e82", "text": "そう褒めてから作業に戻ったが、さっきよりずっと落ち着いた手つきだった。"}
+{"id": "say:after_terrycut_a9630e82", "text": "礼を言って作業に戻ったが、さっきよりずっと落ち着いた手つきだった。"}
 {"id": "say:after_terrycut_2b24def9", "text": "「い、いや、大したことないよ。あんまり手が速いから、怖くなっただけ。それで、さっきの続きは？」"}
 {"id": "say:after_terrycut_35267b56", "text": "「そうだな……次は、穴を掘るみたいに棒を回すんだ」"}
 {"id": "say:after_terrycut_1854f0d0", "text": "そう言いながら、棒の下端だけが出るように、両手のひらで縦にきちんと挟んだ。"}
@@ -3016,9 +3016,9 @@
 {"id": "say:after_terrycut_fe33d8ea", "text": "「は、はいっ！！」"}
 {"id": "say:after_terrycut_c5595537", "text": "そう口走り、急いでテリーと同じように棒を挟んだ。テリーは手首をそっとつかみ、棒を握るように導いてくれた。"}
 {"id": "say:after_terrycut_38b85228", "text": "「こう持つんだ……」"}
-{"id": "say:after_terrycut_6d808224", "text": "人形遣いが芝居を始めるときみたいに、こちらの手首を持ったまま、小声でそう言った。手を包み込むように重ねられ、意図せず、やさしく手の毛を撫でられた。"}
+{"id": "say:after_terrycut_6d808224", "text": "人形遣いが芝居を始めるときみたいに、テリーはこっちの手首を持ったまま、小声でそう言った。包み込むように手を重ねると、何気ないその動きで、こっちの手の毛をそっと撫でた。"}
 {"id": "say:after_terrycut_c938bd94", "text": "「それから……」"}
-{"id": "say:after_terrycut_310d5c70", "text": "アカギツネは両手首をゆっくり前後に動かし始めた。手の中で棒が回るようにしながら、下の火きり板をしっかり押せるよう手を添えてくれた。"}
+{"id": "say:after_terrycut_310d5c70", "text": "アカギツネはこっちの両手首をゆっくり前後に動かし始めた。手のひらの間で棒が回り、その棒を下の火きり板にしっかり押しつけられるよう、手を添えてくれた。"}
 {"id": "say:after_terrycut_97a50576", "text": "「ちゃんと持ってみろ。けがするぞ」"}
 {"id": "say:after_terrycut_a05dad56", "text": "「……」"}
 {"id": "say:after_terrycut_5637e0ba", "text": "「そうだ。その動きを繰り返せ。回しながら、少し押すんだ」"}
@@ -3042,7 +3042,7 @@
 {"id": "say:menu312_proudguider_0046b486", "text": "「今の、ちゃんと頭に入っただろうな」"}
 {"id": "say:menu312_proudguider_f2795819", "text": "「ちょっと！　そんな簡単には――」"}
 {"id": "say:menu312_proudguider_b5b3b71d", "text": "「ぷっ、何期待してんだか。お前のことだから、明日には全部忘れてんだろ……」"}
-{"id": "say:menu312_proudguider_fa42670b", "text": "「ふん、一生できるくらい覚えたよ。疑ったことを後悔するからね！　絶対！」"}
+{"id": "say:menu312_proudguider_fa42670b", "text": "「ふん、これから一生だって火を起こせるよ。疑ったことを後悔するからね！　絶対！」"}
 {"id": "say:menu312_proudguider_bc9f02dc", "text": "うまくいったことをかみしめ、胸に自信がこみ上げた。"}
 {"id": "say:menu312_proudguider_fb8324cf", "text": "「へっ～」"}
 {"id": "say:menu312_proudguider_10087129", "text": "テリーが、心からの笑みを向けてきた。こんな一面があるなんて、思ってもいなかった。いつもこうだったら、みんなももっと好きになるだろうに。"}
@@ -3090,7 +3090,7 @@
 {"id": "say:menu312_proudguider_f2593ccb", "text": "「あ、ありがとう」"}
 {"id": "say:menu312_proudguider_a67a7ba9", "text": "「はいはい、もう俺の前から消えろ、この変人」"}
 {"id": "say:menu312_proudguider_9171a7c7", "text": "しばらく親指でナイフの柄をなぞって、ちらっと見てからポケットにしまった。何でそこまで受け取らせたかったのかは分からない。でも、相手はテリーだ。考えるのをやめた。"}
-{"id": "say:menu312_proudguider_6387dab8", "text": "そう思うと笑みがこぼれた。夜空を見上げると、またたく星が黙って夜の闇を迎えるかのようだった。この先、自分に何が待ち受けているかなんて知らなかった。"}
+{"id": "say:menu312_proudguider_6387dab8", "text": "そう思うと笑みがこぼれた。夜空を見上げると、またたく星が黙って夜の闇を迎えるかのようだった。この先、どんな恐ろしいことが待っているかも知らずに。"}
 {"id": "say:menu312_camp_a5440767", "text": "自分の不甲斐なさにうめきながら、ただ首を横に振った。"}
 {"id": "say:menu312_camp_0604125c", "text": "「いいよ、一人で戻る」"}
 {"id": "say:menu312_camp_d8448622", "text": "「……」"}
@@ -3100,14 +3100,14 @@
 {"id": "say:menu312_camp_075512d7", "text": "「じゃあ、すぐ戻る。野営地にいろ。どこにも行くなよ。戻ったら様子を見にくるからな」"}
 {"id": "say:menu312_camp_3a61ca3d", "text": "そこで別れた。テリーは森へ向かい、こっちはゆっくりと野営地へ戻った。背を向けたあとも、離れたところから見守ってくれている姿がちらっと見えた。"}
 {"id": "say:menu312_camp_c9ac2513", "text": "妙なやり方ではあるけど、気にかけてはくれるんだな。"}
-{"id": "say:menu312_camp_a225e753", "text": "テリーを残し、テリーにはその辺りの森をもう少し深く探ってもらって、一人で野営地へ戻った。"}
+{"id": "say:menu312_camp_a225e753", "text": "テリーはその辺りの森をもっと奥まで探りに行き、こっちは一人で野営地へ戻った。"}
 {"id": "say:menu312_camp_a05dad56", "text": "「……」"}
 {"id": "say:menu312_camp_f48f1dd2", "text": "みんながいないと妙に静かで、寂しさがじわじわこみ上げた。"}
 {"id": "say:menu312_camp_833dcd5a", "text": "「＊ため息＊　テリーについていけばよかったな……」"}
 {"id": "say:menu312_camp_1a1e4b5b", "text": "ほどなくして、テリーがバナナの房を腕に抱えて野営地に戻った。大したことは言わなかった。でも戻ってきてくれただけで、胸のつかえが少し取れた。"}
 {"id": "say:menu312_camp_8a312d98", "text": "辺りが暗くなり始めると、テリーはたき火の支度を始めた。手伝えと言ったのに、結局、諦めたようにため息をついた。"}
 {"id": "say:menu312_camp_78bab2a1", "text": "「分かった。俺から三フィートは離れてろ」"}
-{"id": "say:menu312_camp_3c56e3c3", "text": "ぶつぶつ文句を言いながらも、テリーが一から火を起こすのを黙って見ていた。"}
+{"id": "say:menu312_camp_3c56e3c3", "text": "不満ではあったけど、テリーが一から火を起こすのを黙って見ていた。"}
 {"id": "say:menu312_camp_9f1134f5", "text": "みんなが帰ってくるのを待ちながら火の番をした。一分たつごとに、みんなのことがますます心配になった。"}
 {"id": "say:menu312_merge_a2cd135a", "text": "＊ガサガサ＊"}
 {"id": "say:menu312_merge_00755eab", "text": "「あああ、やっと着いた！！！　これ以上やってられないよ！」"}
@@ -3116,7 +3116,7 @@
 {"id": "say:menu312_merge_08bfdd90", "text": "「みんなはどうか知らないけど、あの暗闇の中で、遠くからたき火に気づけてよかったよ。またあそこで迷うのは想像もしたくない」"}
 {"id": "say:menu312_merge_a229e551", "text": "「帰り道で迷ったの？」"}
 {"id": "say:menu312_merge_f74f0b47", "text": "「うん……気づいたら暗くなってて。かすかにたき火が見えるまで、しばらく歩き回ったんだ」"}
-{"id": "say:menu312_merge_88ac0c6e", "text": "「じゃあ、たき火を作ってくれたテリーにお礼を言ってね」"}
+{"id": "say:menu312_merge_88ac0c6e", "text": "「それなら、火を起こしてくれたテリーのおかげだね」"}
 {"id": "say:menu312_merge_df708e5a", "text": "「そういえば、テリーは……あのキツネ、どこにいるの？」"}
 {"id": "say:menu312_merge_8e9cf9b0", "text": "野営地にこっちが一人でいるのに気づき、ホッキョクグマが尋ねた。"}
 {"id": "say:menu312_merge_37c24c9a", "text": "「さあな、[pov]を散々困らせてから、どっか行ったんじゃないの～」"}
@@ -3137,7 +3137,7 @@
 {"id": "say:menu312_merge_8bd0ce7e", "text": "「あ、あれは……その……」"}
 {"id": "say:menu312_merge_a8d3e438", "text": "「ああ、どうでもいい。いつもの場所に行くから、邪魔すんなよ」"}
 {"id": "say:menu312_merge_be7eda15", "text": "カワウソはキツネが脇を通り過ぎるのを目で追った。次に、顔を寄せて耳打ちしてきた。"}
-{"id": "say:menu312_merge_5491a7da", "text": "「なあ、[pov]？　テリー、頭でも打ったのか？　いつもほど俺を怒鳴らないんだけど」"}
+{"id": "say:menu312_merge_5491a7da", "text": "「なあ、[pov]？　テリー、頭でも打ったのか？　俺にいつもほど怒鳴らなかったぞ」"}
 {"id": "say:menu312_merge_c880b897", "text": "「さあ。疲れてるんじゃない？」"}
 {"id": "say:menu312_merge_4a453a87", "text": "何度も練習した言い訳を、ぬけぬけと口にした。今日テリーとの間であったことは、人に話すものじゃない気がした。"}
 {"id": "say:menu312_merge_3117b520", "text": "「まあ、全員そろってよかったよ。この人数じゃ、捜索に出ても、見知らぬ森でこっちが迷っちゃうからね」"}
@@ -3160,7 +3160,7 @@
 {"id": "say:menu312_merge_241297f5", "text": "「君と……」"}
 {"id": "say:menu312_merge_906fe370", "text": "「……」"}
 {"id": "say:menu312_merge_ff2570f6", "text": "「そっか……」"}
-{"id": "say:menu312_merge_20332b67", "text": "キムは最後まで言わずに口をつぐみ、少し気落ちしたような声でそう言った。誰かに気づかれる前に、すぐ笑って取り繕った。"}
+{"id": "say:menu312_merge_20332b67", "text": "キムは言葉を最後まで続けず、そう言ったときには少し気落ちした顔をしていた。誰かに気づかれる前に、すぐ笑って取り繕った。"}
 {"id": "say:menu312_merge_630ddf5a", "text": "「あ、ううん。それはテリーが見つけたんだ」"}
 {"id": "say:menu312_merge_e90a176c", "text": "「え？　テリーの後を追ったんじゃなかったの？」"}
 {"id": "say:menu312_merge_697928e9", "text": "「追ったよ。ただ……」"}
@@ -3184,7 +3184,7 @@
 {"id": "say:menu312_merge_0265c58b", "text": "テリーが急に考えを変えるとは誰も思っていなかったので、みんな呆気に取られた。"}
 {"id": "say:menu312_merge_4c5397f0", "text": "「じゃ、じゃあ明日、もう一度あの滝を探して、新しい野営地へ移る準備をしよう」"}
 {"id": "say:menu312_merge_d7d8fcdd", "text": "「みんな、まず夕飯にして、今のうちに体力を温存しよう。明日は長い一日になるよ」"}
-{"id": "say:menu312_merge_b7b54c94", "text": "「やっとだ！　お腹が鳴りすぎて、自分の腹を食べ始めるかと思ったよ」"}
+{"id": "say:menu312_merge_b7b54c94", "text": "「やっとだ！　あんまりお腹が鳴るから、胃袋が自分で自分を食べ始めるかと思ったよ」"}
 {"id": "say:menu312_merge_6318a36c", "text": "みんなでベルのぼやきに笑いながら、自分の分を食べた。幸い、探索に出たみんなが滝の辺りから魚を何匹か持ち帰ってくれた。テリーと二人で見つけたバナナと合わせれば、あと一日は持つだろう。"}
 {"id": "say:menu312_merge_ba9326d5", "text": "夕飯のあと、満足そうなため息がそろって漏れた。みんなはたき火の周りから散って、それぞれの場所でようやく休むことにした。自分だけが残ってキムの向かいに座った。二人の間で、たき火が黙って見守っていた。"}
 {"id": "say:menu312_merge_cb32e418", "text": "「うまくいったね……」"}
@@ -3202,7 +3202,7 @@
 {"id": "say:menu312_merge_925e6469", "text": "「ん？」"}
 {"id": "say:menu312_merge_906fe370_5", "text": "「……」"}
 {"id": "say:menu312_merge_3735aa1e", "text": "「やっぱり、今のは忘れて」"}
-{"id": "say:menu312_merge_c6212bbe", "text": "キムは何か言いかけて、ためらっているようだった。気にはなったけど、それ以上聞かなかった。一緒に火のそばに残り、暖を取りながら、冷たい夜がゆっくり過ぎていった。"}
+{"id": "say:menu312_merge_c6212bbe", "text": "キムは何か言いかけて、ためらっているようだった。気にはなったけど、それ以上聞かなかった。冷え込む夜がゆっくり過ぎるなか、二人で火のそばに残って暖を取った。"}
 {"id": "say:menu31_end_e850188a", "text": "野営地の様子を見回した。仲間のほとんどが、それぞれの寝場所でもう眠っていた。"}
 {"id": "say:menu31_end_a710db0c", "text": "今夜はそよ風が吹いていた。目の前でたき火が燃えているおかげで、過ごしやすい暖かさだった。"}
 {"id": "say:menu31_end_22e6e060", "text": "たき火のそばに座っているのは、キムとテリーと自分だけだ。キムは何かを恋しがるような目で炎を見つめていた。"}
@@ -3252,8 +3252,8 @@
 {"id": "say:menu32_kim_da0a5710", "text": "「そっか」"}
 {"id": "say:menu32_kim_906fe370_2", "text": "「……」"}
 {"id": "say:menu32_kim_042d6901", "text": "キムが何か言いかけたちょうどそのとき、強い風が二人を吹き抜けた。"}
-{"id": "say:menu32_kim_130031d9", "text": "「正直、テリーが少しうらやましいな……」"}
-{"id": "say:menu32_kim_71a8c471", "text": "「えっと、力があって筋肉質な人が好きかな。ちゃんと見た目にも気を遣う人」"}
+{"id": "say:menu32_kim_130031d9", "text": "「正直、テリーがかなりうらやましいよ……」"}
+{"id": "say:menu32_kim_71a8c471", "text": "「えっと、力があって筋肉質な男の人が好きかな。ちゃんと見た目にも気を遣う人」"}
 {"id": "say:menu32_kim_3778edab", "text": "「へえ？　もっと聞かせて～」"}
 {"id": "say:menu32_kim_c045693c", "text": "「うーん、頼りになって、いつも人に優しい人？　何もかも魅力的で、胸がどきどきするような……」"}
 {"id": "say:menu32_kim_6ad50b6d", "text": "「僕みたいな人～？」"}
@@ -3263,11 +3263,11 @@
 {"id": "say:menu32_kim_906fe370_3", "text": "「……」"}
 {"id": "say:menu32_kim_e78294e4", "text": "「君は……」"}
 {"id": "say:menu32_kim_52fc8c6d", "text": "キムが問いを言い終える寸前、強い風が二人を吹き抜けた。"}
-{"id": "say:menu32_kim_3569c01a", "text": "「体の大きな人が好き。うんと大きくて、守ってくれるくらい大きい人」"}
+{"id": "say:menu32_kim_3569c01a", "text": "「体の大きな男の人が好き。うんと大きくて、こっちを守ってくれそうなくらい大きい人」"}
 {"id": "say:menu32_kim_8ddb01fa", "text": "「筋肉があって大きいってこと？」"}
-{"id": "say:menu32_kim_763df96f", "text": "「それはどっちでもいいんだ。大きな人に抱きつくと気持ちいいよ！　ふわふわの大きな枕みたいで！」"}
+{"id": "say:menu32_kim_763df96f", "text": "「筋肉質じゃなくてもいいんだ。体の大きな男の人とくっつくのって気持ちいいよ！　大きなふわふわの枕みたいで！」"}
 {"id": "say:menu32_kim_ddf06a8c", "text": "「うーん……」"}
-{"id": "say:menu32_kim_fc788ec0", "text": "「抱きつく、ね。よければいつでも僕に抱きついていいよ」"}
+{"id": "say:menu32_kim_fc788ec0", "text": "「くっつく、か。よければ僕とも、いつでもそうしていいよ」"}
 {"id": "say:menu32_kim_f2caf2a9", "text": "「え、えっ！？　な、何言って――」"}
 {"id": "say:menu32_kim_65868bc1", "text": "「あはは。ただくっつくだけだよ。特別な意味なんてなくていい」"}
 {"id": "say:menu32_kim_a05dad56_4", "text": "「……」"}
@@ -3277,8 +3277,8 @@
 {"id": "say:menu32_kim_a44d9aea", "text": "「でも、特別な意味があったらうれしいな……」"}
 {"id": "say:menu32_kim_0e833e33", "text": "「……実は、考えたこともなかった……」"}
 {"id": "say:menu32_kim_f642e965", "text": "「本当？　少しも？」"}
-{"id": "say:menu32_kim_ea635d9c", "text": "「うん、今のところ、これといった好みは思いつかない。好きになったときは、好きになるんじゃないかな」"}
-{"id": "say:menu32_kim_cf6590ce", "text": "「じゃあ、僕は好き？」"}
+{"id": "say:menu32_kim_ea635d9c", "text": "「うん、今のところ、これといった好みは思いつかない。好きになるときは、自然に好きになるんじゃないかな」"}
+{"id": "say:menu32_kim_cf6590ce", "text": "「じゃあ、僕のことは好き？」"}
 {"id": "say:menu32_kim_f2fabd55", "text": "「ちょ、ちょっと。からかわないでよ」"}
 {"id": "say:menu32_kim_85da2d75", "text": "「あはは……」"}
 {"id": "say:menu32_kim_906fe370_5", "text": "「……」"}
@@ -3312,15 +3312,15 @@
 {"id": "say:menu32_terry_6a7c0466", "text": "「へっ、なかなか見どころのある奴だな～」"}
 {"id": "say:menu32_terry_5c64262b", "text": "「＊ため息＊　最初に追い払えなかったら、いつもこんな面倒な話し方をするの？」"}
 {"id": "say:menu32_terry_353bab3b", "text": "少し気になって、そう尋ねた。"}
-{"id": "say:menu32_terry_722a5ae1", "text": "「まあ、お前みたいなうっとうしい獣人を追い払うには効くからな。お前はやればやるほど懐くみてえだけど」"}
+{"id": "say:menu32_terry_722a5ae1", "text": "「まあ、お前みたいなうっとうしい獣人を追い払うには効くからな。お前だけは、俺がやればやるほど懐くみてえだけど」"}
 {"id": "say:menu32_terry_8cb229a3", "text": "「俺に惚れてんのかと、思いかけたぞ～」"}
 {"id": "say:menu32_terry_08262cb0", "text": "テリーも問いかけるように返した。険しい顔で隠そうとしても、口元にはニヤつきが浮かんできていた。"}
 {"id": "say:menu32_terry_7bb1b964", "text": "「あ、あれは――」"}
 {"id": "say:menu32_terry_46795724", "text": "黙り込んだ。自分の言い方がまずかったとようやく気づいたのもあるし、この嫌な奴、余計なところで妙に冗談がうまいと分かってしまったのもある。"}
-{"id": "say:menu32_terry_225e9b96", "text": "「どうした？　キツネに舌を取られたか？　それとも次は、槍の回し方でも教えてほしいか？」"}
+{"id": "say:menu32_terry_225e9b96", "text": "「どうした？　キツネ相手だと舌が回らねえか？　それとも次は、槍の回し方でも教えてほしいか？」"}
 {"id": "say:menu32_terry_25303728", "text": "からかい半分、おどけた声でそう言い、岩の後ろから木の槍を取り出した。柄は頑丈そうだが、針みたいに鋭い穂先に目が釘づけになった。"}
 {"id": "say:menu32_terry_df7d229d", "text": "「ちょっと！　それ、しまってよ！」"}
-{"id": "say:menu32_terry_70b32b8a", "text": "不意にそんなものを見せられて、のけぞりながら言った。物騒な穂先から上体が勝手に逃げた。"}
+{"id": "say:menu32_terry_70b32b8a", "text": "不意にそんなものを見せられて、のけぞりながら言った。物騒な穂先を避けようと、反射的に上体を引いていた。"}
 {"id": "say:menu32_terry_d877341b", "text": "「ああ、悪かったな。いきなり顔の前でおっ立てるもんじゃなかったな」"}
 {"id": "say:menu32_terry_323bd54b", "text": "謝るように言いながら、顔には満面の笑みがあった。次の瞬間、仮面を取るようにその笑みを消した。"}
 {"id": "say:menu32_terry_88c12fcb", "text": "「……」"}
@@ -3372,12 +3372,12 @@
 {"id": "say:chapter4_813224fa", "text": "「あ、そうだ」"}
 {"id": "say:chapter4_417b7f83", "text": "「ん？」"}
 {"id": "say:chapter4_1490ec8e", "text": "「ケンカは……しないようにね？」"}
-{"id": "say:chapter4_c5b1f8b0", "text": "「ああもう！　いいから行けよ！　崖から落ちようが知らねえからな！」"}
+{"id": "say:chapter4_c5b1f8b0", "text": "「ああもう！　いいからとっとと行けよ！　崖からでも飛び降りてろ、知ったこっちゃねえ！」"}
 {"id": "say:chapter4_1a20ef3e", "text": "キツネは不機嫌に、少し舌の回らない声でつぶやいた。テリーの朝の機嫌の悪さにキムは笑い、それからこちらに目を戻した。"}
 {"id": "say:chapter4_7e60c628", "text": "「あんまり長くならないようにね。出発前の荷造り、手伝ってほしいから。いい？」"}
 {"id": "say:chapter4_87c885a3", "text": "きちんと計画を練った人らしい、落ち着いた口ぶりだった。"}
 {"id": "say:chapter4_a1272fea", "text": "この対照ぶりに、笑いをかみ殺した。陰と陽を現実の人物にしたら、きっとこんな感じなのだろう。"}
-{"id": "say:chapter4_0aee3f11", "text": "キムにさっと了解のうなずきを返し、反対を向いて散歩に出た。"}
+{"id": "say:chapter4_0aee3f11", "text": "キムに軽くうなずいて了解を伝え、背を向けて散歩に出た。"}
 {"id": "say:chapter4_6ffd44a8", "text": "「じゃあ、またあとでね～」"}
 {"id": "say:chapter4_644b1e9b", "text": "一歩ごとに砂がかすかに舞い、日差しの穏やかな暖かさに、朝の風の涼しさが心地よかった。"}
 {"id": "say:chapter4_44a521f7", "text": "この数日で、危険なときにも、ささやかな喜びを見つけることを覚えた。命ははかないのだから、戦うか逃げるかを迫られずに済むひとときを、大事にしたほうがいい。"}
@@ -3392,7 +3392,7 @@
 {"id": "say:chapter4_f57ec3e0", "text": "息が苦しくなくなったのと同時に、さっきの奇妙な感覚も消えていった。"}
 {"id": "say:chapter4_734137f9", "text": "落ち着きを取り戻し、ゆっくりと目を開けた。"}
 {"id": "say:chapter4_a05dad56", "text": "「……」"}
-{"id": "say:chapter4_d3f0af94", "text": "「全部気のせいだよ、[pov]。疑心暗鬼で頭をおかしくするな……」"}
+{"id": "say:chapter4_d3f0af94", "text": "「全部気のせいだよ、[pov]。疑心暗鬼に振り回されるな……」"}
 {"id": "say:chapter4_2bfab32f", "text": "信じられない思いで首を振り、鼻を鳴らして野営地へ向かった。全部、ただの気のせいであってほしかった。"}
 {"id": "say:chapter4_62eb1a13", "text": "ほどなく野営地に戻ると、ちょうどみんなが荷造りの準備をしていた。最初にこちらに気づいたのは、ウサギだった。"}
 {"id": "say:chapter4_bc9e946b", "text": "「おはようございます、[pov]。散歩はどうでしたか？」"}
@@ -3436,14 +3436,14 @@
 {"id": "say:chapter4_ce300ad3", "text": "「足でも折ってこい」"}
 {"id": "say:chapter4_34f86d21", "text": "テリーは平坦な声でそう言い、手の甲を向けて二人を追い払うように振った。"}
 {"id": "say:chapter4_906fe370", "text": "「……」"}
-{"id": "say:chapter4_47014717", "text": "「そう言われると、幸運を祈ってるのか、文字どおりの意味で言ってるのか、分からないね」"}
+{"id": "say:chapter4_47014717", "text": "「『足でも折ってこい』って、幸運を祈る決まり文句のつもり？　それとも本気で言ってる？」"}
 {"id": "say:chapter4_2a90d3a2", "text": "「どっちだと思う？」"}
 {"id": "say:chapter4_46d75576", "text": "悪魔じみた笑みを浮かべた。"}
 {"id": "say:chapter4_1153e3b7", "text": "「僕は――」"}
 {"id": "say:chapter4_01afee98", "text": "「はい、二人ともそこまで。朝っぱらからやめてよ。やることは山ほどあるんだから」"}
 {"id": "say:chapter4_7965d91d", "text": "「チッ……」"}
 {"id": "say:chapter4_528e139e", "text": "「お二人で行って、本当に大丈夫ですか？」"}
-{"id": "say:chapter4_8901e898", "text": "「大丈夫だろ……また誰かが分をわきまえねえことを考えなきゃな……」"}
+{"id": "say:chapter4_8901e898", "text": "「大丈夫だろ……また誰かが、自分の手に余ることに手を出したりしなけりゃな……」"}
 {"id": "say:chapter4_013c349f", "text": "テリーはキムを真正面から見て言った。"}
 {"id": "say:chapter4_906fe370_1", "text": "「……」"}
 {"id": "say:chapter4_8545bc0d", "text": "「（テリーはまだ、キムがみんなのことを決めるのを警戒してるみたいだ）」"}
@@ -3516,17 +3516,17 @@
 {"id": "say:chapter4_beru_start_07e2bc44", "text": "「ねえ、[pov]？」"}
 {"id": "say:chapter4_beru_start_6fc0cee5", "text": "「な――」"}
 {"id": "say:chapter4_beru_start_46a1b57c", "text": "＊バシッ＊"}
-{"id": "say:chapter4_beru_start_1b9cdb74", "text": "油断していた背中を、キムが励ますようにバシッと叩いた。驚いて声が出た。"}
+{"id": "say:chapter4_beru_start_1b9cdb74", "text": "不意にキムが、元気づけるように背中をバシッと叩いた。驚いて声が出た。"}
 {"id": "say:chapter4_beru_start_b045d3c7", "text": "「行ってこい、トラ！」"}
 {"id": "say:chapter4_beru_start_a297bc54", "text": "きっぱりと言い、もう一度、自分の槍をこちらに差し出した。"}
 {"id": "say:chapter4_beru_start_d2fb39e6", "text": "うなずいて手を伸ばし、キムから槍を受け取ると、ある白いホッキョクグマの後を追った。"}
-{"id": "say:chapter4_beru_start_337153d5", "text": "「おーい、遠くまで行きすぎないでよ！？　僕たちの探検の分も残しておいて！」"}
+{"id": "say:chapter4_beru_start_337153d5", "text": "「おーい、遠くまで行きすぎないでよ！？　僕たちにも探検の楽しみを残しといてね！」"}
 {"id": "say:chapter4_beru_start_867f31fb", "text": "そう叫んだ声を背に、すぐに森の濃い茂みの中へ姿を消した。"}
 {"id": "say:chapter4_beru_start_906fe370_2", "text": "「……」"}
 {"id": "say:chapter4_beru_start_aaf23219", "text": "「手伝う気はあるのか？　それとも一日中そこに突っ立ってんのか？」"}
 {"id": "say:chapter4_beru_start_906fe370_3", "text": "「……」"}
 {"id": "say:chapter4_beru_start_260e4073", "text": "「何だろうね……あの二人が心配でならないんだ」"}
-{"id": "say:chapter4_beru_start_a0704345", "text": "「[pov]は行動する奴だ。本当に必要なときにだけ動くだろう。あっちでも、二人の身の安全には気をつけるはずだ」"}
+{"id": "say:chapter4_beru_start_a0704345", "text": "「[pov]は、いざってときに動ける奴だ。必要もねえのに動いたりはしねえよ。あっちでも、二人の身の安全はちゃんと考えるはずだ」"}
 {"id": "say:chapter4_beru_start_906fe370_4", "text": "「……」"}
 {"id": "say:chapter4_beru_start_ca069d0c", "text": "キムは、もう見えなくなった仲間たちの姿を追うように、見知らぬ森をじっと見つめて考え込んだ。一方、こっちは、この先目にするものに心の準備なんてできていなかった。"}
 {"id": "say:chapter4_beru_start_a2cd135a", "text": "＊ガサガサ＊"}
@@ -3540,7 +3540,7 @@
 {"id": "say:chapter4_beru_start_938ba63b", "text": "「うーん……どうしたら失敗せずに済むかな？　チームを率いるどころか、誰かを引っぱったこともないのに……」"}
 {"id": "say:chapter4_beru_start_ae3d10be", "text": "「こんなとき、キムならどうする？」"}
 {"id": "say:chapter4_beru_start_bef51e43", "text": "「考えろ、ベル、考えろ！　キムみたいに、キムみたいに……」"}
-{"id": "say:chapter4_beru_start_6f0b6077", "text": "「キムに……なりきる……」"}
+{"id": "say:chapter4_beru_start_6f0b6077", "text": "「キム……みたいに……なる……」"}
 {"id": "literal:game/chapter4.rpy:629:56", "text": "コスプレ衣装が解放されました！"}
 {"id": "say:chapter4_beru_start_599c7c5f", "text": "「ベルならできる！　だから君に任せたんだよ！」"}
 {"id": "say:chapter4_beru_start_13a9485d", "text": "「うーん……どうかな……」"}
@@ -3548,7 +3548,7 @@
 {"id": "say:chapter4_beru_start_0590a574", "text": "「ほ、本当？」"}
 {"id": "say:chapter4_beru_start_7fa38922", "text": "「そうさ。僕がいつも言ってるだろ。『心が落ち着けば、頭も冴える。』って」"}
 {"id": "say:chapter4_beru_start_6ddafabf", "text": "「心が落ち着けば、頭も冴える。分かった！」"}
-{"id": "say:chapter4_beru_start_90255ec1", "text": "「わ、私もベルならできると思います。とっても強いですし、キムよりず、ずっと頼りになります」"}
+{"id": "say:chapter4_beru_start_90255ec1", "text": "「わ、私もベルならできると思います。とっても強いですし、キムより、も、もっと頼りになります」"}
 {"id": "say:chapter4_beru_start_cad3c7df", "text": "「いや、僕にはキムみたいにみんなをまとめる力なんてないよ。キムのほうがずっとうまいもん」"}
 {"id": "say:chapter4_beru_start_f6b414d2", "text": "「チッ、そこのブルーチーズより、お前のほうがいいリーダーになれるだろ……」"}
 {"id": "say:chapter4_beru_start_522fcf76", "text": "「本当だ。今まで言わなかったけどな、最初っからこっそりお前を見てたんだ」"}
@@ -3600,7 +3600,7 @@
 {"id": "say:chapter4_beru_start_a2cd135a_1", "text": "＊ガサガサ＊"}
 {"id": "say:chapter4_beru_start_09c1f83b", "text": "みんなとはもうずいぶん離れていた。どこまで歩いても、周りには野生の草木しかない。慣れない長歩きで、二人とも息を切らしていた。"}
 {"id": "say:chapter4_beru_start_60d42615", "text": "「はあ……はあ……」"}
-{"id": "say:chapter4_beru_start_e72f64ea", "text": "「（なんてひ弱な肉体なんだ……）」"}
+{"id": "say:chapter4_beru_start_e72f64ea", "text": "「（このひ弱な生身の体め……）」"}
 {"id": "say:chapter4_beru_start_904675b8", "text": "後で道を戻れるよう、通りがかる大きな木に目印をつける役を、ベルに任せていた。"}
 {"id": "say:chapter4_beru_start_ddec3ad3", "text": "道中は特に何も起こらず、退屈を紛らわすために、途中で見つけた食べられそうなものを拾った。時々、気が沈まないように軽い冗談も飛ばした。"}
 {"id": "say:chapter4_beru_start_cab6595c_3", "text": "「……」"}
@@ -3623,15 +3623,15 @@
 {"id": "say:chapter4_beru_start_d7f13513", "text": "ベルはその答えに面食らった。こんなにあっさり答えるとは、まるで思っていなかったようだ。"}
 {"id": "say:chapter4_beru_start_e3f27a7f", "text": "「うん」"}
 {"id": "say:chapter4_beru_start_cab6595c_6", "text": "「……」"}
-{"id": "say:chapter4_beru_start_f520a31f", "text": "「ずいぶん軽率だったね、[pov]。何かあった？」"}
+{"id": "say:chapter4_beru_start_f520a31f", "text": "「軽挙妄動だったね、[pov]。何かあった？」"}
 {"id": "say:chapter4_beru_start_cbb115d8", "text": "ニヤッとして口元を軽く覆い、吹き出さないようにくすくす笑った。"}
-{"id": "say:chapter4_beru_start_a6a6e2fa", "text": "「『軽率』なんて、ベルの口から難しい言葉が出てきたね」"}
+{"id": "say:chapter4_beru_start_a6a6e2fa", "text": "「『軽挙妄動』なんて、ベルの口から難しい言葉が出てきたね」"}
 {"id": "say:chapter4_beru_start_a4ef46cf", "text": "「こ、こら、いじめないで！　どんどんテリーみたいになってるよ！！！」"}
 {"id": "say:chapter4_beru_start_79d38a5e", "text": "クマは頬をふくらませ、そんな言い方をされて傷ついたように声を上げた。"}
 {"id": "say:chapter4_beru_start_d121107e", "text": "歩きながら大笑いした。その間、ベルはずっとむすっとしていた。笑いが収まるまで少しかかった。"}
 {"id": "say:chapter4_beru_start_0b223f77", "text": "「ああ、ごめんね、ベル。しばらく冗談は控えるよ」"}
 {"id": "say:chapter4_beru_start_91b602c4", "text": "「ふん、いじわる！」"}
-{"id": "say:chapter4_beru_start_a39f422e", "text": "「本当は、頭が重くて、散歩してすっきりしたかっただけなんだ。それで……ベルとなら気楽にいられそうだから、立候補した」"}
+{"id": "say:chapter4_beru_start_a39f422e", "text": "「本当は、散歩して頭の中をすっきりさせたかっただけなんだ。それで……ベルとなら気楽にいられそうだから、立候補した」"}
 {"id": "say:chapter4_beru_start_cd7226d9", "text": "「でも、話し相手ならいるじゃない！　あっちにキムもルーシーもオーウェンも、テリーだって、もしかしたら」"}
 {"id": "say:chapter4_beru_start_ae4d7f3d", "text": "「分かってる。でも、大勢で……つるみたいわけじゃなくて。あまり社交的なほうじゃないし、一対一で話すほうが好きっていうか……」"}
 {"id": "say:chapter4_beru_start_cab6595c_7", "text": "「……」"}
@@ -3661,7 +3661,7 @@
 {"id": "say:chapter4_beru_start_7b10ca3c", "text": "「え？」"}
 {"id": "say:chapter4_beru_start_e86106b8", "text": "「何か狩ったことある？　現実で……」"}
 {"id": "say:chapter4_beru_start_ae4313ae", "text": "「あ……」"}
-{"id": "say:chapter4_beru_start_f92ecb16", "text": "「え、えっと……か、買い物は狩りに入る？」"}
+{"id": "say:chapter4_beru_start_f92ecb16", "text": "「え、えっと……か、買い出しは狩りに入る？」"}
 {"id": "say:chapter4_beru_start_a05dad56_6", "text": "「……」"}
 {"id": "say:chapter4_beru_start_3bc7e71f", "text": "「入らない……」"}
 {"id": "say:chapter4_beru_start_858fe1cf", "text": "「ううぅ……」"}
@@ -3680,7 +3680,7 @@
 {"id": "say:chapter4_beru_start_068c5628", "text": "「あそこの木陰で、少し息を整えようよ」"}
 {"id": "say:chapter4_beru_start_e0745651", "text": "指さして振り向くと、ベルは見るからに息が上がっていた。こっちよりひどそうだ。"}
 {"id": "say:chapter4_beru_start_2fc84b1a", "text": "今回、ベルが先に文句を言わなかったのは意外だった。このうだるような暑さを押して歩くのに、どれだけ気力を振り絞ったんだろう。"}
-{"id": "say:chapter4_beru_start_9e9f8056", "text": "「ぼ、僕……止まってくれないかとお、思った……」"}
+{"id": "say:chapter4_beru_start_9e9f8056", "text": "「ぼ、僕……このままずっと止まらないかと、お、思った……」"}
 {"id": "say:chapter4_beru_start_ebe74166", "text": "そう言って木陰にどさっと倒れ込み、地面に仰向けになって、こわばった手足を伸ばした。"}
 {"id": "say:chapter4_beru_start_01f34a3f", "text": "「じゃあ、なんでさっき何も言わなかったの？」"}
 {"id": "say:chapter4_beru_start_36579e2e", "text": "「知らないよ！？　足を引っ張りたくなかっただけだもん」"}
@@ -3718,7 +3718,7 @@
 {"id": "say:chapter4_beru_start_cab6595c_10", "text": "「……」"}
 {"id": "say:chapter4_beru_start_d7f749a7", "text": "ベルは気まずそうに小さく笑い、ため息をついた。"}
 {"id": "say:chapter4_beru_start_72c6b397", "text": "「そ、そんなにすごいと思ってくれるのは、うれしいけど、まあ……」"}
-{"id": "say:chapter4_beru_start_cb0b6a27", "text": "「思ったよりずっと難しいんだ……」"}
+{"id": "say:chapter4_beru_start_cb0b6a27", "text": "「そう見えるほど簡単じゃないんだ……」"}
 {"id": "say:chapter4_beru_start_cb885580", "text": "「へえ？　どうして？」"}
 {"id": "say:chapter4_beru_start_82a43418", "text": "「誰かと話してても、どうしても気持ちが通じないって感じたことない？」"}
 {"id": "say:chapter4_beru_start_cb68f3e2", "text": "「実際、よくあるんだ。人とうまくつながれないんだよ……」"}
@@ -3739,7 +3739,7 @@
 {"id": "say:chapter4_beru_start_38dff1ab", "text": "「Tabletop Simulatorって何？」"}
 {"id": "say:chapter4_beru_start_3c788b74", "text": "「ネットでほかの人と、いろんなゲームを遊べるところだよ！」"}
 {"id": "say:chapter4_beru_start_f5ae1bdb", "text": "「じゃあ、そのTabletop Simulatorってゲームでは、何をして遊ぶの？」"}
-{"id": "say:chapter4_beru_start_9a24ba04", "text": "「ああもう、何でも遊べるよ！？　丘の上の裏切り者の館、カタン、アズール、キャメルアップ！　モノポリーだって！」"}
+{"id": "say:chapter4_beru_start_9a24ba04", "text": "「ああもう、遊べないものなんてある！？　丘の上の裏切り者の館、カタン、アズール、キャメルアップ！　モノポリーだってあるよ！？」"}
 {"id": "say:chapter4_beru_start_d0408d05", "text": "「モノポリー？」"}
 {"id": "say:chapter4_beru_start_0345f11c", "text": "「うん、モノポリーもあるよ。遊んだことある？」"}
 {"id": "say:chapter4_beru_start_e84c38e0", "text": "「うーん……子供の頃に遊んだ覚えはあるけど、あんまり好きじゃないんだ」"}
@@ -3759,7 +3759,7 @@
 {"id": "say:chapter4_beru_start_a05dad56_8", "text": "「……」"}
 {"id": "say:chapter4_beru_start_110ee933", "text": "「あのさ……」"}
 {"id": "say:chapter4_beru_start_d7b1f30e", "text": "「もし、ここから生きて出られたら……」"}
-{"id": "say:chapter4_beru_start_77b5cd36", "text": "「ただ一緒に遊んで……モノポリーをしてみたかったな……」"}
+{"id": "say:chapter4_beru_start_77b5cd36", "text": "「ただ一緒に遊んでさ……モノポリーができたら、すごくうれしいな……」"}
 {"id": "say:chapter4_beru_start_efd333f4", "text": "これからに希望を託す、ささやかな約束。向こうで待っているのは、またあの退屈な仕事の毎日。だけど、もしかしたら……"}
 {"id": "say:chapter4_beru_start_86f272ba", "text": "ほかにも楽しみが待ってるのかもしれない……"}
 {"id": "say:chapter4_beru_start_201abead", "text": "「じゃあ、この島を出たら、もう一回やってもいいかな。ベルさえよければ」"}
@@ -3785,7 +3785,7 @@
 {"id": "say:chapter4_beru_check_beru_cab6595c", "text": "「……」"}
 {"id": "say:chapter4_beru_check_beru_acb73a27", "text": "諦めたように息を吐き、また茂みのほうを向いた。"}
 {"id": "say:chapter4_beru_check_beru_8f406154", "text": "「しっかりしろ、ベル。僕ならできる！　いつものクイックタイムイベント（QTE）だと思えばいいんだ！」"}
-{"id": "say:chapter4_beru_check_beru_688b9558", "text": "クマはためらいながら、すり足で茂みに近づいた。明らかに勝手が違っていた。茂みがまたざわめき、体がびくっと跳ねた。槍を構え、最悪の事態に備えた。"}
+{"id": "say:chapter4_beru_check_beru_688b9558", "text": "クマはためらいながら、すり足で茂みに近づいた。見るからに落ち着かない様子だった。茂みがまたざわめき、体がびくっと跳ねた。槍を構え、最悪の事態に備えた。"}
 {"id": "say:chapter4_beru_check_beru_77d6dcf4", "text": "「死ねぇぇ！！　お願いぃぃ！！」"}
 {"id": "say:chapter4_beru_check_beru_50ae70f8", "text": "＊ヒュッ＊"}
 {"id": "say:chapter4_beru_check_beru_4e81d873", "text": "手にした槍をさっと投げると、茂みの一つに突き刺さった。けれど、狙ったものには当たらなかった。"}
@@ -3801,14 +3801,14 @@
 {"id": "say:chapter4_beru_check_self_c24e439f", "text": "「大丈夫。後ろを頼むよ、いい？」"}
 {"id": "say:chapter4_beru_check_self_9b3241ad", "text": "不敵に笑ってそう言った。でも内心は、なんて無茶なことを言ったんだろうと思っていた。"}
 {"id": "say:chapter4_beru_check_self_0f014b41", "text": "逃げるほうが賢いのかもしれない。でも、さっきあれだけ歩いて、足がもつはずもない。臆病に逃げて死ぬくらいなら、戦って倒れるほうがいい。"}
-{"id": "say:chapter4_beru_check_self_ebbbda47", "text": "白いクマはため息をつくだけで少し下がり、先に行かせてくれた。"}
+{"id": "say:chapter4_beru_check_self_ebbbda47", "text": "白いクマはため息をひとつつくと、少し下がって先に行かせてくれた。"}
 {"id": "say:chapter4_beru_check_self_a2cd135a", "text": "＊ガサガサ＊"}
 {"id": "say:chapter4_beru_check_self_7a6e9321", "text": "槍先を前に向け、いつでも突けるようにしながら、茂みへ忍び寄った。茂みがますます激しく揺れ、足を止めた。"}
 {"id": "say:chapter4_beru_check_self_849d5622", "text": "＊シュッ＊"}
 {"id": "say:chapter4_beru_rabbit_merge_6f58bb1d", "text": "茶色っぽい影が茂みを突き破った瞬間、腕が勝手に動いた。狙った相手に向け、槍先を勢いよく突き出した。"}
 {"id": "say:chapter4_beru_rabbit_merge_76d34482", "text": "＊ぐちゃっ＊"}
 {"id": "say:chapter4_beru_rabbit_merge_8f9bb971", "text": "狙いも、反応の速さも十分だった。生き物が身を守る暇もなく、穂先が胴をすんなり貫いた。"}
-{"id": "say:chapter4_beru_rabbit_merge_1b74dc91", "text": "短い悲鳴が一度上がり、すぐに静かになった。生き物は残った命を振り絞るように足を蹴り、のたうった。やがて息が絶え、二度と動かなくなった。"}
+{"id": "say:chapter4_beru_rabbit_merge_1b74dc91", "text": "甲高い悲鳴が一度だけ短く上がり、すぐに静かになった。生き物は残った命を振り絞るように脚をばたつかせ、のたうった。やがて息が絶え、二度と動かなくなった。"}
 {"id": "say:chapter4_beru_rabbit_merge_6a8a3f26", "text": "興奮が引いていき、自分のやったことが目に入った。槍を手放すと、地面にどさっと鈍い音を立てて落ちた。"}
 {"id": "say:chapter4_beru_rabbit_merge_57c575af", "text": "震える足で立ち、死骸を見た。目を見開いたまま、それを覆う、赤くぬめる光沢から目が離せなかった。"}
 {"id": "say:chapter4_beru_rabbit_merge_c9903233", "text": "こぼした赤いインクのように、地面に真っ赤な染みが広がっていた。気分が悪くなってよろめき、えずいて地面に吐いた。"}
@@ -3827,7 +3827,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_db048bef", "text": "「少し落ち着いた？」"}
 {"id": "say:chapter4_beru_rabbit_merge_ee07c2bb", "text": "「うん……たぶん……」"}
 {"id": "say:chapter4_beru_rabbit_merge_16991610", "text": "「ウサギはどうしたの？」"}
-{"id": "say:chapter4_beru_rabbit_merge_9fb28967", "text": "ベルは手を伸ばし、ウサギの死骸をこちらにぶら下げて見せた。毛はさっきよりずっときれいだったが、見ただけでまたえずいた。"}
+{"id": "say:chapter4_beru_rabbit_merge_9fb28967", "text": "ベルはウサギの死骸を手にぶら下げ、こちらへ差し出した。毛はさっきよりずっときれいだったが、見ただけでまたえずいた。"}
 {"id": "say:chapter4_beru_rabbit_merge_dfd4f0db", "text": "「うっ……」"}
 {"id": "say:chapter4_beru_rabbit_merge_2117ae27", "text": "「そろそろ行こう……新しい野営地はもうすぐそこだよ。大丈夫？」"}
 {"id": "say:chapter4_beru_rabbit_merge_dd883f39", "text": "ベルは手を差し出した。どうしてこんなに落ち着いていられるのか、本当に分からない。自分は血を数滴見ただけで気持ち悪くなるのに。"}
@@ -3841,7 +3841,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_fb5f58c3", "text": "「はい……」"}
 {"id": "say:chapter4_beru_rabbit_merge_2b42bf2d", "text": "「あっ……」"}
 {"id": "say:chapter4_beru_rabbit_merge_50a5112c", "text": "ベルが槍を返してくれた。危なっかしい穂先には、もう血が一滴も残っていなかった。"}
-{"id": "say:chapter4_beru_rabbit_merge_f8e3e308", "text": "曇りのない刃が、まるでさっきの不吉な役割を誰にも知られずに済ませようとでもいうように、こちらに向いていた。"}
+{"id": "say:chapter4_beru_rabbit_merge_f8e3e308", "text": "曇りのない刃は、さっきの血なまぐさい出来事に関わったことを隠しておきたいとでもいうように、こちらを見返していた。"}
 {"id": "say:chapter4_beru_rabbit_merge_380af094", "text": "思い出したくない記憶のかけらを頭から追い出し、ベルに礼を言って、さっき中断した場所へ先に歩いていった。"}
 {"id": "say:chapter4_beru_rabbit_merge_a1b10782", "text": "また決めていた道筋をたどった。今度は自分が木に目印をつけた。短い散歩くらいに思える時間を歩き、下草の深い一帯にさしかかった。"}
 {"id": "say:chapter4_beru_rabbit_merge_f93036eb", "text": "どれくらい歩いたかを考え、太陽の位置から、そろそろ正午だろうと見当をつけた。それからも、行く手を遮る草木をかき分けて進むと、さらに大きく開けた場所に出た。"}
@@ -3857,7 +3857,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_6db1d4f3", "text": "「まあ、こんな何もないところに取り残されたんじゃなかったら、もっとこの場所を楽しめたと思うけど」"}
 {"id": "say:chapter4_beru_rabbit_merge_95de4389", "text": "「こういう場所で過ごせるなら、大金を払う人もいるよ！」"}
 {"id": "say:chapter4_beru_rabbit_merge_453c3689", "text": "「じゃあ、ここは早い者勝ち！　僕はここに野営地を作るよ！」"}
-{"id": "say:chapter4_beru_rabbit_merge_27a1066a", "text": "「ちょっと、大自然に場所取りなんてないでしょ！？」"}
+{"id": "say:chapter4_beru_rabbit_merge_27a1066a", "text": "「ちょっと、大自然の中で勝手に場所取りしていいわけ！？」"}
 {"id": "say:chapter4_beru_rabbit_merge_0136f175", "text": "「残念、もう取っちゃった～」"}
 {"id": "say:chapter4_beru_rabbit_merge_1413f3ee", "text": "ベルはべっと舌を出し、勝手に自分のものにした場所にどさっと腰を下ろした。無邪気な様子に笑い、隣に座った。"}
 {"id": "say:chapter4_beru_rabbit_merge_47738da5", "text": "遠くの滝の音と川を流れる水の音が、心地よく耳に響いた。大きく茂った木々の葉が、厳しい日差しを遮ってくれていた。"}
@@ -3879,7 +3879,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter4_beru_rabbit_merge_06de263a", "text": "「ごめんね……こ、こんなこと聞くなんて、僕らしくないよね……ただ……」"}
 {"id": "say:chapter4_beru_rabbit_merge_a05dad56_2", "text": "「……」"}
-{"id": "say:chapter4_beru_rabbit_merge_c62dd7da", "text": "「ゲームのアカウント、全部どうなるんだろ！？　あんなに何時間もつぎ込んだゲームのデータが、全部パーになる！！！　このままじゃ順位が落ちちゃうよ！！！」"}
+{"id": "say:chapter4_beru_rabbit_merge_c62dd7da", "text": "「ゲームのアカウント、全部どうなるんだろ！？　あんなに何時間もゲームに費やしたのに、全部無駄になっちゃう！！！　このままじゃ順位が落ちちゃうよ！！！」"}
 {"id": "say:chapter4_beru_rabbit_merge_d32a9c53", "text": "家に置いてきたゲームのことが心配らしく、そう叫んだ。一瞬、ここに取り残されたことを本気で心配していたように思ったんだけど。"}
 {"id": "say:chapter4_beru_rabbit_merge_4cc70ae9", "text": "でも、今のは無理に言ったように聞こえた。本心を悟られないように、ゲームへののめり込みで覆い隠しているみたいだった。"}
 {"id": "say:chapter4_beru_rabbit_merge_f78c51db", "text": "でも、それが当たってるかどうか、誰が決められるんだ……結局、こっちの推測は推測で、真相とは違うかもしれない。"}
@@ -3888,7 +3888,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_57e0599c", "text": "「え、えっ？」"}
 {"id": "say:chapter4_beru_rabbit_merge_f82466b7", "text": "「はっきり言えることがあるとしたら、どうにかして、この島を出る方法を見つけるってことだよ」"}
 {"id": "say:chapter4_beru_rabbit_merge_cab6595c_5", "text": "「……」"}
-{"id": "say:chapter4_beru_rabbit_merge_1e08c3f4", "text": "「ベルにはキムも、ルーシーも、オーウェンも、テリーだってついてる。必要なら、こっちだってついてるよ！」"}
+{"id": "say:chapter4_beru_rabbit_merge_1e08c3f4", "text": "「ベルにはキムも、ルーシーも、オーウェンも、テリーだってついてる。必要なときは、いつでも頼ってよ！」"}
 {"id": "say:chapter4_beru_rabbit_merge_c9bd3121", "text": "ベルの目をまっすぐ見て、決意を込めて言った。ベルがこっちを向くと、見慣れた笑顔が戻っていた。"}
 {"id": "say:chapter4_beru_rabbit_merge_d44b37b4", "text": "「本当にそう思う？」"}
 {"id": "say:chapter4_beru_rabbit_merge_14aacaf6", "text": "「生き延びる手立てがある限り、何とかできるよ」"}
@@ -3911,7 +3911,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_22a4468a", "text": "「ご、ごめん……」"}
 {"id": "say:chapter4_beru_rabbit_merge_dfa01d64", "text": "「＊ため息＊　じゃあ、そろそろあのウサギを焼かないと」"}
 {"id": "say:chapter4_beru_rabbit_merge_adc7e4ad", "text": "ため息をつき、ベルのすぐそばにあるウサギの死骸をちらっと見た。"}
-{"id": "say:chapter4_beru_rabbit_merge_7994ed2f", "text": "「あのまま長く置いておいたら傷むよ。どのみち、ほかに食べられるものはないし」"}
+{"id": "say:chapter4_beru_rabbit_merge_7994ed2f", "text": "「あのまま長く置いておいたら傷むよ。どのみち、ほかにどうしようもないし」"}
 {"id": "say:chapter4_beru_rabbit_merge_d212350e", "text": "「『下ごしらえ』のやり方は知ってる？」"}
 {"id": "say:chapter4_beru_rabbit_merge_682007de", "text": "「ううん。普段は買ってきたものを食べるだけ。忙しくて自炊してないんだ。ベルは？」"}
 {"id": "say:chapter4_beru_rabbit_merge_a35a06d1", "text": "「……うん」"}
@@ -3934,9 +3934,9 @@
 {"id": "say:chapter4_beru_rabbit_merge_facbc2bc", "text": "小さくうなずいて、迷わず反対に向かった。ウサギの下ごしらえはベルに任せ、こちらは火を起こすことになった。"}
 {"id": "say:chapter4_beru_rabbit_merge_edbabb6b", "text": "テリーに火の起こし方を教わったとはいえ、一人でこの短い間に十分な薪を集めるのは大変だ。"}
 {"id": "say:chapter4_beru_rabbit_merge_14afbef9", "text": "息を切らして行ったり来たりしながら、落ちている乾いた木や細かい焚きつけを拾い、きれいに積み上げた。"}
-{"id": "say:chapter4_beru_rabbit_merge_a7ea4472", "text": "抱えるほどの燃やせるものが集まると、少し手を止め、ベルのいるほうを見た。"}
+{"id": "say:chapter4_beru_rabbit_merge_a7ea4472", "text": "薪や焚きつけが両腕に抱えるほど集まると、少し手を止め、ベルのいるほうを見た。"}
 {"id": "say:chapter4_beru_rabbit_merge_489a10e6", "text": "見えるのは背中だけで、作業のむごたらしいところは見えなかった。"}
-{"id": "say:chapter4_beru_rabbit_merge_5c82b574", "text": "これ以上気を取られたくなくて、さっき拾った乾いた枝に集中し、扱いやすい長さに半分ずつ折った。"}
+{"id": "say:chapter4_beru_rabbit_merge_5c82b574", "text": "これ以上気を取られたくなくて、さっき拾った乾いた枝を、扱いやすいように半分に折ることに専念した。"}
 {"id": "say:chapter4_beru_rabbit_merge_03216044", "text": "折り終わると、山から大きめの丸太を取って目の前に置き、その周りに焚きつけを並べた。"}
 {"id": "say:chapter4_beru_rabbit_merge_5afa196d", "text": "「よし、教わったことを思い出せ」"}
 {"id": "say:chapter4_beru_rabbit_merge_e808625a", "text": "そう自分に言い聞かせながら、槍で丸太の真ん中に、細い棒の先が入るくらいの穴を掘った。"}
@@ -3952,7 +3952,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_25dbf854", "text": "ほどなくして、背後からかすかな物音が近づいてきた。"}
 {"id": "say:chapter4_beru_rabbit_merge_b7ab0dbc", "text": "息を切らして行ったり来たりしながら、落ちている木や細かい焚きつけを拾い、きれいに積み上げた。"}
 {"id": "say:chapter4_beru_rabbit_merge_4192ed1c", "text": "枝が腕いっぱいになったところで、少し手を止め、ベルがいるほうを見た。見えるのは背中だけで、作業のむごたらしいところは見えなかった。"}
-{"id": "say:chapter4_beru_rabbit_merge_5c82b574_1", "text": "これ以上気を取られたくなくて、さっき拾った乾いた枝に集中し、扱いやすい長さに半分ずつ折った。"}
+{"id": "say:chapter4_beru_rabbit_merge_5c82b574_1", "text": "これ以上気を取られたくなくて、さっき拾った乾いた枝を、扱いやすいように半分に折ることに専念した。"}
 {"id": "say:chapter4_beru_rabbit_merge_03216044_1", "text": "折り終わると、山から大きめの丸太を取って目の前に置き、その周りに焚きつけを並べた。"}
 {"id": "say:chapter4_beru_rabbit_merge_87a39dec", "text": "「さて、どうやるんだっけ……テリーが一人でできたくらいだし、そんなに難しくないよね？」"}
 {"id": "say:chapter4_beru_rabbit_merge_3aaead23", "text": "手に持った二本の棒をぼんやり見つめた。まるっきりの素人だ。火をつけようとしたら、頭の中が真っ白になった。"}
@@ -4014,8 +4014,8 @@
 {"id": "say:chapter4_beru_rabbit_merge_804b428a", "text": "「血が……ものすごく……出たんだ……」"}
 {"id": "say:chapter4_beru_rabbit_merge_43169cbb", "text": "「あんな小さいウサギに、あれだけ血が入ってるなんて……あとからあとから出てきて……」"}
 {"id": "say:chapter4_beru_rabbit_merge_f97b421a", "text": "「うう、もうやめて。聞かなきゃよかった」"}
-{"id": "say:chapter4_beru_rabbit_merge_8f2c131d", "text": "「あああああ！！！　サバイバルゲームだと、ずっと簡単できれいに見えたのに！　こんなに血は出なかったよ！」"}
-{"id": "say:chapter4_beru_rabbit_merge_81e444c1", "text": "「サ、サバイバルゲーム！？　じゃあ今まで――」"}
+{"id": "say:chapter4_beru_rabbit_merge_8f2c131d", "text": "「あああああ！！！　サバイバル系のゲームじゃ、ずっと簡単に、もっときれいにできるように見えたのに！　こんなに血は出なかったよ！」"}
+{"id": "say:chapter4_beru_rabbit_merge_81e444c1", "text": "「サ、サバイバル系のゲーム！？　じゃあ今まで――」"}
 {"id": "say:chapter4_beru_rabbit_merge_e8346389", "text": "言葉を止め、言い直した。"}
 {"id": "say:chapter4_beru_rabbit_merge_6a3b7a90", "text": "「それなら、最初に言ってくれればよかったのに。自分でやったよ」"}
 {"id": "say:chapter4_beru_rabbit_merge_cab6595c_10", "text": "「……」"}
@@ -4077,9 +4077,9 @@
 {"id": "say:chapter4_beru_rabbit_merge_8ade433a", "text": "クマの声には、はっきりと嫌そうな響きがあった。差し出された腕をつかんで立ち上がる。"}
 {"id": "say:chapter4_beru_rabbit_merge_d562689c", "text": "「うん、テリーがいても。あんなに凍りついた心の奥でも、少しくらいはみんなを気遣ってるはずだよ」"}
 {"id": "say:chapter4_beru_rabbit_merge_2e136f9f", "text": "「うーん、ここに着いて、まだそんなにたってない気がするのに。もう日が沈みそうなんだね」"}
-{"id": "say:chapter4_beru_rabbit_merge_54c26bc3", "text": "時間があっという間に過ぎたことは、自分も気づいていた。みんなと別れてここに着くまで、そこまで長くかかったわけじゃない。でも、今は考えている場合じゃない。"}
+{"id": "say:chapter4_beru_rabbit_merge_54c26bc3", "text": "時間があっという間に過ぎたのは、自分も気づいていた。みんなと別れてここに来たのは、ついさっきのことのように思える。でも、今はそんなことを考えている場合じゃない。"}
 {"id": "say:chapter4_beru_rabbit_merge_1791ff3b", "text": "「ともかく、もっと暗くなる前に戻ろう」"}
-{"id": "say:chapter4_beru_rabbit_merge_a35aaf34", "text": "そう言って、燃えている大きな木を一本取って、たいまつにした。クマは期待を込めて微笑み、さっきつけた目印を頼りに帰り道をたどりながら、後ろについてきた。"}
+{"id": "say:chapter4_beru_rabbit_merge_a35aaf34", "text": "そう言って、燃えている太くしっかりした薪を一本取り、たいまつにした。クマは期待を込めて微笑み、さっきつけた目印を頼りに帰り道をたどりながら、後ろについてきた。"}
 {"id": "say:chapter4_beru_rabbit_merge_7ab05cac", "text": "一方、残りのみんなは……"}
 {"id": "say:chapter4_beru_rabbit_merge_1d188c2f", "text": "「あの二人、どこにいるんだろう？　もう戻ってるはずなのに」"}
 {"id": "say:chapter4_beru_rabbit_merge_f77a7a0e", "text": "「落ち着け。少し寄り道して、今は帰ってる途中だろ。魚でも見つけて、気を取られてても驚かねえよ」"}
@@ -4101,7 +4101,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_906fe370", "text": "「……」"}
 {"id": "say:chapter4_beru_rabbit_merge_d0eec130", "text": "「僕も行くよ」"}
 {"id": "say:chapter4_beru_rabbit_merge_d99956aa", "text": "キムは気を取り直し、ようやく落ち着きを取り戻した。"}
-{"id": "say:chapter4_beru_rabbit_merge_45bdd2fc", "text": "「二人はここにいて！　必ず二人を連れて、すぐ戻るから！」"}
+{"id": "say:chapter4_beru_rabbit_merge_45bdd2fc", "text": "「二人はここにいて！　あの二人を必ず連れて、すぐ戻るから！」"}
 {"id": "say:chapter4_beru_rabbit_merge_a9bf03fc", "text": "「お、お二人とも、気をつけて」"}
 {"id": "say:chapter4_beru_rabbit_merge_16ec0152", "text": "もう貴重な時間を無駄にせず、キムとテリーはルーシーとオーウェンを野営地に残して、森のさらに奥へ急いだ。誰もが、無事でいてほしいと願っていた。"}
 {"id": "say:chapter4_beru_rabbit_merge_a2cd135a", "text": "＊ガサガサ＊"}
@@ -4112,7 +4112,7 @@
 {"id": "say:chapter4_beru_rabbit_merge_4accea48", "text": "「ああ、分かった。急いだほうがいいね」"}
 {"id": "say:chapter4_beru_rabbit_merge_617bec52", "text": "「目印を探すだけで、かなり時間を使っちゃった。あんなに分かりやすいのに、どうして何度も見落としたんだろう……訳が分からない……」"}
 {"id": "say:chapter4_beru_rabbit_merge_3a65934e", "text": "ため息をつきながらたいまつを地面に突き刺した。必要なら辺りを照らせるよう、まっすぐ立てておいた。"}
-{"id": "say:chapter4_beru_rabbit_merge_12cda37f", "text": "幸い、一歩も歩かないうちに、ちょうどいい乾いた枝が見つかった。片手で拾い、さっきより明るい炎を移そうとした。"}
+{"id": "say:chapter4_beru_rabbit_merge_12cda37f", "text": "幸い、一歩も歩かないうちに、ちょうどいい乾いた枝が見つかった。片手で拾い、火を移してさっきより明るく燃やそうとした。"}
 {"id": "say:chapter4_beru_rabbit_merge_07528f54", "text": "やがて、新しいたいまつの明るい炎が、暗い森を前よりよく照らした。"}
 {"id": "say:chapter4_beru_rabbit_merge_bf9139d7", "text": "辺りを見回すと、ベルがつま先立ちで、自分も枝を取ろうとしていた。風船が木に引っかかった子供みたいだ。"}
 {"id": "say:chapter4_beru_rabbit_merge_1cd2cd8b", "text": "「ねえベル、必要なものはもう取ったよ」"}
@@ -4172,7 +4172,7 @@
 {"id": "say:chapter4_beru_qte_fail_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter4_beru_qte_fail_f3243747", "text": "あまりに呆然として、震えが止まらなかった。そこでようやく、ずっと息を止めていたと気づいた。やっと、助かったんだ……"}
 {"id": "say:chapter4_beru_qte_fail_997d5b8a", "text": "「（ベル！）」"}
-{"id": "say:chapter4_beru_qte_fail_2b9f24f2", "text": "ベルのほうを向いた。地面に倒れ、自分の血だまりにまみれていた。"}
+{"id": "say:chapter4_beru_qte_fail_2b9f24f2", "text": "ベルに目を向けた。地面に横たわるベルは血まみれで、体の下には流れ出た血がたまっていた。"}
 {"id": "say:chapter4_beru_qte_fail_ec417b98", "text": "ベルのそばで両膝をついた。息は苦しそうで、リズムも乱れていた。痛みで体が震えている。"}
 {"id": "say:chapter4_beru_fading_light_bd60953f", "text": "「ベル？　ベル！　返事して！」"}
 {"id": "say:chapter4_beru_fading_light_6c4682e6", "text": "傷を押さえる手が震えていた。はっきりとは分からなかったけど、胸は真っ赤に染まり、ひどいありさまだった。赤い血が自分の毛までぬらしたが、傷をなんとかすることで頭がいっぱいだった。"}
@@ -4184,7 +4184,7 @@
 {"id": "say:chapter4_beru_fading_light_02401ba5", "text": "「お願い……死なないで……」"}
 {"id": "say:chapter4_beru_fading_light_9a418d5c", "text": "ほんの一瞬、ベルがどうにか目を開けた。こっちを見て、弱々しく微笑んだ。"}
 {"id": "say:chapter4_beru_fading_light_a0da948f", "text": "最後の力を振り絞り、震える腕に両手を重ねてくれた。涙がもう止めどなくあふれていた。"}
-{"id": "say:chapter4_beru_fading_light_9ead7256", "text": "ベルの目から光が消えていくのを見た。腕の中で、体から命が抜けていく。"}
+{"id": "say:chapter4_beru_fading_light_9ead7256", "text": "ベルの目から光が消えていく。腕の中で、ベルの体からすっと力が抜けていった。"}
 {"id": "say:chapter4_beru_fading_light_c6995eaf", "text": "「！！！」"}
 {"id": "say:chapter4_beru_fading_light_a4de4848", "text": "「べ、ベル……！？　ベル！？」"}
 {"id": "say:chapter4_beru_fading_light_8d905866", "text": "「ベル！！！」"}
@@ -4194,7 +4194,7 @@
 {"id": "say:chapter4_beru_fading_light_a59d3f6e", "text": "腕が……まだ、ベルの血で赤い……"}
 {"id": "say:chapter4_beru_fading_light_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter4_beru_fading_light_f8e12356", "text": "また気持ちが乱れる前に、深く息を吸って目を閉じた。今ここに意識を戻し、ばらばらの考えをつなぎ合わせようとした。"}
-{"id": "say:chapter4_beru_fading_light_b7a6a9ba", "text": "森のことはうっすらとしか覚えていない。周りはただ暗くて静かだった。それでも、キムとテリーは月明かりの下でどうにか二人を見つけてくれた。"}
+{"id": "say:chapter4_beru_fading_light_b7a6a9ba", "text": "森のことはうっすらとしか覚えていない。周りはただ暗くて静かだった。それでも、キムとテリーは月明かりの下でどうにか俺とベルを見つけてくれた。"}
 {"id": "say:chapter4_beru_fading_light_2011d1e8", "text": "二人と少し話した覚えはある。でも、何を話したかは何一つ思い出せない。"}
 {"id": "say:chapter4_beru_fading_light_475a4823", "text": "野営地にいたみんなの顔は鮮明に思い出せた。恐怖と衝撃が入り混じった顔だった。"}
 {"id": "say:chapter4_beru_fading_light_68e8a542", "text": "それから、その夜遅くに言い争いが起きたのも思い出した。何で言い争っていたんだろう。"}
@@ -4266,7 +4266,7 @@
 {"id": "say:chapter4_beru_fading_light_a05dad56_5", "text": "「……」"}
 {"id": "say:chapter4_beru_fading_light_f9d6bb95", "text": "「ベルの心配をしたほうがいいんじゃない？」"}
 {"id": "say:chapter4_beru_fading_light_c8baa4fe", "text": "「してるよ。今は、君のことも心配なんだ……」"}
-{"id": "say:chapter4_beru_fading_light_b16f0b8d", "text": "「心配しなくていい……そんな資格ないから……」"}
+{"id": "say:chapter4_beru_fading_light_b16f0b8d", "text": "「心配しなくていい……気にかけてもらえるようなこと、何もしてないから……」"}
 {"id": "say:chapter4_beru_fading_light_62b671b9", "text": "なんとか気を保とうと、両手に顔をうずめた。"}
 {"id": "say:chapter4_beru_fading_light_8b065526", "text": "「どうして？」"}
 {"id": "say:chapter4_beru_fading_light_063580b6", "text": "「全部自分のせいだよ。あのとき失敗しなかったら、ベルはこんなことになってなかった……」"}
@@ -4281,7 +4281,7 @@
 {"id": "say:chapter4_beru_fading_light_a05dad56_6", "text": "「……」"}
 {"id": "say:chapter4_beru_fading_light_34892a2a", "text": "「キムなんて嫌いだ……」"}
 {"id": "say:chapter4_beru_fading_light_350f9a3e", "text": "痛みも恐怖もいら立ちも罪悪感も、何もかもキムにぶつけた。キムにぶつけるべきじゃないって、もう分かっているのに、それでもやめなかった。"}
-{"id": "say:chapter4_beru_fading_light_7a4a03e8", "text": "何より最低なのは、それでほっとしていることだ。こんな自分の中にいるのも嫌になる。本当に、救いようのないクズだ……"}
+{"id": "say:chapter4_beru_fading_light_7a4a03e8", "text": "何より最低なのは、それでほっとしていることだ。自分が嫌で嫌でたまらない。本当に、救いようのないクズだ……"}
 {"id": "say:chapter4_beru_fading_light_e1cb47fe", "text": "「嫌いだ……（どうしてあのとき止めてくれなかったんだ。）」"}
 {"id": "say:chapter4_beru_fading_light_6cd1a708", "text": "そばで動く気配がして、柔らかな手が頭をやさしく撫でた。その手は温かくて、心地よくて……"}
 {"id": "say:chapter4_beru_fading_light_a44aec7c", "text": "でも、そんな思いをしていいわけがなかった。こんなに優しくしてもらえるようなことは、何もしていない……"}
@@ -4311,7 +4311,7 @@
 {"id": "say:chapter4_beru_fading_light_426261be", "text": "そうつぶやいたところで、ついに疲れに負け、深い眠りに落ちた。"}
 {"id": "say:chapter4_beru_qte_success_22c8e66b", "text": "無理やり立ち上がると、たいまつを手に、すぐさまトラに飛びかかった。"}
 {"id": "say:chapter4_beru_qte_success_24afc96c", "text": "＊ブンッ＊"}
-{"id": "say:chapter4_beru_qte_success_99945ade", "text": "燃えさかるたいまつを力いっぱい、獣の顔に直接振りつけた。肉が焼け、皮膚が焦げた。"}
+{"id": "say:chapter4_beru_qte_success_99945ade", "text": "燃えさかるたいまつを獣の顔めがけて力いっぱい振り、叩きつけた。肉が焼け、皮膚が焦げた。"}
 {"id": "say:chapter4_beru_qte_success_3e1d2155", "text": "＊ガオォッ＊"}
 {"id": "say:chapter4_beru_qte_success_9460ad02", "text": "大きな獣は痛みにひるみ、一歩下がって、下敷きだったベルが解放された。頭を振り、前脚を振り回した拍子に、爪がこっちの前腕を引っかいた。"}
 {"id": "say:chapter4_beru_qte_success_f7ae39ef", "text": "「ぐああっ！！！」"}
@@ -4336,7 +4336,7 @@
 {"id": "say:chapter4_beru_qte_success_a05dad56", "text": "「……」"}
 {"id": "say:chapter4_beru_qte_success_1966f2bf", "text": "「槍でトラを仕留めたと思う？」"}
 {"id": "say:chapter4_beru_qte_success_84fb1620", "text": "「槍で完全に追い払えたか分かんない。今にも仕返しに戻ってくるかもしれないよ」"}
-{"id": "say:chapter4_beru_qte_success_ec0b62b4", "text": "「じゃあ、確かめるまでここで待つのはやめよう……行こう！」"}
+{"id": "say:chapter4_beru_qte_success_ec0b62b4", "text": "「じゃあ、戻ってくるかどうか、ここで待ってる場合じゃないね……行こう！」"}
 {"id": "say:chapter4_beru_qte_success_82ae9161", "text": "前よりゆっくりと帰り道を進んだ。足を滑らせないようにしながら、常に周りを警戒した。"}
 {"id": "say:chapter4_beru_qte_success_03e7246a", "text": "ベルは同じ歩調を保っていたけど、足を踏み出すたび、痛みをこらえる小さな声がした。なんとか歩き続けようと踏ん張るうち、汗で毛が湿り始めた。"}
 {"id": "say:chapter4_beru_qte_success_5cf2158a", "text": "「ね、ねえ……ここで止まろう……」"}
@@ -4368,7 +4368,7 @@
 {"id": "say:chapter4_beru_qte_success_d09537b3", "text": "ベルがそっと名前を呼んだ。"}
 {"id": "say:chapter4_beru_qte_success_3075ac06", "text": "「手がしびれた」"}
 {"id": "say:chapter4_beru_qte_success_df2339aa", "text": "「え、えっ？」"}
-{"id": "say:chapter4_beru_qte_success_b64f28b6", "text": "さっきの距離の近さにまだ顔を真っ赤にしたまま、声が出た。腰に回っていた腕をうっかり押しつぶしていたことに気づいて、すぐ姿勢を変えて離れた。"}
+{"id": "say:chapter4_beru_qte_success_b64f28b6", "text": "さっきの距離の近さに、まだ顔を真っ赤にしたまま声が出た。腰に回ったベルの腕をうっかり押さえつけていたと気づいて、すぐに体勢を変えて離れた。"}
 {"id": "say:chapter4_beru_qte_success_69da2a67", "text": "「あっ、ご、ごめんね！」"}
 {"id": "say:chapter4_beru_qte_success_c3a175f7", "text": "「だ、大丈夫だよ……」"}
 {"id": "say:chapter4_beru_qte_success_c76309bc", "text": "顔を赤くしたベルの口元に、かすかな笑みが浮かんだ。"}
@@ -4419,12 +4419,12 @@
 {"id": "say:chapter4_beru_regrouping_51eead4e", "text": "カワウソはからかうようにそう言った直後、靴をぶつけられた。"}
 {"id": "say:chapter4_beru_regrouping_bf4b4951", "text": "「もう一言しゃべってみろ。お前の靴を食わせるぞ」"}
 {"id": "say:chapter4_beru_regrouping_b61eef5e", "text": "「ひっ」"}
-{"id": "say:chapter4_beru_regrouping_150c2e89", "text": "「まあまあ、テリー。けが人のそばに詰め寄らないで。ルーシーが手当てできるように離れよう」"}
+{"id": "say:chapter4_beru_regrouping_150c2e89", "text": "「まあまあ、テリー。少し下がろう。ルーシーがけが人の手当てをするのに邪魔になるからね」"}
 {"id": "say:chapter4_beru_regrouping_0b9a0557", "text": "「ふん！」"}
 {"id": "say:chapter4_beru_regrouping_23a8ecc1", "text": "キツネはいら立ちをあらわにしたが、それ以上ごねずに場所を空けてくれた。"}
 {"id": "say:chapter4_beru_regrouping_2de1e514", "text": "「さて……今日何があったか教えてくれる？　何に……やられたの？」"}
 {"id": "say:chapter4_beru_regrouping_a05dad56", "text": "「……」"}
-{"id": "say:chapter4_beru_regrouping_567fb19f", "text": "「朝の計画どおり、ベルと二人で新しい野営地を見つけたよ。途中で狩った獲物がいたから、せっかくだし、そこで焼いたんだ」"}
+{"id": "say:chapter4_beru_regrouping_567fb19f", "text": "「今日の計画どおり、ベルと二人で新しい野営地を見つけたよ。途中で獲物を仕留めたから、せっかくだし、そこで焼いたんだ」"}
 {"id": "say:chapter4_beru_regrouping_b053c579", "text": "「うん……それで？」"}
 {"id": "say:chapter4_beru_regrouping_97b7d79c", "text": "「行くだけで疲れて体も痛かったから、少し休んだんだ。それで出発が遅くなりすぎたと思う。帰る頃には夕方近くだったけど、気づかなくて」"}
 {"id": "say:chapter4_beru_regrouping_0c7b46e2", "text": "「待って、ここからそんなに遠くないよ。帰るだけなら、そこまで時間がかかるはずがない」"}
@@ -4470,7 +4470,7 @@
 {"id": "say:chapter4_beru_regrouping_426bc82b", "text": "「伝説かあ～」"}
 {"id": "say:chapter4_beru_regrouping_543f5143", "text": "「ドラゴンと戦って、すごい戦いの傷痕がいっぱいある歴戦の戦士みたいだね！」"}
 {"id": "say:chapter4_beru_regrouping_98dd2e7d", "text": "「うん。傷痕は、勇敢な英雄にふさわしい勲章みたいなものだよ」"}
-{"id": "say:chapter4_beru_regrouping_49cd4775", "text": "「傷痕のある英雄ってのは、無駄な一撃を食らわずに済ませられなかったってだけだろ」"}
+{"id": "say:chapter4_beru_regrouping_49cd4775", "text": "「英雄に傷痕があるってのは、避けられた一撃を食らったってだけだろ」"}
 {"id": "say:chapter4_beru_regrouping_faf05607", "text": "「テリー……今くらい、喜ばせてあげようよ……」"}
 {"id": "say:chapter4_beru_regrouping_66f48614", "text": "「ふん」"}
 {"id": "say:chapter4_beru_regrouping_efc16967", "text": "「英雄かあ～」"}
@@ -4509,7 +4509,7 @@
 {"id": "say:chapter4_beru_regrouping_00791ad9", "text": "「よかった。では、少し消毒しますね」"}
 {"id": "say:chapter4_beru_regrouping_03a5703e", "text": "「あ、ええと……それなら僕がやるよ！」"}
 {"id": "say:chapter4_beru_regrouping_164bf8a3_3", "text": "「……」"}
-{"id": "say:chapter4_beru_regrouping_ee80c587", "text": "「分かりました。でも無駄にしないでくださいね。もともと、そんなに残っていませんから」"}
+{"id": "say:chapter4_beru_regrouping_ee80c587", "text": "「分かりました。でも無駄にしないでくださいね。もともと、消毒薬はそれほどないんですから」"}
 {"id": "say:chapter4_beru_regrouping_70a2c6e0", "text": "「分かった。ありがとう、ルーシー」"}
 {"id": "say:chapter4_beru_regrouping_6054ff19", "text": "キムは手を伸ばし、ルーシーから消毒薬の瓶を受け取った。"}
 {"id": "say:chapter4_beru_regrouping_a764fd0a", "text": "「では、お二人にしておきますね。少しオーウェンの様子を見てきます。またあとで」"}
@@ -4525,11 +4525,11 @@
 {"id": "say:chapter4_beru_regrouping_44c77596", "text": "「僕が君を殺してしまったかと思って、怖かった……」"}
 {"id": "say:chapter4_beru_regrouping_eb806fea", "text": "「キムのせいじゃないよ」"}
 {"id": "say:chapter4_beru_regrouping_4d8727f2", "text": "「でも僕のせいだよ。ベルと二人で行きたいって言われたとき、不安があった。それでも行かせたんだ……」"}
-{"id": "say:chapter4_beru_regrouping_8eb350db", "text": "「二人を死なせに送り出したも同然だよ……全部、僕のせいになる！」"}
+{"id": "say:chapter4_beru_regrouping_8eb350db", "text": "「二人を死地に送り出すようなことをしたんだ……何かあったら、全部僕のせいだ！」"}
 {"id": "say:chapter4_beru_regrouping_a05dad56_3", "text": "「……」"}
 {"id": "say:chapter4_beru_regrouping_a489ef58", "text": "「それで君とベルが行方不明になって、頭の中が真っ白になって……」"}
 {"id": "say:chapter4_beru_regrouping_4d693843", "text": "キムは腕から目を離さなかった。こっちの目を見るのが恥ずかしいとでもいうように。"}
-{"id": "say:chapter4_beru_regrouping_5f860b3c", "text": "「ねえ、二人ともここにいるよ。ほら、生きてる」"}
+{"id": "say:chapter4_beru_regrouping_5f860b3c", "text": "「ねえ、俺たち、まだこうしてここにいるよ。ほら、俺は生きてる」"}
 {"id": "say:chapter4_beru_regrouping_d834f825", "text": "「あのとき何があったとしても、キムのせいじゃない。どうしたって、キムのせいにはならないよ。分かった？」"}
 {"id": "say:chapter4_beru_regrouping_e1679182", "text": "もう片方の手で顔を上げさせ、こちらを見るようにした。キムは目をそらし、うなずくだけだった。"}
 {"id": "say:chapter4_beru_regrouping_906fe370_2", "text": "「……」"}
@@ -4554,7 +4554,7 @@
 {"id": "say:chapter4_beru_regrouping_a05dad56_4", "text": "「……」"}
 {"id": "say:chapter4_beru_regrouping_14d900a7", "text": "「じゃあ、もうおやすみかな？」"}
 {"id": "say:chapter4_beru_regrouping_21241a45", "text": "「ゆっくり眠って、[pov]……」"}
-{"id": "say:chapter4_beru_regrouping_1fc0243c", "text": "今日は地獄のようだった。ようやく休めるように、自分のテントへ向かった。"}
+{"id": "say:chapter4_beru_regrouping_1fc0243c", "text": "今日は地獄のような一日だった。今度こそ休めるといいと思いながら、自分のテントへ向かった。"}
 {"id": "say:chapter4_beru_regrouping_383f4275", "text": "最後に聞いた覚えがあるのはキムの声だ。でも、何を話していたかはほとんど覚えてない。何を言っていても、もう耳を傾けるには疲れすぎていた。"}
 {"id": "say:chapter4_beru_regrouping_8cf10fbc", "text": "「んんっ……」"}
 {"id": "say:chapter4_beru_regrouping_925e6469", "text": "「ん？」"}
@@ -4610,7 +4610,7 @@
 {"id": "say:chapter4_group_start_57c63dae", "text": "「（キムぅぅぅ！　お願い、早く帰ってきて！！！）」"}
 {"id": "say:chapter4_group_start_a95af4ad", "text": "「じゃあ、そんなに賢いんなら、俺たちがどうすべきか教えてくれよ～？」"}
 {"id": "say:chapter4_group_start_84194f02", "text": "「いいとも。まず全員、持っていきたい私物を集めろ。要らねえガラクタは捨てろ。それから、物を詰められるかばんをいくつか持ってくぞ」"}
-{"id": "say:chapter4_group_start_bc0a8655", "text": "「あと、新しい場所に持っていく物資を、何がいくつあるか、一つ残らず数える奴が必要だ」"}
+{"id": "say:chapter4_group_start_bc0a8655", "text": "「あと、新しい場所に持っていく物資が何種類あって、それぞれいくつあるのか、一つ残らず数える奴が必要だ」"}
 {"id": "say:chapter4_group_start_3d01b8c3", "text": "「それから、誰かが薪と小枝を拾ってくれると助かる。このままじゃ、今夜を越せねえ」"}
 {"id": "say:chapter4_group_start_af5c51d8", "text": "「……」"}
 {"id": "say:chapter4_group_start_92f89c17", "text": "まさか本当に意見を出してくれるなんて、誰も思ってなかったんじゃないか。夢でも見ているようだった。"}
@@ -4637,7 +4637,7 @@
 {"id": "say:chapter4_group_start_a6b299e3", "text": "「それでもさ……」"}
 {"id": "say:chapter4_group_start_d2bba770", "text": "「どうか助けてくださいって頼むなら、考えてやるよ」"}
 {"id": "say:chapter4_group_start_a4869d6f", "text": "「死んでも嫌だね！」"}
-{"id": "say:chapter4_group_start_695efc37", "text": "「チッ、じゃあ損したな～」"}
+{"id": "say:chapter4_group_start_695efc37", "text": "「チッ、じゃあ助けてもらえなくても知らねえぞ～」"}
 {"id": "say:chapter4_group_start_1a7a7a83", "text": "無理をしないように交代で作業した。あっという間に、太陽はもう沈みかけていた。この島で何日か過ごすうち、時間の感覚がずいぶん狂ってしまったらしい。なんだか不自然だった。"}
 {"id": "say:chapter4_group_start_84460361", "text": "「もう日が沈むんですか？」"}
 {"id": "say:chapter4_group_start_81ac06c4", "text": "ルーシーはあごから汗を一滴払いながら、そう言った。"}
@@ -4662,7 +4662,7 @@
 {"id": "say:chapter4_group_start_cbb050ad", "text": "「で、具体的にどうする？　たいまつ一本で、真っ暗な森をあてもなく歩き回るつもりか？　そりゃ名案だ！」"}
 {"id": "say:chapter4_group_start_bb31b48e", "text": "皮肉たっぷりの声だった。"}
 {"id": "say:chapter4_group_start_7224dc30", "text": "「じゃあ、どうしろっていうの！？」"}
-{"id": "say:chapter4_group_start_a4e51240", "text": "「少なくとも、何をするべきじゃねえかは分かるぞ！」"}
+{"id": "say:chapter4_group_start_a4e51240", "text": "「何をしちゃいけねえかくらいなら、分かってるぞ！」"}
 {"id": "say:chapter4_group_start_a05dad56_4", "text": "「……」"}
 {"id": "say:chapter4_group_start_fe5450b2", "text": "「誰かが代わりにあっちにいたら、キムなら真っ先に捜しに行くって言うよ」"}
 {"id": "say:chapter4_group_start_26105d87", "text": "「いいか。お前はあいつじゃねえ。二人とも、帰ったら俺たちがここにいると思ってる。戻ってきて誰もいなかったらどうするんだ、え？」"}
@@ -4723,7 +4723,7 @@
 {"id": "say:chapter4_group_late_return_f29d897b", "text": "「ぼ、僕も……」"}
 {"id": "say:chapter4_group_late_return_d9dce057", "text": "「で、お前は？」"}
 {"id": "say:chapter4_group_late_return_6f9b19e4", "text": "テリーはキムを見ながら聞いた。"}
-{"id": "say:chapter4_group_late_return_397c8b3b", "text": "「ほかに言っときたいことはねえか？　まだ隠してて、話したいことでも？」"}
+{"id": "say:chapter4_group_late_return_397c8b3b", "text": "「ほかに言っときたいことはねえか？　まだ俺たちに隠してることがあるなら、話してみろよ」"}
 {"id": "say:chapter4_group_late_return_906fe370_3", "text": "「……」"}
 {"id": "say:chapter4_group_late_return_ab98280a", "text": "「ううん、それで全部だよ……」"}
 {"id": "say:chapter4_group_late_return_62a1eb46_4", "text": "「……」"}
@@ -4772,10 +4772,10 @@
 {"id": "say:chapter5_nightmare_beru_3befffd2", "text": "心の底からおびえながらも、仲間の顔が頭に浮かんだ。自分が寝ている間に、みんなに何かあったんじゃないか。そのほうが心配だった。"}
 {"id": "say:chapter5_nightmare_beru_cc44ea0a", "text": "「（ここで何があった？　どうして何も聞こえなかった？　なんで誰も起こしてくれなかったんだ！？）」"}
 {"id": "say:chapter5_nightmare_beru_23108d2e", "text": "答えのない疑問が、いくつも次から次へと頭に浮かんだ。これじゃ冷静に考えるどころじゃない。"}
-{"id": "say:chapter5_nightmare_beru_f6a5d4be", "text": "震える腕でたき火から燃えた枝を取り出し、即席のたいまつにした。息をぐっと止め、血の跡を頼りに暗闇の中へ踏み出した。"}
+{"id": "say:chapter5_nightmare_beru_f6a5d4be", "text": "震える腕でたき火から燃えている枝を取り出し、即席のたいまつにした。息をぐっと止め、血の跡を頼りに暗闇の中へ踏み出した。"}
 {"id": "say:chapter5_nightmare_beru_a2cd135a", "text": "＊ガサガサ＊"}
 {"id": "say:chapter5_nightmare_beru_328b0e9d", "text": "みんなの名前を呼びながら、前へ走り続けた。何度も叫んで、喉が痛くなってきた。"}
-{"id": "say:chapter5_nightmare_beru_1de3abc0", "text": "木々の間で、影が生き物のようにうごめいた。息が詰まりそうなほど重たい空気が、耳元で責め立てるような冷気を運んできた。"}
+{"id": "say:chapter5_nightmare_beru_1de3abc0", "text": "木々の間で、影が生き物のようにうごめいた。空気は息が詰まるほど重く、忍び寄る冷気が耳元で責めるようにささやいた。"}
 {"id": "say:chapter5_nightmare_beru_f565298a", "text": "足元で葉が踏みしめられる音が、一歩ごとにやけに大きく聞こえた。"}
 {"id": "say:chapter5_nightmare_beru_62dbc9e5", "text": "「＊はあ、はあ＊　キム！　オーウェン！　どこにいるんだ！！！」"}
 {"id": "say:chapter5_nightmare_beru_a39b0514", "text": "「[pov]？」"}
@@ -4793,7 +4793,7 @@
 {"id": "say:chapter5_nightmare_beru_b7f6a2ab", "text": "「それで、君に会ったんだよ」"}
 {"id": "say:chapter5_nightmare_beru_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter5_nightmare_beru_7b3e3740", "text": "あれだけの騒ぎの間、ずっと寝ていたなんて信じられなかった。それより、すぐそばにいたのに、何かがオーウェンをさらったんだ。"}
-{"id": "say:chapter5_nightmare_beru_76426445", "text": "「オーウェンを、誰が、何が連れてったか見た？　こっちを襲ったトラだった？」"}
+{"id": "say:chapter5_nightmare_beru_76426445", "text": "「オーウェンをさらったのが誰なのか、それとも何か別のものなのか、見えた？　俺たちを襲ったあのトラだった？」"}
 {"id": "say:chapter5_nightmare_beru_79a6ba19", "text": "「ごめん……目が覚めたとき、ほとんど何も見えなかった。目がさめきった頃には、みんなもう森に駆け込んでて」"}
 {"id": "say:chapter5_nightmare_beru_a05dad56_2", "text": "「……」"}
 {"id": "say:chapter5_nightmare_beru_26d3712b", "text": "「（これからどうしよう？　どこへ行けばいい？）」"}
@@ -4825,7 +4825,7 @@
 {"id": "say:chapter5_nightmare_beru_48a76d5d", "text": "「でも、実際はそうじゃなかったよね？」"}
 {"id": "say:chapter5_nightmare_beru_df2339aa", "text": "「え、えっ？」"}
 {"id": "say:chapter5_nightmare_beru_98e2d93e", "text": "「僕は助からなかったよね？」"}
-{"id": "say:chapter5_nightmare_beru_cde5fae9", "text": "ベルががくっとこちらに顔を向けた。見慣れた顔の下で、ぞっとするような音がした。首があり得ない角度に傾いた。いたたまれない気配がベルから漂ってきた。"}
+{"id": "say:chapter5_nightmare_beru_cde5fae9", "text": "ベルががくっとこちらに顔を向けた。見慣れた顔の下で、ぞっとするような音がした。首があり得ない角度に傾いた。ベルからは、何とも不気味な気配が漂っていた。"}
 {"id": "say:chapter5_nightmare_beru_7a3026d2", "text": "目の前の首は、深くぽっかりと裂けていた。むき出しの肉を横切るように、大きな傷が走っている。不自然に開いた裂け目から、どす黒い血が不気味な流れを作って噴き出した。"}
 {"id": "say:chapter5_nightmare_beru_3bc7e71f", "text": "「やめて……」"}
 {"id": "say:chapter5_nightmare_beru_7c8ac04d", "text": "クマは足を引きずって近づいた。手足が不自然に揺れ、両目がこちらの目を捉えた。体が勝手にこわばって、動かなくなった。"}
@@ -4861,7 +4861,7 @@
 {"id": "say:chapter5_nightmare_group_5b2f0319", "text": "「！？」"}
 {"id": "say:chapter5_nightmare_group_6b4adc20", "text": "騒ぎの元が、目の前にいた。琥珀色の目でこちらをにらみつける、巨大な野生のトラだ。"}
 {"id": "say:chapter5_nightmare_group_c682d28f", "text": "その獣が何をくわえているか分かった途端、ぞっとして凍りついた。"}
-{"id": "say:chapter5_nightmare_group_e7b0a3d5", "text": "意識を失ったオーウェンがぴくりともせず、力の抜けた体をトラの顎からなすすべもなくだらりと垂らしていた。"}
+{"id": "say:chapter5_nightmare_group_e7b0a3d5", "text": "意識を失ったオーウェンがトラにくわえられ、力の抜けた体がだらりと垂れ下がっていた。ぴくりとも動かなかった。"}
 {"id": "say:chapter5_nightmare_group_461f8a66", "text": "「（ここで何が起きたんだ？　どうしてこんなことに！？）」"}
 {"id": "say:chapter5_nightmare_group_bc06b0a4", "text": "答えの出ない疑問が頭を駆け巡った。声を出そうとしたが、何の音も出なかった。"}
 {"id": "say:chapter5_nightmare_group_245d3808", "text": "むごい光景を見ながら、急いで後ずさった。知っている人が血まみれで、意識もなく、目の前でぶら下がっている。目に入ってくるものが多すぎて、頭がいっぱいになった。"}
@@ -4893,7 +4893,7 @@
 {"id": "say:chapter5_nightmare_group_05f455e5", "text": "{color=#d33}＊バキッ！＊{/color}"}
 {"id": "say:chapter5_nightmare_group_0db46257", "text": "「ぎゃあああああ！！！」"}
 {"id": "say:chapter5_nightmare_group_2a6daba9", "text": "叫ぶのと同時に、ぱっと目が開いた。"}
-{"id": "say:chapter5_waking_up_083dc5b1", "text": "落ち着きを取り戻そうとするうち、涙でにじむ目に日差しが差し込んだ。おずおずと体を動かし、激しく打つ胸に手のひらを当てた。"}
+{"id": "say:chapter5_waking_up_083dc5b1", "text": "落ち着こうとするうち、日差しが涙でにじんで見えた。おずおずと体を動かし、心臓が激しく打つ胸に手のひらを当てた。"}
 {"id": "say:chapter5_waking_up_855c5bc8", "text": "汗ばんだ額をぬぐい、手足を少し動かしてみた。死んで埋められたり、狭く明かりもない穴に閉じ込められたりしていないことを確かめたかった。"}
 {"id": "say:chapter5_waking_up_cd4d3ab8", "text": "「＊はあ、はあ＊　（夢……？）」"}
 {"id": "say:chapter5_waking_up_59b57d29", "text": "それが、今日最初に頭に浮かんだことだった。"}
@@ -4918,10 +4918,10 @@
 {"id": "say:chapter5_waking_up_withberu_75abc83f_1", "text": "悪夢のような光景を思い出した。あの不気味な笑顔は、もう頭に焼きついていた。"}
 {"id": "say:chapter5_waking_up_withberu_6388db71", "text": "「（こんなことを、一生思い出し続けるのか？　自分の記憶から生まれた幻に何度も苦しめられたら、どうやって耐えればいい？）」"}
 {"id": "say:chapter5_waking_up_withberu_a05dad56_1", "text": "「……」"}
-{"id": "say:chapter5_waking_up_withberu_4b2e7703", "text": "「（そんなに強くないよ。）」"}
+{"id": "say:chapter5_waking_up_withberu_4b2e7703", "text": "「（これに耐えられるほど、強くないよ。）」"}
 {"id": "say:chapter5_waking_up_withberu_478ad924", "text": "「（こんな個人的な悩みを、みんなに打ち明けていいのか？　そもそも、誰も好きでこんな場所に来たわけじゃないのに。）」"}
 {"id": "say:chapter5_waking_up_withberu_0ab2e4ad", "text": "心の奥では分かっている。みんなが仲良くしているのは、そのほうが協力しやすいからだ。"}
-{"id": "say:chapter5_waking_up_withberu_2bc8e73d", "text": "「（個人的な問題の責任は、本人にしかない……）」"}
+{"id": "say:chapter5_waking_up_withberu_2bc8e73d", "text": "「（自分の悩みは、自分が引き受けるものだ。ほかの誰にもその責任はない……）」"}
 {"id": "say:chapter5_waking_up_withberu_17cbcbf7", "text": "「（自分の役目って何なんだ？　みんなは、そもそも……自分を必要としてるのか？　一番必要とされたとき、ベルを助けられなかった。）」"}
 {"id": "say:chapter5_waking_up_withberu_ca96fa39", "text": "「自分は……」"}
 {"id": "say:chapter5_waking_up_withberu_58f6f984", "text": "「Pneumonoultramicroscopicsilicovolcanoconiosis。」"}
@@ -4954,7 +4954,7 @@
 {"id": "say:chapter5_waking_up_withberu_d4786983", "text": "「本人の気持ちは分かりませんけど、そんなことがあれば、何度も悪夢を見てもおかしくないと思います」"}
 {"id": "say:chapter5_waking_up_withberu_a05dad56_4", "text": "「……」"}
 {"id": "say:chapter5_waking_up_withberu_823bf598", "text": "「そんなこと、知らなかった……」"}
-{"id": "say:chapter5_waking_up_withberu_b3742e2f", "text": "「ええ、生き延びるのが最優先だったので、この話はあまり重要じゃないと思っていました。オーウェンは、話すと少し楽になるみたいです」"}
+{"id": "say:chapter5_waking_up_withberu_b3742e2f", "text": "「ええ、生き延びるのが最優先でしたから、そこまで気を回せなかったんです。オーウェンは、話すと少し楽になるみたいです」"}
 {"id": "say:chapter5_waking_up_withberu_a05dad56_5", "text": "「……」"}
 {"id": "say:chapter5_waking_up_withberu_6a59a930", "text": "「ただ……どうして何度も見るのか、分かんないんだ」"}
 {"id": "say:chapter5_waking_up_withberu_ba944df4", "text": "「私も詳しくはないんですが、悪夢の主な原因は、ストレスや心の傷であることが多いそうです。ほかにもいろいろあるでしょうけど、その二つが一番思い当たります」"}
@@ -4980,7 +4980,7 @@
 {"id": "say:chapter5_lucy_advice_164bf8a3", "text": "「……」"}
 {"id": "say:chapter5_lucy_advice_840beefa", "text": "「そのことはベルと話したほうがいいと思います。もちろん、機会があればですけど」"}
 {"id": "say:chapter5_lucy_advice_a05dad56", "text": "「……」"}
-{"id": "say:chapter5_lucy_advice_45a02cc1", "text": "「何があったにせよ、二人が生きていてよかったです。起きたことは変えられません。過去は過去に置いておきましょう」"}
+{"id": "say:chapter5_lucy_advice_45a02cc1", "text": "「何があったにせよ、二人とも生きているんです。まずはそのことを喜びましょう。起きたことはもう変えられません。過ぎたことは、もう手放しましょう」"}
 {"id": "say:chapter5_lucy_advice_2623a5c3", "text": "「誰でも、失敗したり後悔したりします。避けては通れないことです」"}
 {"id": "say:chapter5_lucy_advice_e2c45778", "text": "「前にできなかったことばかり考えるより、次はもっとできるようになることを考えませんか？　失敗に、必要以上に打ちのめされないでください」"}
 {"id": "say:chapter5_lucy_advice_a05dad56_1", "text": "「……」"}
@@ -5010,7 +5010,7 @@
 {"id": "say:chapter5_morning_merge_72d3cec7", "text": "「いいよ、大丈夫……」"}
 {"id": "say:chapter5_morning_merge_41112726", "text": "内心、昨夜でかい野生のネコに襲われたことを除けば、今はそれまでと比べものにならないほど気分がいい。"}
 {"id": "say:chapter5_morning_merge_ff2570f6", "text": "「そっか……」"}
-{"id": "say:chapter5_morning_merge_eb3d6f74", "text": "「ようやくその怠け者の尻を起こしたか。寝たまま死んだかと思ったぜ」"}
+{"id": "say:chapter5_morning_merge_eb3d6f74", "text": "「ようやく起きたか、怠け者。寝たまま死んだかと思ったぜ」"}
 {"id": "say:chapter5_morning_merge_c36c6faf", "text": "「おはよう、テリー」"}
 {"id": "say:chapter5_morning_merge_5824bf0d", "text": "あんなことがあっても、変わらないものがあるのはうれしかった。テリーは相変わらず嫌な奴だったけど、そのなじみ深さに少しほっとした。"}
 {"id": "say:chapter5_morning_merge_bae97282", "text": "「あのクソカワウソを起こしてこい。あいつも十分寝ただろ」"}
@@ -5031,7 +5031,7 @@
 {"id": "say:chapter5_morning_merge_f2f00d37", "text": "着くと、ルーシーがオーウェンの隣にしゃがんでいた。片手に缶、もう片方に小枝を持ち、かんかんと小さな金属音を立てていた。"}
 {"id": "say:chapter5_morning_merge_54cbe254", "text": "「効かない？」"}
 {"id": "say:chapter5_morning_merge_1224bad6", "text": "「ええ……すっかり慣れてしまったみたいです。どうやってもすぐ寝直しちゃいます」"}
-{"id": "say:chapter5_morning_merge_dd00b398", "text": "どんなにばかげて聞こえても、ここまで来たら何が起きてもおかしくない。声の届くところにいたテリーに、ちらっと目を向けた。"}
+{"id": "say:chapter5_morning_merge_dd00b398", "text": "いくら荒唐無稽でも、ここまで来たら何が起きてもおかしくない。声の届くところにいたテリーに、ちらっと目を向けた。"}
 {"id": "say:chapter5_morning_merge_3c853d50", "text": "「ねえ、テリー？　ちょっと手を貸してくれない？」"}
 {"id": "say:chapter5_morning_merge_62402fc6", "text": "「はあ！？　なんで俺が？」"}
 {"id": "say:chapter5_morning_merge_733ca751", "text": "「頼むよ。テリーに手伝ってもらえれば、ずっと楽にできるから」"}
@@ -5051,7 +5051,7 @@
 {"id": "say:chapter5_morning_merge_a5d580b5", "text": "カワウソは目をぱちぱちさせ、誰を見ているのか理解しようとしていた。"}
 {"id": "say:chapter5_morning_merge_af5c51d8", "text": "「……」"}
 {"id": "say:chapter5_morning_merge_d289bae9", "text": "「ここ、地獄か？」"}
-{"id": "say:chapter5_morning_merge_6fa7acc8", "text": "「ああ～。今すぐその尻を起こさねえと、地獄よりひどい目に遭うぞ！！！」"}
+{"id": "say:chapter5_morning_merge_6fa7acc8", "text": "「ああ～。今すぐ起きやがれ。さもねえと地獄よりひどい目に遭うぞ！！！」"}
 {"id": "say:chapter5_morning_merge_7b1370f2", "text": "テリーはオーウェンの両脚をつかみ、どこかへ引きずっていった。カワウソは砂地でなすすべもなく手足をばたつかせ、何とか逃れようともがいた。"}
 {"id": "say:chapter5_morning_merge_2b38da60", "text": "「ぎゃああああ！！！　起きた！　起きたってば！！！」"}
 {"id": "say:chapter5_morning_merge_51f8b62a", "text": "「まだ夢の中じゃねえって確かか？　それならうってつけの薬があるぞ～」"}
@@ -5059,7 +5059,7 @@
 {"id": "say:chapter5_morning_merge_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter5_morning_merge_d4956910", "text": "オーウェンは地面にひざをついて、黙ってむくれていた。あんまりしょげていて、気の毒なくらいだった。"}
 {"id": "say:chapter5_morning_merge_cf649d29", "text": "「起きたんなら、ようやく仕事に取りかかれる。お前とウサギは、そこのブルーチーズを手伝え」"}
-{"id": "say:chapter5_morning_merge_9e159d15", "text": "「（ブルーチーズか。やっぱりキムを名前で呼ぶ気はないんだな。そういえば、誰かを本名で呼んでるのを聞いた覚えがない。）」"}
+{"id": "say:chapter5_morning_merge_9e159d15", "text": "「（ブルーチーズか。やっぱりキムを名前で呼ぶ気はないんだな。そういえば、テリーがこっちの誰かを名前で呼んでるのを聞いた覚えがない。）」"}
 {"id": "say:chapter5_morning_merge_5368e4fb", "text": "「（何か理由があるのかな。テリーのことだから、名前を覚えるのが面倒なだけかも。）」"}
 {"id": "say:chapter5_morning_merge_628bf489", "text": "「ま、待て、みんなが作業してる間、お前は何をするんだ？」"}
 {"id": "say:chapter5_morning_merge_df88804a", "text": "「あとで大事な用がある。そいつも連れていく。だからさっさと動け！　今日は予定が詰まってんだ」"}
@@ -5102,7 +5102,7 @@
 {"id": "say:chapter5_waking_up_group_96a1302f", "text": "「……」"}
 {"id": "say:chapter5_waking_up_group_cb69d5aa", "text": "「どうした？」"}
 {"id": "say:chapter5_waking_up_group_484406c2", "text": "いつもの何でもない調子で尋ねてきた。"}
-{"id": "say:chapter5_waking_up_group_af45739b", "text": "「起こしちゃったなら、ごめん。今までで一番ひどいくらいの悪夢を見て……」"}
+{"id": "say:chapter5_waking_up_group_af45739b", "text": "「起こしちゃったなら、ごめん。こんなにひどい悪夢は、今までほとんど見たことがなくて……」"}
 {"id": "say:chapter5_waking_up_group_2b173f5f", "text": "「うわ、俺も覚えがあるよ。誰にもおすすめできねえな」"}
 {"id": "say:chapter5_waking_up_group_3340344d", "text": "「（まともな人なら、寝るたびに悪夢が見られるなんて喜んで申し込んだりしないでしょ。）」"}
 {"id": "say:chapter5_waking_up_group_628f14be", "text": "皮肉を言おうとしたのがおかしくて、小さく笑った。"}
@@ -5148,7 +5148,7 @@
 {"id": "say:chapter5_waking_up_group_25ab2432", "text": "「大丈夫か？」"}
 {"id": "say:chapter5_waking_up_group_e02ae10e", "text": "「（おや？　心配してくれてる？）」"}
 {"id": "say:chapter5_waking_up_group_a39f64ba", "text": "「う、うん！　大丈夫、ありがとう！」"}
-{"id": "say:chapter5_waking_up_group_9e5c165c", "text": "「よし。お前には俺の仕事を手伝ってもらうから、しばらく借りてくぞ。ほかの奴らはここで、そこのブルーチーズが必要なもんを手伝ってくれ」"}
+{"id": "say:chapter5_waking_up_group_9e5c165c", "text": "「よし。お前には俺の仕事を手伝ってもらうから、しばらく借りてくぞ。ほかの奴らはここに残って、そこのブルーチーズの手伝いでもしてやれ」"}
 {"id": "say:chapter5_waking_up_group_58b2eeca", "text": "「（ああ、人手が欲しかっただけか……）」"}
 {"id": "say:chapter5_waking_up_group_a9ef0338", "text": "「ほら、さっさと動け。一日中待ってらんねえぞ」"}
 {"id": "say:chapter5_waking_up_group_20c7d125", "text": "「分かった、手伝うよ。追いつけるように、もう少しゆっくり歩いて！」"}
@@ -5221,7 +5221,7 @@
 {"id": "say:chapter5_checking_sos_scene_a9f9569b", "text": "「初めてあのヘリを見たとき、『今だ』って思ったんだ。家に帰れるって。あと少し、手を伸ばせば届きそうな気がした」"}
 {"id": "say:chapter5_checking_sos_scene_107b7e01", "text": "「あの日から、あの希望にしがみつくのに必死でな。理屈なんか、捨ててもよかった」"}
 {"id": "say:chapter5_checking_sos_scene_c0438091", "text": "「みんなと別れることになってでも、ヘリが戻るまで待つつもりだった」"}
-{"id": "say:chapter5_checking_sos_scene_fb028ea3", "text": "「（家に帰れそうになったのは、あのときが一番近かった。残ったわずかな希望にしがみつきたくもなるよね。）」"}
+{"id": "say:chapter5_checking_sos_scene_fb028ea3", "text": "「（家に帰れるかもしれないって、あのときほど思ったことはなかった。残ったわずかな希望にしがみつきたくもなるよね。）」"}
 {"id": "say:chapter5_checking_sos_scene_97ad6f18", "text": "「（皮肉屋で感情を表に出さないテリーでも、あれほど近くを希望が飛んでいったら、捨てられなかったんだ。ほかのみんなと同じように……）」"}
 {"id": "say:chapter5_checking_sos_scene_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter5_checking_sos_scene_623d8610", "text": "「じゃあ、何で気が変わったの？」"}
@@ -5248,11 +5248,11 @@
 {"id": "say:chapter5_checking_sos_scene_51da8948", "text": "「どうやって見つかったか、分かるか？」"}
 {"id": "say:chapter5_checking_sos_scene_476a73b5", "text": "「せめて、その人たちは助かったって言ってよ」"}
 {"id": "say:chapter5_checking_sos_scene_192a1e9d", "text": "こっちが不安そうにしているのを見ると、キツネは小さく笑った。"}
-{"id": "say:chapter5_checking_sos_scene_cfd3f562", "text": "「拾い集めたヤシの木の枝なんかを浜辺に並べて、「HELP」って文字を作ったんだ」"}
+{"id": "say:chapter5_checking_sos_scene_cfd3f562", "text": "「拾い集めたヤシの木の枝なんかを浜辺に並べて、『HELP』って文字を作ったんだ」"}
 {"id": "say:chapter5_checking_sos_scene_55b6895d", "text": "「じゃあ、『HELP』って書いたほうがいいってこと？」"}
 {"id": "say:chapter5_checking_sos_scene_9a3779f2", "text": "「さあな。どっちにしろ、そいつらの目印には沿岸警備隊も海軍も気づいた」"}
 {"id": "say:chapter5_checking_sos_scene_9121db47", "text": "「だから、やってみる価値はある」"}
-{"id": "say:chapter5_checking_sos_scene_395535e3", "text": "それから広場に、何とか「HELP」の文字を並べた。また運よく、目ざとい操縦士がこの島の上を通りかかることを願って。"}
+{"id": "say:chapter5_checking_sos_scene_395535e3", "text": "それから、広い空き地に何とか「HELP」の文字を並べた。今度は目のいい操縦士がたまたま島の上を通りかかって、気づいてくれるよう願いながら。"}
 {"id": "say:chapter5_checking_sos_scene_e8a2a896", "text": "正直、無駄なことをしているような気もした。でもテリーの話を聞いて、少し希望を持てた。"}
 {"id": "say:chapter5_checking_sos_scene_b7243310", "text": "幸い、作業が終わるまでに、そこから一時間しかかからなかった。広場いっぱいに引き伸ばしたせいで、文字は少しいびつだった。"}
 {"id": "say:chapter5_checking_sos_scene_32cde18f", "text": "ほとんど読めないように見えても、この妙に間延びした並びなら、たまたま頭上を通りかかった親切な人の注意を引けるかもしれない。"}
@@ -5302,7 +5302,7 @@
 {"id": "say:chapter5_checking_sos_scene_47c446bf", "text": "どうすればいいのかも分からなかった。でも今、何より分からなかったのは、テリー自身だ。"}
 {"id": "say:chapter5_checking_sos_scene_573eaad2", "text": "何で、自分で持っておかずに、こっちに折り畳みナイフをくれたんだ？　どうして急に、こんなに心配するんだ？"}
 {"id": "say:chapter5_checking_sos_scene_9c9576e5", "text": "何より自分を優先する人だと思っていた。じゃあ、何が変わったんだろう？"}
-{"id": "say:chapter5_checking_sos_scene_53ada08f", "text": "おまけに、初めて名前で呼んでくれた。今まで、誰のことも本名で呼ぼうとしなかったのに。"}
+{"id": "say:chapter5_checking_sos_scene_53ada08f", "text": "おまけに、初めて名前で呼んでくれた。今まで、誰のことも名前で呼ぼうとしなかったのに。"}
 {"id": "say:chapter5_checking_sos_scene_a05dad56_5", "text": "「……」"}
 {"id": "say:chapter5_checking_sos_scene_0a516d6d", "text": "「（分かんないよ……）」"}
 {"id": "say:chapter5_checking_sos_scene_2cb11a9b", "text": "さっきのやり取りをもう少し考えながら、一人で野営地へ戻った。"}
@@ -5327,7 +5327,7 @@
 {"id": "say:chapter5_before_moving_b85811fd", "text": "そのあと自分の荷物に戻り、忘れ物がないようにもう一度ざっと確認した。"}
 {"id": "say:chapter5_before_moving_d2bffe77", "text": "「うーん……必要なものはこれで全部かな」"}
 {"id": "say:chapter5_missing_sparks_25f92415", "text": "物資を持ち上げようとしたとき、視界の端に見慣れた白いクマが見えた。ベルは黙って、自分のかばんに物を詰めていた。"}
-{"id": "say:chapter5_missing_sparks_9223fbbb", "text": "近づくと、背中に巻かれた、血のにじむ白い包帯がひときわ目についた。あの包帯を見て、自分だって死ぬことがあるんだと、自分の力が足りなかったこととを思い出した。"}
+{"id": "say:chapter5_missing_sparks_9223fbbb", "text": "近づくと、背中に巻いた白い包帯に血がにじんでいるのが目についた。あの包帯を見て、自分だって死にうることと、あのとき自分が力不足だったことを思い出した。"}
 {"id": "say:chapter5_missing_sparks_a05dad56", "text": "「……」"}
 {"id": "say:chapter5_missing_sparks_c67dbb95", "text": "罪悪感が重くて、気づかなかったふりをして、引き返したくなった。でも今立ち去ったら、立ち直ることなんてできない。やるなら今しかない。"}
 {"id": "say:chapter5_missing_sparks_ae096d90", "text": "「（しっかりしろ。ベルのためにやるんだ。せめて一言くらい、かけなきゃ。）」"}
@@ -5374,7 +5374,7 @@
 {"id": "say:chapter5_missing_sparks_d88a56d4", "text": "「ぷっ！　何言ってんだよ、いった！」"}
 {"id": "say:chapter5_missing_sparks_e535b26f", "text": "思わず笑い声がはじけたが、背中が鋭く痛んだらしく、顔をしかめて途切れた。"}
 {"id": "say:chapter5_missing_sparks_a05dad56_4", "text": "「……」"}
-{"id": "say:chapter5_missing_sparks_27b7d52d", "text": "「あとで、大丈夫そう？　新しい野営地までだいぶ歩くよ。今のベルには特に」"}
+{"id": "say:chapter5_missing_sparks_27b7d52d", "text": "「このあと、歩けそう？　新しい野営地までは結構あるし、今のベルにはきついと思うよ」"}
 {"id": "say:chapter5_missing_sparks_72192c27", "text": "「今より無理しなければ、大丈夫だと思う」"}
 {"id": "say:chapter5_missing_sparks_1b1de4ef", "text": "「そもそも、荷物なんか持っていいの？」"}
 {"id": "say:chapter5_missing_sparks_a1a243d8", "text": "「たぶん？」"}
@@ -5452,11 +5452,11 @@
 {"id": "say:chapter5_into_the_woods_6c2f6c20", "text": "「大丈夫です」"}
 {"id": "say:chapter5_into_the_woods_1314d64a", "text": "「休みたい人は、遠慮なく言ってね。ゆっくり一歩ずつ進む時間はあるから……」"}
 {"id": "say:chapter5_into_the_woods_62a1eb46", "text": "「……」"}
-{"id": "say:chapter5_into_the_woods_075a6ede", "text": "いつものようにキムはできる限り先導し、みんなの様子を見ながら、着実に目的地まで導いた。"}
+{"id": "say:chapter5_into_the_woods_075a6ede", "text": "いつものように、キムはみんなの様子に気を配りながら先頭に立ち、目的地へと着実に進んでいった。"}
 {"id": "say:chapter5_into_the_woods_d0768758", "text": "しんがりのテリーは、みんなと距離を取りながら、注意深く辺りを見渡していた。出発してからずっと、真剣な顔のままだった。"}
 {"id": "say:chapter5_into_the_woods_cb4f5b6d", "text": "誰もが警戒を解かず、不意に何が現れてもいいよう身構えていた。"}
 {"id": "say:chapter5_into_the_woods_06b0c45b", "text": "一方ベルは、ずっと不安そうな顔だった。森から何か音がするたび、びくりと跳ね、体をこわばらせた。"}
-{"id": "say:chapter5_into_the_woods_b3fa5275", "text": "けがをした足でも、頑として前に進んだ。誰が手を貸そうとしても断った。"}
+{"id": "say:chapter5_into_the_woods_b3fa5275", "text": "足をけがしているのに、ベルは頑として歩き続けた。誰が手を貸そうとしても断った。"}
 {"id": "say:chapter5_into_the_woods_23f9057f", "text": "「ベル、本当に手を貸さなくていいの？」"}
 {"id": "say:chapter5_into_the_woods_05fa1ce9", "text": "「え？　うん、大丈夫」"}
 {"id": "say:chapter5_into_the_woods_a05dad56", "text": "「……」"}
@@ -5526,7 +5526,7 @@
 {"id": "say:chapter5_tiger_site_beru_08808c45", "text": "「いるよ。確かに見たんだ」"}
 {"id": "say:chapter5_tiger_site_beru_906fe370", "text": "「……」"}
 {"id": "say:chapter5_tiger_site_beru_93d083af", "text": "「テリー、後ろを頼む」"}
-{"id": "say:chapter5_tiger_site_beru_b4ba8045", "text": "キムは槍を握り、濃い下草へそっと進んだ。テリーがその背後を警戒した。"}
+{"id": "say:chapter5_tiger_site_beru_b4ba8045", "text": "キムは槍を握り、下草の生い茂ったほうへそっと進んだ。テリーがその背後を警戒した。"}
 {"id": "say:chapter5_tiger_site_beru_a2cd135a_1", "text": "＊ガサガサ＊"}
 {"id": "say:chapter5_tiger_site_beru_115c0c38", "text": "「何もいないみたいだ。小動物が動いただけかもしれない」"}
 {"id": "say:chapter5_tiger_site_beru_45909946", "text": "「ほかに何か見た奴、いるか？」"}
@@ -5586,8 +5586,8 @@
 {"id": "say:chapter5_tiger_site_group_f6ad8e95", "text": "「何とも言えない。でも、それを確かめるまで、ここにいたくはないね」"}
 {"id": "say:chapter5_tiger_site_group_164bf8a3", "text": "「……」"}
 {"id": "say:chapter5_tiger_site_group_b3ec2a30", "text": "「じゃあ、先へ行こう。新しい場所まで、あとどのくらい？」"}
-{"id": "say:chapter5_tiger_site_group_e5f1a138", "text": "沈黙を破って提案した。自分でも驚くほど、声は落ち着いていた。実際の気持ちはそんなものじゃなかったのに。"}
-{"id": "say:chapter5_tiger_site_group_222b24a7", "text": "ずっと自分の息に喉をふさがれていたみたいだった。"}
+{"id": "say:chapter5_tiger_site_group_e5f1a138", "text": "沈黙を破って提案した。実際は動揺していたのに、思ったより落ち着いた声が出て、自分でも驚いた。"}
+{"id": "say:chapter5_tiger_site_group_222b24a7", "text": "さっきからずっと、息が詰まるような感じがしていた。"}
 {"id": "say:chapter5_tiger_site_group_3bbc8c9f", "text": "「もう近いはずだよ。それに[pov]の言うとおりだ！　先へ進もう」"}
 {"id": "say:chapter5_tiger_site_group_80d55b99", "text": "前へ進むほうがいいと、みんなが同意した。まずキムが動き、残りがついていった。"}
 {"id": "say:chapter5_tiger_site_group_6814a6e5", "text": "ルーシーは聞こえるほど大きく息を吐き、オーウェンを引っぱって小走りになった。"}
@@ -5596,7 +5596,7 @@
 {"id": "say:chapter5_tiger_site_group_539ae7f9", "text": "ベルが体重をかけて寄りかかってくる。足を引きずるベルを支えて、みんなに追いつこうとした。"}
 {"id": "say:chapter5_tiger_site_group_d1224ca1", "text": "最後にテリーが動いた。警戒したまま、辺り一帯に目を走らせていた。"}
 {"id": "say:chapter5_tiger_site_group_a2cd135a", "text": "＊ガサガサ＊"}
-{"id": "say:chapter5_tiger_site_group_afde536c", "text": "数歩進んだところで、何かがかすかに葉を鳴らし、ぴたりと足を止めた。"}
+{"id": "say:chapter5_tiger_site_group_afde536c", "text": "数歩進んだところで、かすかにがさりと音がした気がして、ぴたりと足を止めた。"}
 {"id": "say:chapter5_tiger_site_group_c3599a5c", "text": "「（ん？）」"}
 {"id": "say:chapter5_tiger_site_group_c20842a2", "text": "「なんで止まった？」"}
 {"id": "say:chapter5_tiger_site_group_f47ba464", "text": "「何か聞こえた気がした」"}
@@ -5664,7 +5664,7 @@
 {"id": "say:chapter5_waterfall_known_77e30551", "text": "こっちはテリーに一言も話していなかった。誰が見ても、かなり変なやり取りに見えたはずだ。オーウェンが戸惑うのも分かる。"}
 {"id": "say:chapter5_waterfall_known_f32c92ba", "text": "「えっと、気にしなくていいよ？」"}
 {"id": "say:chapter5_waterfall_known_ce617998", "text": "……"}
-{"id": "say:chapter5_waterfall_new_19bc8b30", "text": "そのあと何事もなく、目的地に着いた。想像していたより、ずっと楽園らしいところだった。"}
+{"id": "say:chapter5_waterfall_new_19bc8b30", "text": "そのあと何事もなく、目的地に着いた。そこは想像を超えるほどの楽園だった。"}
 {"id": "say:chapter5_waterfall_new_a2af2359", "text": "浜辺とは違う静けさがある。ここは湿度が高く、自然がより身近に感じられた。"}
 {"id": "say:chapter5_waterfall_new_e0f2b384", "text": "「ああ、よかった！　もう一歩も歩けない……！」"}
 {"id": "say:chapter5_waterfall_new_68d6365a", "text": "たどり着くなり、オーウェンが歓声を上げた。"}
@@ -5685,7 +5685,7 @@
 {"id": "say:chapter5_shelter_building_ade02de2", "text": "みんなで荷物を下ろしていると……"}
 {"id": "say:chapter5_shelter_building_0ee45115", "text": "「休めってどういうこと！？　僕も手伝いたいよ？」"}
 {"id": "say:chapter5_shelter_building_4ea06cff", "text": "「気持ちは分かるよ、ベル。でも、無理はしないでほしい」"}
-{"id": "say:chapter5_shelter_building_b8d11f03", "text": "「キムの言うとおりだよ。さっきだって、一人でここまで来るのはぎりぎりだったでしょ」"}
+{"id": "say:chapter5_shelter_building_b8d11f03", "text": "「キムの言うとおりだよ。さっきだって、一人でここまで歩くのがやっとだったでしょ」"}
 {"id": "say:chapter5_shelter_building_00d3295a", "text": "「でも……」"}
 {"id": "say:chapter5_shelter_building_61b5d1be", "text": "「じゃあ、こうしよう。まず少し休んで。それで、もっと元気になったら、手伝ってよ！」"}
 {"id": "say:chapter5_shelter_building_04f55b6f", "text": "「それに、僕たちがシェルターを作る間、荷物を見ていてくれるだけで助かるんだ。お願いできる？」"}
@@ -5727,7 +5727,7 @@
 {"id": "say:chapter5_shelter_building_d408daab", "text": "「うーん、いくつか案はあるけど、材料がかなりいるね。まず、必要なものを集めよう」"}
 {"id": "say:chapter5_shelter_building_42b10823", "text": "「先に、どこに作るか決めるべきじゃねえのか？」"}
 {"id": "say:chapter5_shelter_building_8f03ff2a", "text": "「ああ、ちょうどいい場所を見つけたんだ。すぐそこだよ」"}
-{"id": "say:chapter5_shelter_building_4436f079", "text": "キムが川を数歩下ったところへ案内してくれた。平らで草木も少なく、ゆったり野営できそうな場所だった。"}
+{"id": "say:chapter5_shelter_building_4436f079", "text": "キムが川沿いに数歩下ったところへ案内してくれた。平らで草木も少なく、ゆったり野営できそうな場所だった。"}
 {"id": "say:chapter5_shelter_building_582b8754", "text": "「悪くないだろ？」"}
 {"id": "say:chapter5_shelter_building_bee5f58d", "text": "滝から少し離れていて、耳をつんざくような音もなかった。"}
 {"id": "say:chapter5_shelter_building_4a7b6479", "text": "「文句なしだね」"}
@@ -5763,7 +5763,7 @@
 {"id": "say:chapter5_shelter_building_f36ee9af", "text": "中へ上がれるように、小さなはしごまでついている。ベルとオーウェンは、さっそく中で横になった。"}
 {"id": "say:chapter5_shelter_building_e92bc6b2", "text": "「ああ、浜辺に直に寝るよりずっといいな。持ってきた服を床に敷いたからかな」"}
 {"id": "say:chapter5_shelter_building_5c6d65cc", "text": "「あのかばん、全部ここまで持ってきてよかったよ」"}
-{"id": "say:chapter5_shelter_building_1e420032", "text": "「それより、僕たちの重さをあの床が平気で支えられるのがびっくりだよ」"}
+{"id": "say:chapter5_shelter_building_1e420032", "text": "「それより、僕たちが乗っても床がびくともしないのがびっくりだよ」"}
 {"id": "say:chapter5_shelter_building_06c43640", "text": "「だよな。思ったよりしっかりしてる」"}
 {"id": "say:chapter5_shelter_building_9c3fbab6", "text": "「それはテリーに感謝してね。作り方を教えてくれたのはテリーだから」"}
 {"id": "say:chapter5_shelter_building_c1ca4ed8", "text": "「何言ってんだ？　そもそも、お前の案だろ」"}
@@ -5784,7 +5784,7 @@
 {"id": "say:chapter5_shelter_building_efd1a3fb", "text": "「ん？　しばらくベルのそばにいると思う。君は？」"}
 {"id": "say:chapter5_shelter_building_9c4d2ce7", "text": "「まだ分かんない……」"}
 {"id": "say:chapter5_shelter_building_8f15ee87", "text": "「ここで少し僕に付き合ってくれてもいいよ。それか、ルーシーかオーウェンが何してるか見てきたら？」"}
-{"id": "say:chapter5_shelter_building_6078558f", "text": "キムはウインクして、歯を見せて笑った。その提案に少し考えた。寝ているベルを、うっかり起こしたくはなかった。"}
+{"id": "say:chapter5_shelter_building_6078558f", "text": "キムはウインクして、歯を見せて笑った。そう言われて、少し考え込んだ。寝ているベルを、うっかり起こしたくはなかった。"}
 {"id": "say:chapter5_shelter_building_ed684f94", "text": "「（どうしようかな？）」"}
 {"id": "choice:game/chapter5.rpy:3176:1", "text": "オーウェンを捜す"}
 {"id": "choice:game/chapter5.rpy:3176:2", "text": "ルーシーを捜す"}
@@ -5846,7 +5846,7 @@
 {"id": "say:chapter5_free_time_owen_cd9a1fe0", "text": "「気をつけろよ。石が滑ることがあるからな」"}
 {"id": "say:chapter5_free_time_owen_f8bafebe", "text": "「ほら、手につかまれ」"}
 {"id": "say:chapter5_free_time_owen_3cc3232e", "text": "カワウソはさりげなく腕を伸ばし、自分のところまで来られるようにしてくれた。ためらわず、その手を取った。"}
-{"id": "say:chapter5_free_time_owen_1760cc0a", "text": "小柄だけどたくましい腕がしっかり手を握り、体を支えてくれた。"}
+{"id": "say:chapter5_free_time_owen_1760cc0a", "text": "オーウェンの腕は小ぶりでもたくましかった。その手で俺の手をしっかり握って、体を支えてくれた。"}
 {"id": "say:chapter5_free_time_owen_291746c9", "text": "「ありがとう……」"}
 {"id": "say:chapter5_free_time_owen_648f1abc", "text": "「目の前で転ぶのを見てるわけにもいかないだろ」"}
 {"id": "say:chapter5_free_time_owen_56a6be8f", "text": "「シャツを脱いだ理由が分かったよ。さっき転んでたら、ずぶぬれだった」"}
@@ -5857,10 +5857,10 @@
 {"id": "say:chapter5_free_time_owen_4961d8a4", "text": "「た、たぶん？」"}
 {"id": "say:chapter5_free_time_owen_cef78a8e", "text": "「へへっ、落ち着けって。すぐそばにいるから」"}
 {"id": "say:chapter5_free_time_owen_2165b05d", "text": "その言葉で、不安が少し和らいだ。"}
-{"id": "say:chapter5_free_time_owen_6ea6e0d5", "text": "「う、うん、ごめん。水が広がってるところは、どうも苦手で」"}
+{"id": "say:chapter5_free_time_owen_6ea6e0d5", "text": "「う、うん、ごめん。広い水場は、どうも苦手で」"}
 {"id": "say:chapter5_free_time_owen_2ab52faa", "text": "「ゆっくりでいいんだ。流れが穏やかでも、油断すれば危ないからな。甘く見るんじゃないぞ」"}
 {"id": "say:chapter5_free_time_owen_80f9f396", "text": "「で、次は？」"}
-{"id": "say:chapter5_free_time_owen_fb034d15", "text": "「肩の力を抜いて、足に水が流れる感じをつかむんだ。あんまり動くなよ」"}
+{"id": "say:chapter5_free_time_owen_fb034d15", "text": "「肩の力を抜いて、足の周りを水が流れていくのを感じるんだ。あんまり動くなよ」"}
 {"id": "say:chapter5_free_time_owen_b0b18dfa", "text": "しばらくその場で、二人とも黙ってじっと立っていた。"}
 {"id": "say:chapter5_free_time_owen_b5035219", "text": "「これって……」"}
 {"id": "say:chapter5_free_time_owen_dfaad796", "text": "「しっ……下を見ろ」"}
@@ -5935,7 +5935,7 @@
 {"id": "say:chapter5_free_time_owen_62d08bc2", "text": "「すごい人だよ……」"}
 {"id": "say:chapter5_free_time_owen_964840c0", "text": "「成績はいつもよくて、見た目もよくて、親切で、何をしても完璧だった。どんな状況でも、俺やみんなのことを気にかけてくれたよ」"}
 {"id": "say:chapter5_free_time_owen_67912205", "text": "「欠点なんてほぼない、文字どおり完璧な哺乳類でさ……」"}
-{"id": "say:chapter5_free_time_owen_1b87f213", "text": "最初は言い渋っていたのに、いつしか、遠いものを恋しがるような調子で兄を褒めたたえていた。"}
+{"id": "say:chapter5_free_time_owen_1b87f213", "text": "最初は言い渋っていたのに、いつしか兄を褒めたたえていた。その声には、どこか懐かしむような響きがあった。"}
 {"id": "say:chapter5_free_time_owen_f30b92a3", "text": "「すごいお兄さんなんだね。誇らしいだろうな。いつか会ってみたいよ」"}
 {"id": "say:chapter5_free_time_owen_af5c51d8_1", "text": "「……」"}
 {"id": "say:chapter5_free_time_owen_c0b18381", "text": "「でも、俺は……」"}
@@ -5978,7 +5978,7 @@
 {"id": "say:chapter5_otter_arrival_af9e0f99", "text": "それなのに、どういうわけか生き残った……自分一人だけ。"}
 {"id": "say:chapter5_otter_arrival_af5c51d8_1", "text": "「……」"}
 {"id": "say:chapter5_otter_arrival_dbd6f0a4_2", "text": "「ここにもいない……」"}
-{"id": "say:chapter5_otter_arrival_45134d6d", "text": "「ここにも、あいつはいない……」"}
+{"id": "say:chapter5_otter_arrival_45134d6d", "text": "「ここにも……いない……」"}
 {"id": "say:chapter5_otter_arrival_d2faf61b", "text": "「どこにもいないんだ……」"}
 {"id": "say:chapter5_otter_arrival_af5c51d8_2", "text": "「……」"}
 {"id": "say:chapter5_otter_arrival_def783ec", "text": "「＊くすっ＊」"}
@@ -6082,7 +6082,7 @@
 {"id": "say:chapter5_lucy_present_528dcbba", "text": "「ま、待って、本当に？」"}
 {"id": "say:chapter5_lucy_present_021209c1", "text": "「＊くすっ＊　からかっただけですよ」"}
 {"id": "say:chapter5_lucy_present_947a34c1", "text": "「あ、ああ……」"}
-{"id": "say:chapter5_lucy_present_a08695c0", "text": "「でも、当たらずとも遠からずですけど……」"}
+{"id": "say:chapter5_lucy_present_a08695c0", "text": "「でも……まるっきり冗談ってわけでもないんですけどね……」"}
 {"id": "say:chapter5_lucy_present_dd76cc0b", "text": "「どういうこと？」"}
 {"id": "say:chapter5_lucy_present_495ef888", "text": "「知り合いに……花が大好きな人がいるんです。特にこの花が」"}
 {"id": "say:chapter5_lucy_present_64b5a43c", "text": "「この花……」"}
@@ -6095,7 +6095,7 @@
 {"id": "say:chapter5_lucy_present_d680fba7", "text": "「すごく頭がいいから、何か変なこと言ったらどうしようって、実はちょっと怖いんだ。今だって、間抜けなこと言ってなきゃいいけど」"}
 {"id": "say:chapter5_lucy_present_a1c81bce", "text": "「な、何て答えたらいいのか……」"}
 {"id": "say:chapter5_lucy_present_b54865a7", "text": "「ほら、大学院まで行ったとか言ってたでしょ？」"}
-{"id": "say:chapter5_lucy_present_bc793a2b", "text": "「こっちは、そこまで勉強できなかったから。残念だけど、人生ってやつは、最低限のこと以上に勉強する機会をくれなかったんだ」"}
+{"id": "say:chapter5_lucy_present_bc793a2b", "text": "「ルーシーほど勉強できなかったんだ。残念だけど、事情があって、最低限の勉強しかできなかった。それ以上学ぶ機会はなかったんだ」"}
 {"id": "say:chapter5_lucy_present_aa230e70", "text": "「早いうちからいろいろ背負って、働きに出るしかなかった。で、今に至るってわけ」"}
 {"id": "say:chapter5_lucy_present_164bf8a3_2", "text": "「……」"}
 {"id": "say:chapter5_lucy_present_1bcf626e", "text": "「そんなにすごいことじゃないと思います。何かが変わるわけでもないですし。私は前と同じです……」"}
@@ -6129,7 +6129,7 @@
 {"id": "say:chapter5_lucy_present_5998370a", "text": "だって、そのためにみんな必死で生き延びようとしてるんだ。家に帰れるように。"}
 {"id": "say:chapter5_lucy_present_687a76c3", "text": "「ごめんなさい。当たり前のこと、聞いちゃいましたね？」"}
 {"id": "say:chapter5_lucy_present_21a0d09d", "text": "反応がなくてうろたえているのを見て、笑顔を作った。"}
-{"id": "say:chapter5_lucy_present_d91cb2a6", "text": "「まあ、向こうで待ってるのは、ほとんど仕事ばっかりだからね。ルーシーの帰りを寂しがって待ってる人は、きっといるよ」"}
+{"id": "say:chapter5_lucy_present_d91cb2a6", "text": "「まあ、向こうで待ってるのは、ほとんど仕事ばっかりだからね。でもルーシーがいなくて寂しい思いをしながら、家で帰りを待ってる人はきっといるよ」"}
 {"id": "say:chapter5_lucy_present_164bf8a3_7", "text": "「……」"}
 {"id": "say:chapter5_lucy_present_c84c7759", "text": "「ああ、そうだ。キムに呼ばれてたんだ！　じゃあ、また野営地でね？」"}
 {"id": "say:chapter5_lucy_present_c2af1ef5", "text": "「はい、また」"}
@@ -6139,7 +6139,7 @@
 {"id": "say:chapter5_lucy_present_164bf8a3_9", "text": "「……」"}
 {"id": "say:chapter5_lucy_present_cca1667e", "text": "「私、何をしてるんだろう……」"}
 {"id": "say:chapter5_lucy_present_6937bf8e", "text": "「（理解してもらえない。誰にも無理。だって、私はみんなとは違う。みんな、家に帰ろうと必死なのに。）」"}
-{"id": "say:chapter5_lucy_present_fafcb4b0", "text": "「（家で、私がいなくて寂しいって待ってる人がいるって言ったよね。違うんだよ、[pov]。）」"}
+{"id": "say:chapter5_lucy_present_fafcb4b0", "text": "「（私がいなくて寂しい思いをしながら、家で帰りを待ってる人がいるって言ったよね。違うんだよ、[pov]。）」"}
 {"id": "say:chapter5_lucy_present_32209f6d", "text": "「（私には、向こうにそんな人、もういないから……）」"}
 {"id": "say:chapter5_lucy_present_ce617998", "text": "……"}
 {"id": "say:chapter5_waterfall_cave_a2cd135a", "text": "＊ガサガサ＊"}
@@ -6185,7 +6185,7 @@
 {"id": "say:chapter5_waterfall_cave_a05dad56_2", "text": "「……」"}
 {"id": "say:chapter5_waterfall_cave_8fd797cd", "text": "また、何もかもゲームみたいに考えている。ずっと変わったところだと思っていた。でも今は？"}
 {"id": "say:chapter5_waterfall_cave_017816f8", "text": "見知らぬ場所で道に迷うことを「楽しい」と思う人なんて、まずいない。"}
-{"id": "say:chapter5_waterfall_cave_b6e241f3", "text": "そのうえ、ゲーマーの勘が働いたからって理由だけで、奥へ行きたがってる？　この調子だと、一瞬で危険なことになり得るってことから、ますます離れていくように見えた。"}
+{"id": "say:chapter5_waterfall_cave_b6e241f3", "text": "それに、ゲーマーの勘が働いたからって理由だけで、奥へ行きたがってる？　こういうことが続くほど、ベルには、一瞬で危険に陥るかもしれないという実感が薄れているように見えた。"}
 {"id": "say:chapter5_waterfall_cave_562b09fc", "text": "いったい、どこで一線を引くつもりだ？　いつかもっとひどいことになるんじゃないかという不安が、どうしても消えなかった。"}
 {"id": "say:chapter5_waterfall_cave_5fdd4675", "text": "「じゃあ、どんな感じがするか教えて。いいこと？　悪いこと？」"}
 {"id": "say:chapter5_waterfall_cave_7b1d92ac", "text": "「うーん……」"}
@@ -6200,7 +6200,7 @@
 {"id": "say:chapter5_make_traps_a05dad56_1", "text": "「……」"}
 {"id": "say:chapter5_make_traps_f1d9b3c8", "text": "「何か？」"}
 {"id": "say:chapter5_make_traps_a08ebc28", "text": "「いや、テリーが自分からキムに話を持ちかけるなんて、意外だっただけ。いつから二人で、そんなに仲良くなったの？」"}
-{"id": "say:chapter5_make_traps_554610ab", "text": "「＊くすっ＊　そんなんじゃないと思うよ。ある程度は僕に我慢してくれてるだけだと思う」"}
+{"id": "say:chapter5_make_traps_554610ab", "text": "「＊くすっ＊　そんなんじゃないと思うよ。僕のことは、まあ多少は我慢してくれてるってだけだと思う」"}
 {"id": "say:chapter5_make_traps_23f19578", "text": "「どちらかといえば、君のおかげじゃないかな」"}
 {"id": "say:chapter5_make_traps_de60c444", "text": "「こっちの？　どういう意味？」"}
 {"id": "say:chapter5_make_traps_069e469f", "text": "「僕にも分かればいいんだけどね」"}
@@ -6285,7 +6285,7 @@
 {"id": "say:chapter5_my_purpose_7fc399ac", "text": "「お父さまも、きっと誇りに思いますよ」"}
 {"id": "say:chapter5_my_purpose_29ccb9f6", "text": "幼い頃から、僕の人生は父に決められていた。人を導くことを教え込まれ、父の成功への道をたどるように導かれた。"}
 {"id": "say:chapter5_my_purpose_5d86398a", "text": "何年も、それを悪いことだとは思わなかった。どうして悪いんだ？　成功を目指す人になるのは、いいことじゃないか？"}
-{"id": "say:chapter5_my_purpose_553fca20", "text": "成長するうち、まだ起きていない状況を見極め、頭の中に思い描く癖が染みついた。それから、いちばんいい方法でその問題を解決するよう訓練された。"}
+{"id": "say:chapter5_my_purpose_553fca20", "text": "成長するうち、まだ起きていないことまで予測し、あり得る展開を頭の中で思い描く癖がついた。そのうえで、起こり得る問題に最善の手を打つよう訓練された。"}
 {"id": "say:chapter5_my_purpose_715ec4a5", "text": "当然、それで将来を期待される若手になった。間もなく、国内でも有名な大学のスポーツチームを率いることになった。"}
 {"id": "say:chapter5_my_purpose_4ef924f0", "text": "何もかもうまくいっていた。でも……"}
 {"id": "say:chapter5_my_purpose_5529a6aa", "text": "父の期待した高みには、どうしてもたどり着けなかった。頭の働きでは、何から何まで、父のほうがずっと上だった。"}
@@ -6293,7 +6293,7 @@
 {"id": "say:chapter5_my_purpose_18d1cc96", "text": "「届きたいとも思わない……」"}
 {"id": "say:chapter5_my_purpose_83dc9b8a", "text": "＊ドゴォン＊"}
 {"id": "say:chapter5_my_purpose_ce617998_1", "text": "……"}
-{"id": "say:chapter5_my_purpose_73dfba05", "text": "見知らぬ島で目を覚ました。周りには、知らない人たちがいた。"}
+{"id": "say:chapter5_my_purpose_73dfba05", "text": "見知らぬ島で目を覚ますと、知らない人たちに囲まれていた。"}
 {"id": "say:chapter5_my_purpose_71102cac", "text": "性分もあって、ひとまず僕がリーダーになった。至らないところはあっても、できる限りのことをして、みんなを導いた。でも……"}
 {"id": "say:chapter5_my_purpose_0c7c9a10", "text": "「（いつ僕がリーダーになったんだ？）」"}
 {"id": "say:chapter5_my_purpose_ebd12d41", "text": "僕が仕切るのは、本当のリーダーが名乗り出て、役目を引き受けてくれるまでのつもりだった。"}
@@ -6319,7 +6319,7 @@
 {"id": "say:chapter5_my_reason_ec294ffe", "text": "諦めたかった。"}
 {"id": "say:chapter5_my_reason_74a8280c", "text": "一度でいいから、頭の中の声を止めたかった。"}
 {"id": "literal:game/chapter5.rpy:4565:57", "text": "プレイヤーキャラクターの項目が解放されました！"}
-{"id": "say:chapter5_my_reason_9132148e", "text": "「今もこうしていられるのは、お互いがいるからだ。全員が！　それぞれ、ほかの人の足りないところを補ってきたんだ」"}
+{"id": "say:chapter5_my_reason_9132148e", "text": "「今もこうしていられるのは、みんながいてくれたからこそだ。全員が！　それぞれ、ほかの人の足りないところを補ってきたんだ」"}
 {"id": "say:chapter5_my_reason_0511e89c", "text": "「誰もこんなところに来たくなかった。協力するしかなかったんだ！　キムがいなかったら、みんな――」"}
 {"id": "say:chapter5_my_reason_4a080c2e", "text": "リーダーを引き受けるしかなかったとき、自信はなかった。それでも君は僕を信じてくれた。でも一番驚いたのは、その直後だ。"}
 {"id": "say:chapter5_my_reason_f2516a8a", "text": "「もういい」"}
@@ -6327,7 +6327,7 @@
 {"id": "say:chapter5_my_reason_f2f01d3d", "text": "「お前がこの集団の一番大事な役を担ってることは認める。お前がやってることが、あいつらの希望になってる」"}
 {"id": "say:chapter5_my_reason_8f74cc6e", "text": "「みんなには、リーダーとしてのお前が必要だ。だから、あいつらの希望を無駄にするな」"}
 {"id": "say:chapter5_my_reason_1c35adc4", "text": "「それでも嫌いだけどな」"}
-{"id": "say:chapter5_my_reason_92cb6e2a", "text": "君がいなかったら、こうはならなかった。僕にできなかったことを成し遂げて、僕自身が信じられないと言ったときも、僕を信じてくれた。"}
+{"id": "say:chapter5_my_reason_92cb6e2a", "text": "君がいなかったら、こうはならなかった。君は僕にできなかったことをやり遂げた。それに、僕が自分を信じられないと言っても、君は僕を信じてくれた。"}
 {"id": "say:chapter5_my_reason_dc21fc6c", "text": "あの夜、自分に言い聞かせた……"}
 {"id": "say:chapter5_my_reason_1d99bfa1", "text": "たとえみんなに嫌われても。誰も僕を信じなくても。君がいてくれるなら。君がほんの少しでも、僕を信じてくれるなら……"}
 {"id": "say:chapter5_my_reason_dd648033", "text": "{color=#F7D178}君の期待に応えられるよう、精いっぱい頑張るよ。{/color}"}
@@ -6363,7 +6363,7 @@
 {"id": "say:chapter5_dinner_757dfb6d", "text": "熱々の魚を直接取ろうとしたベルの手をはたいた。テリーは串から焼き魚を外し、バナナの葉に載せた。"}
 {"id": "say:chapter5_dinner_1a2085f4", "text": "「もう全部焼けたの？」"}
 {"id": "say:chapter5_dinner_28b36322", "text": "「あっちにもう少しある。すぐ持ってくるよ」"}
-{"id": "say:chapter5_dinner_fd004358", "text": "「このバカ、焼けた魚から片っ端に食いやがるんだ」"}
+{"id": "say:chapter5_dinner_fd004358", "text": "「このバカ、焼いた魚を片っ端から食い続けやがるんだ」"}
 {"id": "say:chapter5_dinner_33562eb1", "text": "「おい、お前だって食ってただろ！」"}
 {"id": "say:chapter5_dinner_5fbae281", "text": "「食ってねえよ。ちゃんと焼けてるか確かめてただけだ」"}
 {"id": "say:chapter5_dinner_9f79f338", "text": "「＊信じられないという目で見る＊」"}
@@ -6404,7 +6404,7 @@
 {"id": "say:chapter5_dinner_11ccce3d", "text": "「（まあ、何が大事かは分かってるんだな。）」"}
 {"id": "say:chapter5_dinner_5bf3b051", "text": "「そうだね、冷める前に先に食べよう」"}
 {"id": "say:chapter5_dinner_1866ddff", "text": "みんなで楽しそうに焼き魚を頬張り、身を一切れずつ味わった。塩か何かの香辛料が少しあれば、もっとおいしかっただろう。"}
-{"id": "say:chapter5_dinner_0d570ac0", "text": "それでも、こうしてそろって食べた中で、久しぶりに一番のごちそうだった。食べなかった骨や残りかすは、シェルターからできる限り遠くへ捨てた。"}
+{"id": "say:chapter5_dinner_0d570ac0", "text": "それでも、みんなでこんなごちそうを食べるのは久しぶりだった。食べ残した骨やかすは、シェルターからできる限り遠くへ捨てた。"}
 {"id": "say:chapter5_dinner_af466856", "text": "食べ終わると、みんなそれぞれに動き始めた。今度はどこへ行くにも水を持ち歩けると、シェルターではみんな喜んで話していた。"}
 {"id": "say:chapter5_dinner_afbeb5be", "text": "ほかのみんなは、前向きな調子で、明日の作業の細かいことを相談していた。"}
 {"id": "say:chapter5_dinner_ce617998", "text": "……"}
@@ -6434,7 +6434,7 @@
 {"id": "say:chapter5_evening_visitor_kim_0edd7258", "text": "キムは隣で黙って座り、辺りを照らすホタルのほのかな光を浴びていた。目の前のめったにない光景を楽しむのに、二人の間に言葉は要らなかった。"}
 {"id": "say:chapter5_evening_visitor_kim_20edc128", "text": "ずっと街で暮らしてきた自分には、本当にめったに見られない光景だった。"}
 {"id": "say:chapter5_evening_visitor_kim_2a339bb5", "text": "何があったにせよ、足を止めて、前へ進む力をくれるささやかなひとときを味わえるのは、すてきなことだ。"}
-{"id": "say:chapter5_evening_visitor_kim_7b246003", "text": "ただ延々ともがくばかりだった生きることが、ありがたいことに思えた。"}
+{"id": "say:chapter5_evening_visitor_kim_7b246003", "text": "そのひとときのおかげで、終わりのない闘いのように感じていた毎日も、生きていられてありがたいと思えた。"}
 {"id": "say:chapter5_evening_visitor_terry_ce617998", "text": "……"}
 {"id": "say:chapter5_evening_visitor_terry_5895a82d", "text": "「何見てんだ、変人」"}
 {"id": "say:chapter5_evening_visitor_terry_96a1302f", "text": "「……」"}
@@ -6449,7 +6449,7 @@
 {"id": "say:chapter5_evening_visitor_terry_1baabf1f", "text": "後ろにいるキツネに目を戻した。テリーはそこに立ち、辺りを照らすホタルのほのかな光を浴びていた。目の前のめったにない光景を楽しむのに、二人の間に言葉は要らなかった。"}
 {"id": "say:chapter5_evening_visitor_terry_20edc128", "text": "ずっと街で暮らしてきた自分には、本当にめったに見られない光景だった。"}
 {"id": "say:chapter5_evening_visitor_terry_2a339bb5", "text": "何があったにせよ、足を止めて、前へ進む力をくれるささやかなひとときを味わえるのは、すてきなことだ。"}
-{"id": "say:chapter5_evening_visitor_terry_7b246003", "text": "ただ延々ともがくばかりだった生きることが、ありがたいことに思えた。"}
+{"id": "say:chapter5_evening_visitor_terry_7b246003", "text": "そのひとときのおかげで、終わりのない闘いのように感じていた毎日も、生きていられてありがたいと思えた。"}
 {"id": "say:chapter5_evening_visitor_beru_ce617998", "text": "……"}
 {"id": "say:chapter5_evening_visitor_beru_cab6595c", "text": "「……」"}
 {"id": "say:chapter5_evening_visitor_beru_01920d16", "text": "「やあ！」"}
@@ -6471,7 +6471,7 @@
 {"id": "say:chapter5_evening_visitor_beru_8ef260c4", "text": "一匹捕まえようと両手を丸めていたが、うまくいかなかった。目の前のめったにない光景を楽しむのに、二人の間に言葉は要らなかった。"}
 {"id": "say:chapter5_evening_visitor_beru_20edc128", "text": "ずっと街で暮らしてきた自分には、本当にめったに見られない光景だった。"}
 {"id": "say:chapter5_evening_visitor_beru_2a339bb5", "text": "何があったにせよ、足を止めて、前へ進む力をくれるささやかなひとときを味わえるのは、すてきなことだ。"}
-{"id": "say:chapter5_evening_visitor_beru_7b246003", "text": "ただ延々ともがくばかりだった生きることが、ありがたいことに思えた。"}
+{"id": "say:chapter5_evening_visitor_beru_7b246003", "text": "そのひとときのおかげで、終わりのない闘いのように感じていた毎日も、生きていられてありがたいと思えた。"}
 {"id": "say:chapter5_evening_rest_e2cafac3", "text": "頭上の闇を目でたどった。この島では怖いことばかりなのに、どうしてここから見る星は、あんなに澄んでいるんだろう？"}
 {"id": "say:chapter5_evening_rest_48167814", "text": "しばらくして、疲れた声でおやすみを言い合い、シェルターの中のそれぞれの場所に引き上げた。"}
 {"id": "say:chapter5_evening_rest_f5567bf3", "text": "夜通し交代で見張りに立つことにした。たき火を絶やさず、一人ひとりが眠る時間を取れるように。"}
@@ -6499,7 +6499,7 @@
 {"id": "say:chapter5_next_morning_2c8b5b75", "text": "ベルの視線がルーシーからこちらへ移った。"}
 {"id": "say:chapter5_next_morning_44b0e7c0", "text": "「やあ、ベル」"}
 {"id": "say:chapter5_next_morning_18edef78", "text": "「おはよう～。よく眠れた？」"}
-{"id": "say:chapter5_next_morning_62f3ac5a", "text": "「今度は悪夢を見なかったよ。いいほうじゃないかな。ベルの足はどう、ルーシー？」"}
+{"id": "say:chapter5_next_morning_62f3ac5a", "text": "「今度は悪夢を見なかったよ。いいことなんじゃないかな。ベルの足はどう、ルーシー？」"}
 {"id": "say:chapter5_next_morning_9d2927c4", "text": "ルーシーはけがをした足をしばらく診てから、ようやく口を開いた。"}
 {"id": "say:chapter5_next_morning_a697bf3d", "text": "「ずいぶんよくなったみたいです。まだ痛みますか、ベル？」"}
 {"id": "say:chapter5_next_morning_1c5b25b9", "text": "「ううん。走ろうと思えば、今すぐ走れるよ」"}
@@ -6551,7 +6551,7 @@
 {"id": "say:chapter5_private_bath_e4e285af", "text": "「（うわ……）」"}
 {"id": "say:chapter5_private_bath_3ed6301f", "text": "引き締まった背中をこちらに向けたままで、こっちの気配にはまるで気づいていなかった。あまりにも目の保養で、呆然としたまま頬が真っ赤になった。"}
 {"id": "say:chapter5_private_bath_b7139d88", "text": "「（やばい、やばい！　絶対死ぬ！　のぞいてるのがバレたら殺される。）」"}
-{"id": "say:chapter5_private_bath_9d044743", "text": "「（しっかりしろ。変態みたいなことするな。こんなことをする人間じゃないだろ。）」"}
+{"id": "say:chapter5_private_bath_9d044743", "text": "「（しっかりしろ。変態みたいなことするな。こんなことしちゃダメだって、分かってるだろ。）」"}
 {"id": "say:chapter5_private_bath_d4f17782", "text": "「（どうせテリーなんだ。落ち着け、自分。）」"}
 {"id": "say:chapter5_private_bath_58c882b6", "text": "胸の中で暴れる気持ちを鎮めようと、何度もそう言い聞かせた。来なきゃよかった。"}
 {"id": "say:chapter5_private_bath_a05dad56", "text": "「……」"}
@@ -6632,7 +6632,7 @@
 {"id": "literal:game/checkpoints.rpy:272:22", "text": "テリーについていく"}
 {"id": "literal:game/checkpoints.rpy:280:22", "text": "ナイフを受け止める"}
 {"id": "literal:game/checkpoints.rpy:289:22", "text": "ナイフを受け止め損ねる"}
-{"id": "literal:game/checkpoints.rpy:298:22", "text": "得意げな案内役"}
+{"id": "literal:game/checkpoints.rpy:298:22", "text": "得意げな指南役"}
 {"id": "literal:game/checkpoints.rpy:306:22", "text": "夜の選択"}
 {"id": "literal:game/checkpoints.rpy:311:22", "text": "ベルを捜す"}
 {"id": "literal:game/checkpoints.rpy:316:22", "text": "キムのそばに座る"}
@@ -6734,7 +6734,7 @@
 {"id": "literal:game/gallery.rpy:1358:13", "text": "声援を送るベル"}
 {"id": "literal:game/gallery.rpy:1359:13", "text": "頬を染めるベル"}
 {"id": "literal:game/gallery.rpy:1360:13", "text": "ココナッツに手を伸ばして"}
-{"id": "literal:game/gallery.rpy:1361:13", "text": "ココナッツがポキッ"}
+{"id": "literal:game/gallery.rpy:1361:13", "text": "ココナッツが外れた瞬間"}
 {"id": "literal:game/gallery.rpy:1362:13", "text": "受け止めるベル"}
 {"id": "literal:game/gallery.rpy:1363:13", "text": "戸惑うベル"}
 {"id": "literal:game/gallery.rpy:1364:13", "text": "引き裂け"}
@@ -6762,7 +6762,7 @@
 {"id": "literal:game/gallery.rpy:1386:13", "text": "待ってくれ"}
 {"id": "literal:game/gallery.rpy:1387:13", "text": "そうじゃない"}
 {"id": "literal:game/gallery.rpy:1388:13", "text": "最期の瞬間"}
-{"id": "literal:game/gallery.rpy:1389:13", "text": "君のバカ"}
+{"id": "literal:game/gallery.rpy:1389:13", "text": "君の味方のバカ"}
 {"id": "literal:game/gallery.rpy:1390:13", "text": "耳をつんざく滝"}
 {"id": "literal:game/gallery.rpy:1391:13", "text": "落ち着いた心"}
 {"id": "literal:game/gallery.rpy:1392:13", "text": "うれしい偶然"}
@@ -6771,23 +6771,23 @@
 {"id": "literal:game/gallery.rpy:1395:13", "text": "砂に倒れて"}
 {"id": "literal:game/gallery.rpy:1396:13", "text": "激しい怒り"}
 {"id": "literal:game/gallery.rpy:1397:13", "text": "警告"}
-{"id": "literal:game/gallery.rpy:1398:13", "text": "恋い焦がれて"}
+{"id": "literal:game/gallery.rpy:1398:13", "text": "もう一度そばに"}
 {"id": "literal:game/gallery.rpy:1399:13", "text": "苦しいもがき"}
 {"id": "literal:game/gallery.rpy:1400:13", "text": "とっさの反応"}
 {"id": "literal:game/gallery.rpy:1401:13", "text": "殴ったのは間違い"}
-{"id": "literal:game/gallery.rpy:1402:13", "text": "時刻の見分け方"}
+{"id": "literal:game/gallery.rpy:1402:13", "text": "日没までの時間の測り方"}
 {"id": "literal:game/gallery.rpy:1403:13", "text": "折り畳みナイフ"}
 {"id": "literal:game/gallery.rpy:1404:13", "text": "木の棒を削る"}
 {"id": "literal:game/gallery.rpy:1405:13", "text": "温かい手"}
-{"id": "literal:game/gallery.rpy:1406:13", "text": "得意げな案内役"}
+{"id": "literal:game/gallery.rpy:1406:13", "text": "得意げな指南役"}
 {"id": "literal:game/gallery.rpy:1407:13", "text": "槍を持つベル"}
 {"id": "literal:game/gallery.rpy:1408:13", "text": "マイクラ式クラフト"}
 {"id": "literal:game/gallery.rpy:1409:13", "text": "うろたえるベル"}
 {"id": "literal:game/gallery.rpy:1410:13", "text": "つながり"}
 {"id": "literal:game/gallery.rpy:1411:13", "text": "モンスター狩り"}
-{"id": "literal:game/gallery.rpy:1412:13", "text": "初めての狩り"}
+{"id": "literal:game/gallery.rpy:1412:13", "text": "初めて命を奪う"}
 {"id": "literal:game/gallery.rpy:1413:13", "text": "ウサギの肉"}
-{"id": "literal:game/gallery.rpy:1414:13", "text": "忍び足"}
+{"id": "literal:game/gallery.rpy:1414:13", "text": "つま先立ち"}
 {"id": "literal:game/gallery.rpy:1415:13", "text": "現れた獣"}
 {"id": "literal:game/gallery.rpy:1416:13", "text": "引き止めて"}
 {"id": "literal:game/gallery.rpy:1417:13", "text": "身を守れ"}
@@ -6796,7 +6796,7 @@
 {"id": "literal:game/gallery.rpy:1420:13", "text": "血まみれの手"}
 {"id": "literal:game/gallery.rpy:1421:13", "text": "思い出す"}
 {"id": "literal:game/gallery.rpy:1422:13", "text": "いわれのない憎しみ"}
-{"id": "literal:game/gallery.rpy:1423:13", "text": "焼ける背中"}
+{"id": "literal:game/gallery.rpy:1423:13", "text": "背中を焼く痛み"}
 {"id": "literal:game/gallery.rpy:1424:13", "text": "ベルと木の間"}
 {"id": "literal:game/gallery.rpy:1425:13", "text": "ベルに包帯を巻く"}
 {"id": "literal:game/gallery.rpy:1426:13", "text": "伝説"}
@@ -6893,7 +6893,7 @@
 {"id": "literal:game/gallery.rpy:2708:18", "text": "女性"}
 {"id": "literal:game/gallery.rpy:2710:20", "text": "植物"}
 {"id": "literal:game/gallery.rpy:2711:20", "text": "10月17日"}
-{"id": "literal:game/gallery.rpy:2712:17", "text": "ウサギらしくおとなしめで小柄だが、表に出すよりはるかに物知り。知識を求める気持ちの強い学生で、気弱なところさえなければ、仲間の頭脳役になれる。めったに見せないが、時には圧倒されるほど迫力のある一面も。"}
+{"id": "literal:game/gallery.rpy:2712:17", "text": "ウサギらしくおとなしめで小柄だが、ふだん口にする以上に物知り。知識欲が旺盛な学生で、気弱なところさえなければ、仲間の頭脳役を務められるほど。めったに見せないものの、人をたじろがせるほど迫力のある一面も。"}
 {"id": "literal:game/gallery.rpy:2717:19", "text": "カワウソ"}
 {"id": "literal:game/gallery.rpy:2719:18", "text": "男性"}
 {"id": "literal:game/gallery.rpy:2721:20", "text": "釣り"}
@@ -6912,7 +6912,7 @@
 {"id": "literal:game/gallery.rpy:2745:18", "text": "男性"}
 {"id": "literal:game/gallery.rpy:2747:20", "text": "休日"}
 {"id": "literal:game/gallery.rpy:2748:20", "text": "11月14日"}
-{"id": "literal:game/gallery.rpy:2749:17", "text": "白いネコの父とオレンジ色のトラの母を持つ混血。ようやく待ちに待った休暇を取れた、ごく普通の会社員。あの飛行機ですべてが狂うまでは。自分の価値に悩みながら、この世界で居場所を見つけようとしている。"}
+{"id": "literal:game/gallery.rpy:2749:17", "text": "白いネコの父とオレンジ色のトラの母を持つ混血。ごく普通の会社員で、ようやく休みが一日取れたところだったが、あの飛行機ですべてが狂った。自分に価値があるのか悩みながら、この世界で居場所を見つけようとしている。"}
 {"id": "literal:game/gallery.rpy:2758:27", "text": "ヒソカ"}
 {"id": "literal:game/gallery.rpy:2798:14", "text": "開発用スプライトビルダー"}
 {"id": "literal:game/gallery.rpy:2804:18", "text": "戻る"}
@@ -6982,7 +6982,7 @@
 {"id": "literal:game/sandbox.rpy:113:15", "text": "{size=+10}ベル{/size}"}
 {"id": "say:dev_endingtest_3708d693", "text": "{size=+5}ベルは事件の衝撃からすぐに立ち直り、ゲーム好きのクマとして元の生活へ戻った。{w=1} MewTubeでチャンネルを開き、数千人もの登録者を集めることにも成功した。{w=1} 翌年の3月、航空安全について講演する役に選ばれたが、会場では落ち着かない様子で、たいして話さなかった。{w=7}{nw}{/size}"}
 {"id": "literal:game/sandbox.rpy:125:15", "text": "{size=+10}ルーシー{/size}"}
-{"id": "say:dev_endingtest_a56657b5", "text": "{size=+5}ルーシーは何組かの探検隊に協力を頼み、島を再訪しようとしたが、どれもうまくいかなかった。{w=1} 島固有の標本をいくつか持ち帰りたくてたまらなかったが、あのときは、生き延びるほうが大切だったのだ。{w=1} 今も、目標を叶える決意は揺らいでいない。{w=7}{nw}{/size}"}
+{"id": "say:dev_endingtest_a56657b5", "text": "{size=+5}ルーシーは何組かの探検隊に協力を頼み、島を再訪しようとしたが、どれもうまくいかなかった。{w=1} 島の在来種の標本をいくつか持ち帰りたかったが、あのときは生き延びるほうが大切だったのだ。{w=1} 今も、その目標を達成する決意は揺らいでいない。{w=7}{nw}{/size}"}
 {"id": "literal:game/sandbox.rpy:137:15", "text": "{size=+10}オーウェン{/size}"}
 {"id": "say:dev_endingtest_74417a66", "text": "{size=+5}オーウェンは兄を失った悲しみをどうにか受け止め、毎年、兄をしのんで海に向かってろうそくをともしている。{w=1} それに引きずられることもなく、今でも問題なく飛行機に乗れる。{w=1} それでも、ときには涙が流れる……{w=7}{nw}{/size}"}
 {"id": "literal:game/sandbox.rpy:168:18", "text": "クレジット"}
@@ -7045,7 +7045,7 @@
 {"id": "literal:game/screens_help.rpy:391:20", "text": "ゲームメニューを開きます。"}
 {"id": "literal:game/screens_help.rpy:392:20", "text": "押している間、会話をスキップします。"}
 {"id": "literal:game/screens_help.rpy:393:20", "text": "会話のスキップを切り替えます。"}
-{"id": "literal:game/screens_help.rpy:394:20", "text": "会話を前に戻します。"}
+{"id": "literal:game/screens_help.rpy:394:20", "text": "会話をさかのぼります。"}
 {"id": "literal:game/screens_help.rpy:395:20", "text": "戻した会話を先へ進めます。"}
 {"id": "literal:game/screens_help.rpy:396:20", "text": "ユーザーインターフェースを非表示にします。"}
 {"id": "literal:game/screens_help.rpy:397:20", "text": "スクリーンショットを撮ります。"}
@@ -7058,7 +7058,7 @@
 {"id": "literal:game/screens_help.rpy:410:20", "text": "会話を進めたり、画面の項目を選択したりします。"}
 {"id": "literal:game/screens_help.rpy:411:20", "text": "ユーザーインターフェースを非表示にします。"}
 {"id": "literal:game/screens_help.rpy:412:20", "text": "ゲームメニューを開きます。"}
-{"id": "literal:game/screens_help.rpy:413:20", "text": "会話を前に戻します。"}
+{"id": "literal:game/screens_help.rpy:413:20", "text": "会話をさかのぼります。"}
 {"id": "literal:game/screens_help.rpy:414:20", "text": "戻した会話を先へ進めます。"}
 {"id": "literal:game/screens_help.rpy:420:20", "text": "ギャラリー：タップ"}
 {"id": "literal:game/screens_help.rpy:421:20", "text": "ギャラリー：左側をタップ"}
@@ -7077,7 +7077,7 @@
 {"id": "literal:game/screens_help.rpy:445:24", "text": "Start、Guide"}
 {"id": "literal:game/screens_help.rpy:446:24", "text": "Y／上のボタン"}
 {"id": "literal:game/screens_help.rpy:448:24", "text": "会話を進めたり、画面の項目を選択したりします。"}
-{"id": "literal:game/screens_help.rpy:449:24", "text": "会話を前に戻します。"}
+{"id": "literal:game/screens_help.rpy:449:24", "text": "会話をさかのぼります。"}
 {"id": "literal:game/screens_help.rpy:450:24", "text": "戻した会話を先へ進めます。"}
 {"id": "literal:game/screens_help.rpy:451:24", "text": "画面の項目間を移動します。"}
 {"id": "literal:game/screens_help.rpy:452:24", "text": "ゲームメニューを開きます。"}
@@ -7248,13 +7248,13 @@
 {"id": "literal:game/screens_system.rpy:230:20", "text": "お知らせ：未翻訳"}
 {"id": "literal:game/screens_system.rpy:232:20", "text": "ここから先の会話は未翻訳です。今後のバージョンで翻訳される場合があります。"}
 {"id": "literal:game/screens_system.rpy:233:20", "text": "ここでプレイをやめてメインメニューに戻るか、そのまま続けるか選べます。ただし、会話が英語で表示されたり、何も表示されなかったりすることがあります。ご注意ください！"}
-{"id": "literal:game/screens_system.rpy:243:28", "text": "ゲームを終了"}
+{"id": "literal:game/screens_system.rpy:243:28", "text": "メインメニューに戻る"}
 {"id": "literal:game/screens_system.rpy:254:28", "text": "そのまま続ける"}
 {"id": "literal:game/screens_system.rpy:271:20", "text": "タイマー"}
 {"id": "literal:game/screens_system.rpy:273:20", "text": "時間制限付きの選択があります。時間切れになる前に選ぶか、操作を行ってください。間に合わないと、望まないルートに進むことがあります。"}
-{"id": "literal:game/screens_system.rpy:283:20", "text": "判断できるのは数秒だけです！"}
-{"id": "literal:game/screens_system.rpy:284:20", "text": "結果に身を任せたいけれど待ちたくない場合は、タイマーをクリックすると、残り時間がすぐにゼロになり、そのルートに進みます。"}
-{"id": "literal:game/screens_system.rpy:285:20", "text": "今回は最初の時間制限付きの選択なので、この先に影響は残りません。ただし、今後は影響が残ることも……"}
+{"id": "literal:game/screens_system.rpy:283:20", "text": "対応に使えるのは、ほんの数秒です！"}
+{"id": "literal:game/screens_system.rpy:284:20", "text": "結果に身を任せたいけれど待ちたくない場合は、タイマーをクリックしてください。残り時間がすぐにゼロになり、時間切れのルートに進みます。"}
+{"id": "literal:game/screens_system.rpy:285:20", "text": "次が最初の時間制限付きの選択です。この選択による影響は後まで残りませんが、今後は残ることもあります……"}
 {"id": "literal:game/screens_system.rpy:287:20", "text": "クリックして続ける"}
 {"id": "say:dev_scare_df983923", "text": "「あれ……本気で押したわけじゃ……ないよね……？」"}
 {"id": "say:dev_scare_c9c38233", "text": "「やめろ！　それ、もう[persistent.deletekimcount]回もやっただろ！」"}
@@ -7263,7 +7263,7 @@
 {"id": "say:start_ba0d7482", "text": "ここはどこだ？"}
 {"id": "say:start_c2108029", "text": "何も見えない……真っ暗だ……ここはどこだ……！？"}
 {"id": "say:start_ff7e2591", "text": "頭に靄がかかったみたいだった……何も思い出せない……"}
-{"id": "say:start_f7edd72a", "text": "かすかな記憶の一つでも思い出そうともがき、果てしない闇を探るほど、どうにもならない気持ちが強くなった。"}
+{"id": "say:start_f7edd72a", "text": "かすかな記憶の一つでも思い出そうともがき、果てしない闇を探るうちに、無力感が増していった。"}
 {"id": "say:start_3e28ab5e", "text": "体は言うことを聞かない。まるで体そのものが消えてしまったみたいだ。実体のない自分が、さらに深く引き込まれていくのを感じた……"}
 {"id": "say:start_3df18e46", "text": "光のない、広大な深淵に沈んでいく……"}
 {"id": "say:start_a20cefa7", "text": "……"}
@@ -7275,7 +7275,7 @@
 {"id": "say:checkpoint_story_prologue_airport_4a07bc52", "text": "「この休暇、思いっきり満喫するぞ！」"}
 {"id": "say:checkpoint_story_prologue_airport_b8c051be", "text": "行き先を思い浮かべ、もうしばらく一人でしゃべり続けた。通りすがりの人がときどきちらっとこちらを見る。残っていたわずかな脳細胞まで失くしたと思ったんだろう……"}
 {"id": "say:checkpoint_story_prologue_airport_6cb3888e", "text": "……なんせ、昨夜もいつもどおり、職場で徹夜したから。でも今は、そんなことはどうでもいい。"}
-{"id": "say:checkpoint_story_prologue_airport_7bccd7ff", "text": "「休暇のことを考えただけで、そわそわする！{w=0.5} お腹の中で蝶がぱたぱた飛んでるみたいだ」"}
+{"id": "say:checkpoint_story_prologue_airport_7bccd7ff", "text": "「休暇のことを考えただけで、そわそわする！{w=0.5} お腹のあたりまでむずむずしてくるよ」"}
 {"id": "say:checkpoint_story_prologue_airport_4de619da", "text": "残りの時間はぼんやり休暇を想像していたが、アナウンスで我に返った。乗る飛行機の準備ができ、三十分後に離陸するらしい。"}
 {"id": "say:checkpoint_story_prologue_airport_e6a295ca", "text": "「あっ、そろそろ行かないと！」"}
 {"id": "say:checkpoint_story_prologue_airport_a40b9523", "text": "ターミナルへ向かう途中、同じように休暇へ出かけるカップルを何組も見かけた……どうしてもうらやましくて、だんだん寂しくなってきた……"}
@@ -7302,7 +7302,7 @@
 {"id": "say:checkpoint_story_prologue_plane_crash_6b00eaa1", "text": "席に座ったまま、どうか何事もないよう祈ることしかできなかった。"}
 {"id": "say:checkpoint_story_prologue_plane_crash_63314396", "text": "{b}ドゴォン……！！{/b}"}
 {"id": "say:checkpoint_story_prologue_plane_crash_215655b2", "text": "一分もたたないうちに、轟音がして、飛行機がまた激しく揺さぶられた。{w=0.5} それを合図にしたように、右の翼から炎が噴き出した。"}
-{"id": "say:checkpoint_story_prologue_plane_crash_6d69809c", "text": "座ったまま、恐怖で目が離せなかった。炎は蛇のようにはい、機体の胴体へ向かって燃え広がった。"}
+{"id": "say:checkpoint_story_prologue_plane_crash_6d69809c", "text": "座ったまま、恐怖で目が離せなかった。炎は蛇のように這いながら、胴体へ向かって燃え広がった。"}
 {"id": "say:checkpoint_story_prologue_plane_crash_71190478", "text": "天井から酸素マスクが落ちてきて、怖さに肘掛けを握りしめた。{w=0.5} 急いでマスクをつかんで顔に当て、普通に息をしようとした。"}
 {"id": "say:checkpoint_story_prologue_plane_crash_52f8b250", "text": "でも、うまくできなかった。{w=0.5} 頭の中まで煙が立ち込めたみたいにぼんやりして、目に涙がたまった。"}
 {"id": "say:checkpoint_story_prologue_plane_crash_a2b338d1", "text": "「何が起きてるんだ？　どうして今日なんだ？　いくらでもある中で、よりによって今日かよ、クソッ！」"}
@@ -7366,7 +7366,7 @@
 {"id": "literal:game/system.rpy:701:29", "text": "テリーについていく"}
 {"id": "literal:game/system.rpy:702:29", "text": "ナイフを受け止める"}
 {"id": "literal:game/system.rpy:703:29", "text": "ナイフを受け止め損ねる"}
-{"id": "literal:game/system.rpy:704:29", "text": "得意げな案内役"}
+{"id": "literal:game/system.rpy:704:29", "text": "得意げな指南役"}
 {"id": "literal:game/system.rpy:708:24", "text": "第3章：夜のルート"}
 {"id": "literal:game/system.rpy:710:29", "text": "ベルを捜す"}
 {"id": "literal:game/system.rpy:711:29", "text": "キムのそばに座る"}
@@ -7458,7 +7458,7 @@
 {"id": "literal:game/system.rpy:851:53", "text": "テリーについていく"}
 {"id": "literal:game/system.rpy:852:58", "text": "ナイフを受け止める"}
 {"id": "literal:game/system.rpy:853:57", "text": "ナイフを受け止め損ねる"}
-{"id": "literal:game/system.rpy:854:58", "text": "得意げな案内役"}
+{"id": "literal:game/system.rpy:854:58", "text": "得意げな指南役"}
 {"id": "literal:game/system.rpy:855:50", "text": "野営地でのもう一晩"}
 {"id": "literal:game/system.rpy:876:24", "text": "第4章"}
 {"id": "literal:game/system.rpy:877:27", "text": "下見とトラとの遭遇"}
@@ -7478,7 +7478,7 @@
 {"id": "literal:game/system.rpy:918:57", "text": "残された希望"}
 {"id": "literal:game/system.rpy:918:317", "text": "第3章でテリーについていく。"}
 {"id": "literal:game/system.rpy:919:57", "text": "消えた目の輝き"}
-{"id": "literal:game/system.rpy:919:213", "text": "第4章でベルについていく。"}
+{"id": "literal:game/system.rpy:919:213", "text": "第4章でベルと行く。"}
 {"id": "literal:game/system.rpy:920:56", "text": "ベルと荷造り"}
 {"id": "literal:game/system.rpy:920:199", "text": "第4章でみんなと残る。"}
 {"id": "literal:game/system.rpy:921:57", "text": "惑わす嘘"}
@@ -7489,16 +7489,16 @@
 {"id": "literal:game/system.rpy:926:57", "text": "サバイバルの道具"}
 {"id": "literal:game/system.rpy:927:57", "text": "森の中へ"}
 {"id": "literal:game/system.rpy:928:61", "text": "ルーシーとの朝"}
-{"id": "literal:game/system.rpy:928:213", "text": "第4章でベルについていく。"}
+{"id": "literal:game/system.rpy:928:213", "text": "第4章でベルと行く。"}
 {"id": "literal:game/system.rpy:929:58", "text": "みんなとの朝"}
 {"id": "literal:game/system.rpy:929:209", "text": "第4章でみんなと残る。"}
 {"id": "literal:game/system.rpy:930:58", "text": "襲撃の記憶（ベル）"}
-{"id": "literal:game/system.rpy:930:214", "text": "第4章でベルについていく。"}
+{"id": "literal:game/system.rpy:930:214", "text": "第4章でベルと行く。"}
 {"id": "literal:game/system.rpy:931:59", "text": "襲撃の記憶（一同）"}
 {"id": "literal:game/system.rpy:931:218", "text": "第4章でみんなと残る。"}
 {"id": "literal:game/system.rpy:932:56", "text": "川を通って"}
 {"id": "literal:game/system.rpy:933:58", "text": "見覚えのある野営地"}
-{"id": "literal:game/system.rpy:933:214", "text": "第3章でみんなについていくか、第4章でベルについていく。"}
+{"id": "literal:game/system.rpy:933:214", "text": "第3章でみんなについていくか、第4章でベルと行く。"}
 {"id": "literal:game/system.rpy:934:56", "text": "初めての野営地"}
 {"id": "literal:game/system.rpy:934:203", "text": "第3章でテリーについていき、第4章でみんなと残る。"}
 {"id": "literal:game/system.rpy:935:59", "text": "シェルターを作る"}

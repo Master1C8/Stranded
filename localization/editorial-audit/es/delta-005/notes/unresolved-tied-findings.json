@@ -1,0 +1,20 @@
+{
+  "phase": "delta-004",
+  "candidateSHA256": "4fc8b7f60add62bc1911e133826f6dc03a51704baaa1ae5aa1f11b1da699d090",
+  "notes": [
+    {
+      "id": "say:chapter5_free_time_owen_960652e3",
+      "reason": "Owen addresses Hisoka as brother in both branches, and chapter5_free_time_lucy_7e5e18e1 explicitly echoes it as an internal question beside the literal sibling reveal. This newly read dependency means the coordinator should keep hermano in chapter5_free_time_owen_960652e3 too and discard the proposed tío for that line from packet 107. Both usages may deliberately evoke Owen’s brother without implying Hisoka is literally related.",
+      "context": [
+        "say:chapter5_free_time_lucy_7e5e18e1"
+      ],
+      "bindings": [],
+      "selectors": [
+        {
+          "field": "source",
+          "literal": "I’m fine, brother"
+        }
+      ]
+    }
+  ]
+}

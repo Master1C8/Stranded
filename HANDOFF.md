@@ -149,3 +149,13 @@ All six sessions and the observer finished. The Swahili session recovered from a
 | `sr` | 7536 | `33bb0d087d0b756fb065844e7c7d8d7a5968f93616251658c8bef2523c9f83aa` |
 | `sw` | 7536 | `3e2e03a443403608af391dc40338340a349e31dd011cc3fb473aa7a7fab1056a` |
 | `he` | 7536 | `77f95afbcd8e12823f5c2c418f53b2b035bca0aa40e4ff44c010143db58c6d76` |
+
+## Editorial audit of all 24 text locales
+
+The audit starts from the Stranded 0.5.2 English source inventory and the 24 exports at Git commit `9a585fc`. The queue reads every source and target pair using the approved per-locale glossary. Fresh independent CLI sessions review each correction and its dependencies. The final passes also reconcile late reviewer notes and cross-packet findings that appeared outside the ordinary receipts.
+
+The source inventory, glossary fingerprints, baseline commit, and exact review recipes are pinned in `localization/editorial-audit/pins.json`. Each locale folder contains the full-pass evidence, ordered independent cycles, and the accepted export hash. The dependency comparison for each cycle can be reconstructed from the previous candidate, English inventory, and recorded findings. The last cycle for each locale contains no remaining findings or packet questions. Historical notes on ambiguity and engine integration remain in the receipts. The captured telemetry is in `localization/editorial-audit/usage.tsv`.
+
+The audit workflow uses `tools/editorial_audit.py prepare`, `watch`, and `status` on the pinned baseline. `tools/finalize_editorial_audit.py` replays the cycles and checks every accepted export before replacing the canonical text. The original game scripts and all artwork remain unchanged. The work used static text review and source-integrity checks. Game launches, in-game verification, and visual checks remain unrun.
+
+Final coverage is 180,864 bilingual pairs. The accepted exports change 12,707 text records. Independent review covered 54,578 comparisons over 158 cycles, with repeat reads limited to affected text and dependencies. The audit preserved all 22 source-image hashes and the protected source inventory. Per-locale results are indexed in `localization/editorial-audit/summary.json`.

@@ -1,0 +1,132 @@
+{
+  "version": "0.5.2 macOS",
+  "sourceLocale": "en",
+  "baselineCommit": "9a585fcfc8a6395494768c71a71f16fa8f1546ca",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "canonicalGlossary": "eb9da2524313a4f648657b6b4ac7a745e76101ff7bc784cca09b7ba7cbf6da3c",
+  "inputs": {
+    "preserve-exactly.jsonl": "62d8edd2ce717e8e772285369cbf80e6479a9c45b7422b89c1a68f58b90e6f79",
+    "special-scenes.json": "193b243238aa3e98e298816dde31ac86e2f6e0896b15417d05e59a1104abd5cb",
+    "worker.md": "4877f8bd0821e9ee773884bbdf87a3ec5a9781214a9766fda76a20220d07e91e",
+    "regressions.json": "6e5d81c07d188fb5113266cd841bc830c05c6424b2b661aaac482e13e79f9ad0",
+    "manifest.json": "fd6a57590f77c91be3bb0e87355487a0f23685f411973cbd5c2f53a0a1ac75df",
+    "display-text.jsonl": "7aff2e63503da5563c950c05cd9dc9936e2f7d48f68e1e9bb5d21e1c92d92c1a",
+    "packets.json": "c85b37dde4228736ec9e95bc2a51870cbe6c9ae8ded2e87f964c12da8585b9b7",
+    "references/glossary-sources.md": "a43a406e1a78c6194563a437e653e896bc9874801ff0e655b54aea0a2ca12b95",
+    "references/SPECIAL-SCENES.md": "905db2df1eaf945ec3a7c45e45c2478e2496bd98618464f5d9bcb0495861cc60",
+    "references/glossary-localization-decisions.md": "fef7303b123785d6f1e2fc734a8ae576c2b201d5d42286b042bc958cb557d0a3",
+    "references/ROUTING.md": "75fac761503c8cfdeee6281629fa158ce6661f8acaf02e225cee4a66861aa093",
+    "references/game-localization-audit-workflow.md": "3fa62673e36744beab611c70ae3720ccbfc15ce39e7443db7cd97dbfeaa9a129",
+    "references/CHECKPOINT.md": "fdb88111908321723457532f3e282ac71af8748723db955d6fd21cc3c6ea4712",
+    "references/EXECUTION.md": "12f02f44cd1b1ca9c04735fa4e3b0cb16a0983bc8accb61021ff89d637899c11",
+    "references/sitefor-mods.md": "3ef8d75a62dd323cfa1bb536ee30a9c5e75ca3800af55729440e1f3a12894ebf",
+    "references/game-localization-prompt.md": "d32a7f54b3a0634fb31b1c510249eb219e101076cd41cef140636b435e3bae4e"
+  },
+  "tools": {
+    "tools/editorial_audit.py": "421b6d298a6a1e2a053b7ed39df54d862739381aba964bfa55a79db6c6c7b3a9",
+    "tools/text_queue.py": "f1907d423d2896524be31fbea1e375a3e6d80ea7e60cf06a810d9b974dcd7937",
+    "tools/inventory_text.py": "a6dce61f4333f19738611a7e82aaf9295df729692ba69c8f35d20128b4880718",
+    "tools/bind_text_scenes.py": "f923ff033b07aeaf502613fce0fd2c6f6357fda89fdd2215af31ee946b2c0257",
+    "tools/rpyc_data.py": "620cb4a8ba9795692759e30a3320729e21f9f68566beccd7e5e97f236be9a1d8"
+  },
+  "locales": {
+    "es": {
+      "baseline": "2b99087de347c3aa9476b69b5b46084fae3b1d828bb5874941f8f536e85ccc7d",
+      "glossary": "8423e09f865ea343a27059db66fb7fa8581916258e9d8f8f3d396f9283d0a38b"
+    },
+    "ja": {
+      "baseline": "03d8e99cd98e9b9e42f29b1be18ef042d6fc2913e43dd57052a99ccc1614b015",
+      "glossary": "51afa1270c36b56c0b608ca9e4bb41d028edd4198dcd7103b5dc19b1a22c6f1b"
+    },
+    "de": {
+      "baseline": "36313d292b61bc4cffb4ad4ccfeaf1eda808851490f157c10f3244fb9b29d6e1",
+      "glossary": "d4b07d2a901467c45b365379858ade6e3b2781a3065574b64d09e8a52332d935"
+    },
+    "ko": {
+      "baseline": "31586549d017fe19434a5224598c26e2973ce8de044fb7f22c8c378cf0758c3f",
+      "glossary": "41ccfa30dac4dd187c0b69d83e8dcce8b0af64adf7e86455f77013e32de24301"
+    },
+    "fr": {
+      "baseline": "ea0ddfa3e69fec5093c1e670945e59a98981f3e5d26bbe97571fd6869c2a64a1",
+      "glossary": "06d5b3f831a9da4fbe59bc923287d1b5aa1eefae5fb79f22e5f6706ffa1e54b2"
+    },
+    "tr": {
+      "baseline": "9fdab525f3132db77d738db0f12d5ae844c79f819bfb35fb8466fba5f20eb3f3",
+      "glossary": "2cb2f6e07172218576b2d0086a66733d6a9f7d8a8801faefed5aa4b3b0fbc1da"
+    },
+    "pl": {
+      "baseline": "ddbfd56411438b2bb8596c9e4d388577431269ad3bd85825f0bcb92fa478060f",
+      "glossary": "bead77a1beccfc0be55e39ebdacf1666879a9da8f6b26fb903687f3f6b818b0c"
+    },
+    "it": {
+      "baseline": "83795dc507eb42983239c7117138a7599a94f72f5b572dbf11908adfe2f3e644",
+      "glossary": "470ee5589ed04d74f6f47ce12fe7fe2a666f12532cd0e497ccc24f1873d9075e"
+    },
+    "th": {
+      "baseline": "e69d2aa5f5493fd80c24f3a2715b0e4e905bb28b9c8e2d6966e123d46ec80812",
+      "glossary": "597894d2cbc6bffc52d533529084d8b90eeb0f912622dba463e54fff8ef635f9"
+    },
+    "vi": {
+      "baseline": "f89966103422b7f66d297671bd955d4e4df8b7117275fbf279abf81d6c5e8ae5",
+      "glossary": "89f56fe3184f295244011a4b7823e3e2da1469c27788f0b7dc3230a963556011"
+    },
+    "id": {
+      "baseline": "ec0f8c98e0a97211e11e15fa2019a91a730db0ee2a9535550c3f2e727adfaf6a",
+      "glossary": "86b809eed76984ace2f57675e4f966be6931df76749df6b8ef61443c284c2eb0"
+    },
+    "uk": {
+      "baseline": "7ccdea925d5c8f669c2c743ce9eddc4ddbf268c12bff7c113c2d1e60384c6873",
+      "glossary": "0b9483434e63a1859c6059e813187139070ce0e551b6f6fdfdfce7da064ff451"
+    },
+    "ar": {
+      "baseline": "9f7691aecea585a6c2b9495062f1cdac5cd850622dcec56cd5169b162f152f6c",
+      "glossary": "ce07fe16a84a871e67cfa679b4daeb96fcd023a05b5f4d94f14d11c7e71624f2"
+    },
+    "cs": {
+      "baseline": "82bccfb3bd318dd8f6cc802ce2a28f9ae9a8a9a7ddf7112d95b6f0a7edaaf21c",
+      "glossary": "1cf10c52f7c2db5d7ebd3b5a207d38f392b162051b3fa29f644c78758cc1731a"
+    },
+    "hu": {
+      "baseline": "155ddfd8b851d4446d5e80f0aa09f8bfe5fd2f1315781b1c413b1e4cd71f9bac",
+      "glossary": "d611fbfd0d6504eef4fd26ef73b2cd52b85eb06568dcd252cc266eaeb85a9d75"
+    },
+    "nl": {
+      "baseline": "989e8464166bbe9b87da1f3a15db6fc622f12c293a6b6a4cb543a68978e49355",
+      "glossary": "7cff262ad249811e5aa9bee223c52505ba52efa75a3a40a3404545cc6a83b6ae"
+    },
+    "fa": {
+      "baseline": "0bc904f74a0a4bbb16325c3dd2529b8cfa9331b94e72a6b0cdf67b5c2f81e4c7",
+      "glossary": "82343746b2f7ce8d02fd0b122da5e54acce785b0dcb5ea9fb7087142cb1325bc"
+    },
+    "ro": {
+      "baseline": "955130a758ac36a3436049e35a600a7f0c4266c60d1157ae231a2d195e4e463f",
+      "glossary": "4443cdd00f1fd9a97e93ca469aa2676062bea60e45c68024e130f504ec0f41cf"
+    },
+    "hi": {
+      "baseline": "180537ff203517c5acbffdf88131c213e25298f7a0e4af215303b8d9dcadf59c",
+      "glossary": "0b7377d99fe63777308affb5eb6b9f1fe681f8c35e3c5cd95f1a309ee30de423"
+    },
+    "fil": {
+      "baseline": "3334843c4646f7ab6bb8c9deadceac730fbace7fe162179f163588321d5d1bbc",
+      "glossary": "d573ddc5e8e3e4644889fa1172f2643d1cd91aa80d16ba60327e1b043868074f"
+    },
+    "el": {
+      "baseline": "2c2adb1e96a66fc35b285c359164dd35eb373aca0088c1d119f6a787122a0d22",
+      "glossary": "2a7db6131102046448bb2acf5e14f8a0db455b36b15718dbd8c81982c6948924"
+    },
+    "sr": {
+      "baseline": "33bb0d087d0b756fb065844e7c7d8d7a5968f93616251658c8bef2523c9f83aa",
+      "glossary": "df06b54fee73cfdfd94cdd3bde726541140abcc1983e28444e8272244a419533"
+    },
+    "sw": {
+      "baseline": "3e2e03a443403608af391dc40338340a349e31dd011cc3fb473aa7a7fab1056a",
+      "glossary": "78091c598ec8db55b7c357b8016ac884097e06efc8bf06b0d6f5db2911e50d24"
+    },
+    "he": {
+      "baseline": "77f95afbcd8e12823f5c2c418f53b2b035bca0aa40e4ff44c010143db58c6d76",
+      "glossary": "69c288ec607ee597367fead63070cf367206ee6b6362dcbbf19da34456632379"
+    }
+  },
+  "artworkScope": "Original embedded lettering preserved. Read as text; no game, image, or runtime checks."
+}

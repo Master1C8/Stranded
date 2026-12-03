@@ -1,0 +1,20 @@
+{
+  "phase": "delta-007",
+  "candidateSHA256": "d1260e10b8294030ec7a6444992293bf98fa3bdca68f0a766e74f26c97e09a1a",
+  "notes": [
+    {
+      "id": "say:ch3_follow_returncamp_c8f142a9",
+      "reason": "The same flailing narration occurs in packet 049 at chapter3.rpy:2059. The selector binds it to this correction for coordinated adjudication.",
+      "context": [
+        "say:menu312_merge_1b0aead5"
+      ],
+      "bindings": [],
+      "selectors": [
+        {
+          "field": "source",
+          "literal": "complained and flailed around like a child"
+        }
+      ]
+    }
+  ]
+}

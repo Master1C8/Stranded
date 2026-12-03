@@ -1,0 +1,123 @@
+{
+  "locale": "uk",
+  "phase": "full",
+  "build": "0.5.2",
+  "session": "01a238b1-bd9a-75e2-ac0c-aa7399dca115",
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "artifact": "7ccdea925d5c8f669c2c743ce9eddc4ddbf268c12bff7c113c2d1e60384c6873",
+  "pins": "69398d9850ba89c6d85cf68ef6299c82744a975630ebc1a057461c5bb36ccce7",
+  "glossary": "0b9483434e63a1859c6059e813187139070ce0e551b6f6fdfdfce7da064ff451",
+  "acceptedPackets": 141,
+  "pendingPackets": [],
+  "checked": 7536,
+  "proposedFindings": 551,
+  "questions": [
+    {
+      "packet": "060",
+      "question": "say:menu312_merge_6318a36c credits both Hisoka and Terry with finding the bananas. The unconditional English dinner line also runs after the route where Hisoka explicitly says Terry found them alone (say:menu312_merge_630ddf5a, chapter3.rpy:4293 and 4403). The pinned baseline follows the shared source line. Is the source attribution intentional, or should a later owner-approved repair make it branch-specific?"
+    },
+    {
+      "packet": "098",
+      "question": "say:chapter5_before_moving_7ce4e790 calls the newly made sign ‘a second S.O.S sign’, whereas say:chapter5_checking_sos_scene_395535e3 specifies their newly laid letters as HELP after reinforcing the original S.O.S. Is Hisoka intentionally using S.O.S. generically in his report, or should the source distinguish the two signs here? The locale retains the exact sequence named in each respective source line."
+    },
+    {
+      "packet": "102",
+      "question": "In the stay-behind branch, say:chapter4_group_late_return_affbf42f shows Kim supporting a limping Beru by the shoulder as they arrive at camp. Later say:chapter5_tiger_site_group_774a98ca recalls Kim arriving with Beru on his back. Is the discrepancy intentional as Hisoka’s memory, or should the source accounts be aligned? The translation preserves each line’s action."
+    },
+    {
+      "packet": "123",
+      "question": "literal:game/gallery.rpy:1456:13 (Waiting Sick): does the title refer to someone waiting while ill, or sick with waiting? The silent insert between Lucy’s echo and her return to the meadow does not establish either reading from the script. The draft presents illness as a separate event."
+    }
+  ],
+  "adjudication": [
+    {
+      "packet": "010",
+      "id": "say:checkpoint_story_prologue_campfire_intro_0af5f411",
+      "decision": "Withdraw this proposal and retain the baseline or restore it in the candidate delta if already applied.",
+      "reason": "The approved glossary uses a stable stem in Овен, Овена and Овеном. The proposal incorrectly treated the name as the common noun овен.",
+      "baseline": "«Можете всі називати мене Овеном!»"
+    },
+    {
+      "packet": "022",
+      "id": "say:menu4_Kim1_end_056e8f55",
+      "decision": "Withdraw this stylistic proposal and retain the baseline or restore it in the candidate delta if already applied.",
+      "reason": "Зворотній is the regular locative feminine form of зворотний. The original correctly describes the return trip.",
+      "baseline": "Сказав я, плентаючись слідом і невимушено ступаючи в його сліди. На зворотній дорозі я вже майже не дивився, куди йду."
+    },
+    {
+      "packet": "057",
+      "id": "say:after_terrycut_97a50576",
+      "decision": "Use the following replacement when assembling the candidate.",
+      "replacement": "«Тримай як слід, бо ще поранишся».",
+      "reason": "Remove an unnecessary stress mark inadvertently introduced in the accepted proposal."
+    },
+    {
+      "packet": "128",
+      "id": "literal:game/screens_help.rpy:407:20",
+      "decision": "Use the following replacement when assembling the candidate.",
+      "replacement": "Коліщатко вгору / клацання на вибраному боці екрана для повернення",
+      "reason": "The accepted wording narrowed the gesture to the screen edge. The matched Rollback Side tooltips in packet 130 describe clicking anywhere on the selected side."
+    }
+  ],
+  "regressionDisplayIdsByGroup": {
+    "ch1-player-name": 17,
+    "timed-choices": 15,
+    "ch2-sos-visual": 7,
+    "ch4-beru-imitations": 31,
+    "ch2-night-comic-lettering": 15,
+    "gallery-title-dispatch": 150,
+    "kim-calm-mind-refrain": 20,
+    "menu-scare-spelling": 4,
+    "ui-controls-and-address": 197
+  },
+  "specialSceneCoverage": {
+    "ch1-player-name": {
+      "reviewedDisplayIds": 17,
+      "protectedIds": 20
+    },
+    "timed-choices": {
+      "reviewedDisplayIds": 15,
+      "protectedIds": 20
+    },
+    "ch2-sos-visual": {
+      "reviewedDisplayIds": 7,
+      "protectedIds": 4
+    },
+    "ch4-beru-imitations": {
+      "reviewedDisplayIds": 31,
+      "protectedIds": 5
+    },
+    "ch2-night-comic-lettering": {
+      "reviewedDisplayIds": 15,
+      "protectedIds": 32
+    },
+    "gallery-title-dispatch": {
+      "reviewedDisplayIds": 150,
+      "protectedIds": 858
+    },
+    "kim-calm-mind-refrain": {
+      "reviewedDisplayIds": 20,
+      "protectedIds": 0
+    },
+    "menu-scare-spelling": {
+      "reviewedDisplayIds": 4,
+      "protectedIds": 1
+    }
+  },
+  "selectorsWithoutLiteralMatch": [],
+  "runtime": "unrun",
+  "visual": "unrun",
+  "candidate": "coordinator pending",
+  "sessionTokenSnapshot": {
+    "timestamp": "2026-12-02T22:41:37.396Z",
+    "totals": {
+      "input_tokens": 80416045,
+      "cached_input_tokens": 79808000,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 93639,
+      "reasoning_output_tokens": 19812,
+      "total_tokens": 80509684
+    }
+  }
+}

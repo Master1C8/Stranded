@@ -1,0 +1,184 @@
+{
+  "game": "Stranded",
+  "build": "0.5.2",
+  "baselineCommit": "9a585fcfc8a6395494768c71a71f16fa8f1546ca",
+  "counts": {
+    "rows": 180864,
+    "changed": 12707,
+    "cycles": 158,
+    "independentRows": 54578,
+    "historicalNotes": 96,
+    "sourceImages": 22
+  },
+  "locales": {
+    "es": {
+      "pairs": 7536,
+      "changed": 645,
+      "independentCycles": 6,
+      "independentReads": 2930,
+      "sha256": "1f7461d6fcd04e27e6aa7cc0b10dff63f8de0f82f80a57f63c967bf33d1c2680"
+    },
+    "ja": {
+      "pairs": 7536,
+      "changed": 314,
+      "independentCycles": 5,
+      "independentReads": 1621,
+      "sha256": "d1412370f7d807744e2b842142a7b10a3122adac1ed4fa78ea08c896860fb44b"
+    },
+    "de": {
+      "pairs": 7536,
+      "changed": 354,
+      "independentCycles": 7,
+      "independentReads": 1520,
+      "sha256": "99da075202e6a91e838cc6bb4c34ab40b709b4dbf14898875fb32808ab42cf14"
+    },
+    "ko": {
+      "pairs": 7536,
+      "changed": 382,
+      "independentCycles": 4,
+      "independentReads": 1695,
+      "sha256": "f2c92a3bbd97fa9dd8e240e0b0d8b6a68d6cca37493a180f2480c9cefc455b59"
+    },
+    "fr": {
+      "pairs": 7536,
+      "changed": 492,
+      "independentCycles": 5,
+      "independentReads": 2507,
+      "sha256": "f7d5265f93d5e6a96432c8eb329cb3ea0833be632d0ce36022f5c78663592ccc"
+    },
+    "tr": {
+      "pairs": 7536,
+      "changed": 567,
+      "independentCycles": 5,
+      "independentReads": 2301,
+      "sha256": "34dcac3b4fcf80c16bb51008e3057b3b5dd48afd41801593ca580a93fa905516"
+    },
+    "pl": {
+      "pairs": 7536,
+      "changed": 849,
+      "independentCycles": 5,
+      "independentReads": 3028,
+      "sha256": "3360a4766b6f3c0e84f67856efe8052beb29dafd627c155c4590996ba4627f14"
+    },
+    "it": {
+      "pairs": 7536,
+      "changed": 251,
+      "independentCycles": 5,
+      "independentReads": 1338,
+      "sha256": "94ad2f835bc5e30657e594b60b20a2a2e4af6a11a56d9096ea2e262c5d928f7e"
+    },
+    "th": {
+      "pairs": 7536,
+      "changed": 624,
+      "independentCycles": 8,
+      "independentReads": 2416,
+      "sha256": "9687b5d960ce161a8f87688ff7bbaeed492f681438552520a7fb7cefc6c9eead"
+    },
+    "vi": {
+      "pairs": 7536,
+      "changed": 662,
+      "independentCycles": 5,
+      "independentReads": 2515,
+      "sha256": "fd71499322c85966405de758dc63e4da79ff8509718076d185db68ff886c8a80"
+    },
+    "id": {
+      "pairs": 7536,
+      "changed": 326,
+      "independentCycles": 7,
+      "independentReads": 2012,
+      "sha256": "9e0aec984697607c4e11718711a21b1825bb55bc155e22c53283f0e43a8914e6"
+    },
+    "uk": {
+      "pairs": 7536,
+      "changed": 642,
+      "independentCycles": 10,
+      "independentReads": 2587,
+      "sha256": "7aad17c3d7d9e1329e20666474a304a58cf1a8b7a67fa1c1f9b2baea832cd83a"
+    },
+    "ar": {
+      "pairs": 7536,
+      "changed": 432,
+      "independentCycles": 4,
+      "independentReads": 2053,
+      "sha256": "518ca416c19f2aafcd275659ed3e97a9687c5c272aeba349fc950aba00d3e44b"
+    },
+    "cs": {
+      "pairs": 7536,
+      "changed": 623,
+      "independentCycles": 6,
+      "independentReads": 2611,
+      "sha256": "dbd3399b86a03ac53538dfa941ed1058760a38398ab76ac9661aff718444c777"
+    },
+    "hu": {
+      "pairs": 7536,
+      "changed": 390,
+      "independentCycles": 6,
+      "independentReads": 1706,
+      "sha256": "82e859e797b127a47562fd41994b2fcfbd3ce8585a6ead05b85c890649fb405e"
+    },
+    "nl": {
+      "pairs": 7536,
+      "changed": 349,
+      "independentCycles": 5,
+      "independentReads": 1736,
+      "sha256": "7c4f5b455d2fa4576af1d0b6e6ee4b418c52db2858c21d7ea72be90d6d72cf15"
+    },
+    "fa": {
+      "pairs": 7536,
+      "changed": 788,
+      "independentCycles": 8,
+      "independentReads": 3180,
+      "sha256": "a47f55656113e1ed55f66afe29d6633d1421017a56e89fbc71022f7aa34a349b"
+    },
+    "ro": {
+      "pairs": 7536,
+      "changed": 417,
+      "independentCycles": 5,
+      "independentReads": 1884,
+      "sha256": "14550b3b48379023e6e52226678aa4adc2bbfeef7dd3d8f2c1d59e8469e02889"
+    },
+    "hi": {
+      "pairs": 7536,
+      "changed": 703,
+      "independentCycles": 6,
+      "independentReads": 2747,
+      "sha256": "387e1eb5cb41e50338b9130c016baaf6cd546316f859df51fd9043efd13b5843"
+    },
+    "fil": {
+      "pairs": 7536,
+      "changed": 724,
+      "independentCycles": 11,
+      "independentReads": 2634,
+      "sha256": "858314058d03925e54bae1a1bd2eb7489b4a75a9665eef693c9f802c8bd4f040"
+    },
+    "el": {
+      "pairs": 7536,
+      "changed": 600,
+      "independentCycles": 6,
+      "independentReads": 2425,
+      "sha256": "774816fcf999d98e44b3532a985ad61985b37fae39166009a75e9eb7cc564520"
+    },
+    "sr": {
+      "pairs": 7536,
+      "changed": 455,
+      "independentCycles": 5,
+      "independentReads": 1913,
+      "sha256": "b11f6e19cfb877cd3a0f8b10b92fd54b89f62e2ad26d31c5c34d2038bf515d0e"
+    },
+    "sw": {
+      "pairs": 7536,
+      "changed": 854,
+      "independentCycles": 12,
+      "independentReads": 3652,
+      "sha256": "3fc7105daeb61285289f392596fb7e9e116ed805528d4bc461a7b00df67d2f9f"
+    },
+    "he": {
+      "pairs": 7536,
+      "changed": 264,
+      "independentCycles": 12,
+      "independentReads": 1567,
+      "sha256": "cc75a473c844177b7568eb218decebeb46a7d4180c26b003bb47aa1d481f46e7"
+    }
+  },
+  "validation": "Static source-to-target and dependency verification. Game and visual checks unrun."
+}
