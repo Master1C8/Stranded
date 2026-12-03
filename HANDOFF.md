@@ -280,3 +280,20 @@ foreign-file protection.
 The macOS application is ad-hoc signed. The Windows executable is unsigned.
 Installation onto an existing real game, native Windows UI execution, and
 Ren’Py runtime and visual checks remain unrun.
+
+## Russian screenshot set
+
+Six native 2676×1505 PNG captures of the original Stranded 0.5.2 macOS build
+are in `dist/screenshots/ru/`. The original catalog maps Ren’Py `russian`
+to `ru`. The set covers the main menu, Language settings, the airport, the
+airplane cabin, waking up on the beach, and first aid.
+
+The capture receipt and runtime evidence are in `dist/screenshots/evidence/`.
+The receipt SHA-256 is
+`c16e0f5de01edb15767f58c1e73a2a75211ffb32e41f0317eafd88c87a6d0fcf`.
+The capture used an isolated save directory. The game stopped, the disposable
+runtime was removed, and all 22 original image hashes matched. A General
+settings capture showed an overlapping stock checkbox and was superseded
+by the Language tab. The first-aid frame passed visual inspection and the
+remaining delivered frames have runtime and file verification. Formal
+visual acceptance of the full set remains pending.
