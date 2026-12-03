@@ -434,18 +434,29 @@ is the main finding. The Spanish status label and Open button had
 clear spacing. The separate hosted review uses the exact exported WebPs.
 The immutable review evidence is in `.source-check/settings-capture-1.0.1/`.
 
-The hosted review recorded judgments for 60 of 144 images. Of those, 44
-passed, 12 had visual findings and four need further inspection. The
-remaining 84 are pending. The selected model reported a capacity limit
+The first hosted review checkpoint recorded judgments for 60 of 144 images.
+Of those, 44 passed, 12 had visual findings and four needed further
+inspection. The model reported a capacity limit with 84 frames left
 while checking Indonesian slots 1 and 2, so the queue held that incomplete
 packet and retained completed judgments. The record of the updated Spanish
 slot 6 passed in both native and hosted review.
 
-The hosted review ledger SHA-256 is
+The first hosted review checkpoint SHA-256 is
 `e60fc6a4bec8616522b6b8cf234ec8af92a3029d281dfce42cfc29b1f6fae357`.
-The queue can resume after a documented capacity recovery on the same
-approved model. A reviewer must call the screenshot packet tool with an
-empty argument object and put the packet hash in the final result only.
+The resumed queue reviewed the remaining 84 slots on the same approved
+model. After a disconnected Hebrew packet, it completed that locale with
+one image per request. Final coverage is 144 of 144 screenshots. Of these,
+89 passed, 43 have visual defects and 12 need further inspection. Settings
+findings are concentrated in navigation labels, including overlap and
+clipping. The refreshed draft export matched the reviewed gallery by
+slot, URL, direction and stored checksum.
+
+The completed review ledger SHA-256 is
+`175b6ad2221dc0bab643f9e570a607ab08fe88c7c58445b8701c65e1519cdc76`.
+The refreshed draft inventory SHA-256 is
+`3ecf27a21623f107959ecb755e5408bff82b3c673a1c467c0d2736cea9f088b5`.
+A reviewer must call the screenshot packet tool with an empty argument
+object and put the packet hash in the final result only.
 
 ## VN Revival glossary publication
 
