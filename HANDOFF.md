@@ -433,3 +433,16 @@ findings, and two need further RTL evidence. Navigation text overflow
 is the main finding. The Spanish status label and Open button had
 clear spacing. The separate hosted review uses the exact exported WebPs.
 The immutable review evidence is in `.source-check/settings-capture-1.0.1/`.
+
+The hosted review recorded judgments for 60 of 144 images. Of those, 44
+passed, 12 had visual findings and four need further inspection. The
+remaining 84 are pending. The selected model reported a capacity limit
+while checking Indonesian slots 1 and 2, so the queue held that incomplete
+packet and retained completed judgments. The record of the updated Spanish
+slot 6 passed in both native and hosted review.
+
+The hosted review ledger SHA-256 is
+`e60fc6a4bec8616522b6b8cf234ec8af92a3029d281dfce42cfc29b1f6fae357`.
+The queue can resume after a documented capacity recovery on the same
+approved model. A reviewer must call the screenshot packet tool with an
+empty argument object and put the packet hash in the final result only.
