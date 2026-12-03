@@ -1,0 +1,2784 @@
+{
+  "schemaVersion": 1,
+  "game": "stranded",
+  "gameVersion": "0.5.2",
+  "installerVersion": "1.0.2",
+  "archives": [
+    {
+      "filename": "Stranded-0.5.2-Localization-Windows-x64.zip",
+      "bytes": 11082982,
+      "sha256": "4fe7b980fe6ae1de9e5405f331ab0c7219baa35b0e54c21b31b004ca2b189a42"
+    },
+    {
+      "filename": "Stranded-0.5.2-Localization-macOS.zip",
+      "bytes": 11379888,
+      "sha256": "4d202bde13fa22c48405c8564dfac6ee78f3a5baff34a7010cb9ed186693c8df"
+    }
+  ],
+  "overlay": {
+    "manifestSha256": "832eb25998f2510a5a37b1798684ffd8aba1cf400069c1457c4ac5a3bfa7b199",
+    "uiOverrideSha256": "43a7443376a31abe3c977b62693360e66d33f109610888ac4a89fd39c16df607",
+    "packageFiles": 585,
+    "localeCount": 24
+  },
+  "editorial": {
+    "historicalReceiptTree": "ea903e3974f5d88e72587fe957ba1337f56ef68f",
+    "pinsSha256": "69398d9850ba89c6d85cf68ef6299c82744a975630ebc1a057461c5bb36ccce7",
+    "sourceBaseline": "9a585fcfc8a6395494768c71a71f16fa8f1546ca",
+    "glossaryRepository": "Master1C8/SiteForMods",
+    "glossaryCommit": "7672d97d583d003afdf3e525a84a63425de1fc32",
+    "canonicalGlossaryBlobSha256": "6fd588d487421d2dc9dcbafaed6048edba3434e668fd957e571b240e973cb94b",
+    "translatedGlossaryBlobSha256": "ff08c307f9e56113e9fe1699ccb2c7b1592505a20516cdfd47c846b2744e634b"
+  },
+  "publishedDownloads": {
+    "schemaVersion": 1,
+    "capturedAt": "2026-12-03T16:57:07.190Z",
+    "releases": [
+      {
+        "game": "stranded",
+        "platform": "windows",
+        "version": "1.0.1",
+        "fileId": "122",
+        "filename": "stranded-windows-4fe7b980fe6a.zip",
+        "sizeBytes": 11082982,
+        "fileUpdatedAt": "2026-12-03T16:55:37.334Z",
+        "sha256": "4fe7b980fe6ae1de9e5405f331ab0c7219baa35b0e54c21b31b004ca2b189a42",
+        "sourceCommit": null
+      },
+      {
+        "game": "stranded",
+        "platform": "macos",
+        "version": "1.0.1",
+        "fileId": "123",
+        "filename": "stranded-macos-4d202bde13fa.zip",
+        "sizeBytes": 11379888,
+        "fileUpdatedAt": "2026-12-03T16:56:15.319Z",
+        "sha256": "4d202bde13fa22c48405c8564dfac6ee78f3a5baff34a7010cb9ed186693c8df",
+        "sourceCommit": null
+      }
+    ],
+    "missingEvidence": [
+      {
+        "game": "stranded",
+        "platform": "windows",
+        "filename": "stranded-windows-4fe7b980fe6a.zip"
+      },
+      {
+        "game": "stranded",
+        "platform": "macos",
+        "filename": "stranded-macos-4d202bde13fa.zip"
+      }
+    ],
+    "downloadChecks": [
+      {
+        "filename": "stranded-windows-4fe7b980fe6a.zip",
+        "game": "stranded",
+        "platform": "windows",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "filename": "stranded-macos-4d202bde13fa.zip",
+        "game": "stranded",
+        "platform": "macos",
+        "status": 200,
+        "ok": true
+      }
+    ]
+  },
+  "gallery": {
+    "nativeDimensions": [
+      2676,
+      1505
+    ],
+    "source": {
+      "verified": 144,
+      "actions": {
+        "REPLACE": 139,
+        "SKIP": 5
+      },
+      "beforeInventory": "80da351d7d48b415ffe01ca6b0aa5d1a0c6189a0554685ae10ca579c46fee1db",
+      "afterInventory": "5fbeca93acfdb28bf65cdd188d437f7eef2cadf0fe30d1d895027e9a456e8210",
+      "hostedDownloads": "190bb69986ee73c67c18cbbbb331711be400d65fff6daa5ab8acf79316c231ce",
+      "capture": "063779734469acb2be997c8962b00049d7e167363ed020a097400c864c111eaa"
+    },
+    "reviewLedgerSha256": "5f55afa553e4fa41c84fcb71f8c08573c387d5cc5a1acab8d0d0910b94e31776",
+    "counts": {
+      "passed": 134,
+      "needs-review": 10
+    },
+    "locales": {
+      "es": {
+        "passed": 6
+      },
+      "ja": {
+        "passed": 6
+      },
+      "de": {
+        "needs-review": 4,
+        "passed": 2
+      },
+      "ko": {
+        "passed": 6
+      },
+      "fr": {
+        "passed": 6
+      },
+      "tr": {
+        "passed": 6
+      },
+      "pl": {
+        "passed": 6
+      },
+      "it": {
+        "passed": 6
+      },
+      "th": {
+        "passed": 5,
+        "needs-review": 1
+      },
+      "vi": {
+        "passed": 5,
+        "needs-review": 1
+      },
+      "id": {
+        "passed": 6
+      },
+      "uk": {
+        "passed": 6
+      },
+      "ar": {
+        "passed": 5,
+        "needs-review": 1
+      },
+      "cs": {
+        "passed": 6
+      },
+      "hu": {
+        "passed": 6
+      },
+      "nl": {
+        "passed": 6
+      },
+      "fa": {
+        "passed": 6
+      },
+      "ro": {
+        "passed": 6
+      },
+      "hi": {
+        "passed": 6
+      },
+      "fil": {
+        "needs-review": 3,
+        "passed": 3
+      },
+      "el": {
+        "passed": 6
+      },
+      "sr": {
+        "passed": 6
+      },
+      "sw": {
+        "passed": 6
+      },
+      "he": {
+        "passed": 6
+      }
+    },
+    "frames": [
+      {
+        "locale": "es",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "es-01-waking-up.png",
+        "nativeSha256": "d7dde01f93b947c7c002636e8ded82fb99ba88ac03546cea7a641286c9ce18b5",
+        "hostedFile": "screenshot-webp-v1-es-1-d7dde01f93b947c7c002636e8ded82fb99ba88ac03546cea7a641286c9ce18b5-801ca212c979e30edc1441890376399d390b931d14a564849f310dd0d49c8ad8-e7de00d5-f632-4ad7-8675-228d3cf67ea6.webp",
+        "hostedSha256": "801ca212c979e30edc1441890376399d390b931d14a564849f310dd0d49c8ad8",
+        "reviewInputSha256": "2f9452474470ff1fad70dffa5d157c97a3b22cd3a56774488fb96451ed7cc830",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "es",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "es-02-first-aid.png",
+        "nativeSha256": "09f4c55aa40957aad8d48c32b98d666661a846023774c23f91462411d19bf985",
+        "hostedFile": "screenshot-webp-v1-es-2-09f4c55aa40957aad8d48c32b98d666661a846023774c23f91462411d19bf985-46a595bf385cdb1db22219efcf9fd039e3e6f2ba202e6e450644cef65438dd8f-87216075-38e4-4f7f-9b50-c6bdd345b5d7.webp",
+        "hostedSha256": "46a595bf385cdb1db22219efcf9fd039e3e6f2ba202e6e450644cef65438dd8f",
+        "reviewInputSha256": "ec442d94b369565255c2d5579abd054661bf8b389515266cb2e4435ad841d4bd",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "es",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "es-03-airport.png",
+        "nativeSha256": "ac822e31fffb8f72e9ad0c457310e362981bdcb12723fd9f86b60b6103c0543a",
+        "hostedFile": "screenshot-webp-v1-es-3-ac822e31fffb8f72e9ad0c457310e362981bdcb12723fd9f86b60b6103c0543a-69eb0ac7a3863e55384ca0b5171dba7d6194b5600ab4dc6ac66db9bc747d8b34-b04fb8c5-75ae-4f54-b16b-6ccceb7a94ac.webp",
+        "hostedSha256": "69eb0ac7a3863e55384ca0b5171dba7d6194b5600ab4dc6ac66db9bc747d8b34",
+        "reviewInputSha256": "22c1c19a0b97b7ac557e81caf5d577c0548c6afb71ff5c0a1396a860a618c05f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "es",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "es-04-airplane.png",
+        "nativeSha256": "3e08ecb374db9d89eb7e0b19dff93e620e28f26f951677a268eb1b59fbafa8e6",
+        "hostedFile": "screenshot-webp-v1-es-4-3e08ecb374db9d89eb7e0b19dff93e620e28f26f951677a268eb1b59fbafa8e6-69da12154432e0042817949c3218f446ee40ba14051bb9463aa0a52ba297fb86-8a5fff38-b9b4-44cd-99b8-34d171eee91f.webp",
+        "hostedSha256": "69da12154432e0042817949c3218f446ee40ba14051bb9463aa0a52ba297fb86",
+        "reviewInputSha256": "88e6aca2a38cd99be65a8a4e524a1f7e0cc54b8c1895943118d6b4b144f279df",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "es",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "es-05-main-menu.png",
+        "nativeSha256": "72ea3c7e1d5ec47b0fa403a5c6a577653f0042469abeceb051f2c0b1a5171562",
+        "hostedFile": "screenshot-webp-v1-es-5-72ea3c7e1d5ec47b0fa403a5c6a577653f0042469abeceb051f2c0b1a5171562-e9f033cc7beb5b80ef38fe751bc7609903f6f0b6484be7819861de2cedf344e5-4579785e-1a85-4332-8a31-a8d62e2f3da3.webp",
+        "hostedSha256": "e9f033cc7beb5b80ef38fe751bc7609903f6f0b6484be7819861de2cedf344e5",
+        "reviewInputSha256": "81f3b7134786f83c2e9643443354e29bbddb625be7a14a01f111d0d26d8d35c1",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "es",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "es-06-language-settings.png",
+        "nativeSha256": "2d9c86bd6920983c40ed8f8efbab037208e14c0f8f945c721c4d8dbbe8803bc3",
+        "hostedFile": "screenshot-webp-v1-es-6-2d9c86bd6920983c40ed8f8efbab037208e14c0f8f945c721c4d8dbbe8803bc3-ad29299151133fc6953addd01837dc5851be904beb407dcf3195b347b516d023-b38fe504-79a5-41b7-a272-2bf7e39f0a6d.webp",
+        "hostedSha256": "ad29299151133fc6953addd01837dc5851be904beb407dcf3195b347b516d023",
+        "reviewInputSha256": "a967583a4e2ed370beab0a05b837f1b8b876a9edddc688214645beac8aa0c685",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "ja-01-waking-up.png",
+        "nativeSha256": "a9c4a7807e57074b4059cce69cad2bf0ace248e125e805b3cfbff97f1b43b126",
+        "hostedFile": "screenshot-webp-v1-ja-1-a9c4a7807e57074b4059cce69cad2bf0ace248e125e805b3cfbff97f1b43b126-c221a9b4d1d58b09c3f39a70e71b9dee371a5279ec6cfd9d47f751e17cde00b6-a142ea3a-6679-43d7-bf13-500fc81fa82f.webp",
+        "hostedSha256": "c221a9b4d1d58b09c3f39a70e71b9dee371a5279ec6cfd9d47f751e17cde00b6",
+        "reviewInputSha256": "f4e490d25dd0933f846b43c3404bbb7765d5cbb3a47fde66f037115cde835ed3",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "ja-02-first-aid.png",
+        "nativeSha256": "bca2cb1dfec149bce3abc50bd2e25d57f71137c2ef6e2705e1008fba96beaa47",
+        "hostedFile": "screenshot-webp-v1-ja-2-bca2cb1dfec149bce3abc50bd2e25d57f71137c2ef6e2705e1008fba96beaa47-71edd22584ea7090bc0b7755c347526fdc8db0d3cf9110c15c1499184fb29ff9-c8749cd8-9731-403c-842f-9429deb078e5.webp",
+        "hostedSha256": "71edd22584ea7090bc0b7755c347526fdc8db0d3cf9110c15c1499184fb29ff9",
+        "reviewInputSha256": "0139fdfbf26c51ece88ae22534ee1d9efd1600cfdfbfe128f2c63ec635fe48ff",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "ja-03-airport.png",
+        "nativeSha256": "784d2cba2a8654f76240e9f803c5b2df1e2101b9eecd1f7ed102d77d198ba16f",
+        "hostedFile": "screenshot-webp-v1-ja-3-784d2cba2a8654f76240e9f803c5b2df1e2101b9eecd1f7ed102d77d198ba16f-c1a14b33e4e379884e50812783c8391f384f0fb25f265028cad529ed5f9511f0-75f8a2ea-6f8b-46e8-8c23-7e8babaedc9c.webp",
+        "hostedSha256": "c1a14b33e4e379884e50812783c8391f384f0fb25f265028cad529ed5f9511f0",
+        "reviewInputSha256": "a7e17b073fb29882bb7be8fed86ad2a7350e5d0ca618f74205e0ced6d3fc42b7",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "ja-04-airplane.png",
+        "nativeSha256": "db2a294a20b51a1a869129251ee08c2ce3e2d72b624a2c7ac4b4099b7bc2ad73",
+        "hostedFile": "screenshot-webp-v1-ja-4-db2a294a20b51a1a869129251ee08c2ce3e2d72b624a2c7ac4b4099b7bc2ad73-04c9736d2cf130b3833afb502550363ff7ae8d331624bec5df6c855c5df5f3fb-cc2cb5e7-294c-4014-bda6-91ea6c44a46f.webp",
+        "hostedSha256": "04c9736d2cf130b3833afb502550363ff7ae8d331624bec5df6c855c5df5f3fb",
+        "reviewInputSha256": "679fd822f297e040f8ba44dbe7ed25f47b91409a2ae1634109ff31d14101fe16",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "ja-05-main-menu.png",
+        "nativeSha256": "3c80cded64f88d0ddc13f1353ce932004d76cb1a11347803eb69ce0781c98e60",
+        "hostedFile": "screenshot-webp-v1-ja-5-3c80cded64f88d0ddc13f1353ce932004d76cb1a11347803eb69ce0781c98e60-82bcd9ba943e2d51c2f69872a771d22836dfada76d8ce76b4b3502da3f4e3bd0-379d1b6c-0976-44bd-acbb-85d804008259.webp",
+        "hostedSha256": "82bcd9ba943e2d51c2f69872a771d22836dfada76d8ce76b4b3502da3f4e3bd0",
+        "reviewInputSha256": "a11dc7af7311750f12012ebe123acfe6e16bb75e2ad307f42af9b82274e59c64",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ja",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "ja-06-language-settings.png",
+        "nativeSha256": "71b1949e3c754f2238405e07699ea381af8360cafa399f176e52d61d6f216baf",
+        "hostedFile": "screenshot-webp-v1-ja-6-71b1949e3c754f2238405e07699ea381af8360cafa399f176e52d61d6f216baf-e76105dfa862a0002aa013ec727d305cab1d14c912d31105aaf766fb4002eeb3-821d8c1a-3f8d-41f4-881c-a10bde9cd145.webp",
+        "hostedSha256": "e76105dfa862a0002aa013ec727d305cab1d14c912d31105aaf766fb4002eeb3",
+        "reviewInputSha256": "319aae82e5228db722d76be56e0695ff086062bb834fe87558348829aa01436d",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "de",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "de-01-waking-up.png",
+        "nativeSha256": "107fd57fcf648aa3bd6f3d7b9920fcb31c7325107c76a6b7be29330383e95fa9",
+        "hostedFile": "screenshot-webp-v1-de-1-107fd57fcf648aa3bd6f3d7b9920fcb31c7325107c76a6b7be29330383e95fa9-a10ee57148c6d4a17c9a9206338813a01071b9e855f92d6cbdb4a3781f6b868a-b8beae1d-2685-4a5a-9c8b-fdb7edb42044.webp",
+        "hostedSha256": "a10ee57148c6d4a17c9a9206338813a01071b9e855f92d6cbdb4a3781f6b868a",
+        "reviewInputSha256": "d7ed3a25d7ed496837cd5d6b2bc512bd13ecf631a7d68999fb546f6dd319a55f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Reviewed the full delivered 1280×720 frame. German narration matches the authored waking-up text and the blue figure matches the scene. All three dialogue lines fit with clearance above the quick menu. Both edge controls are contained. Visible controls are German; no unexpected overlays appear.",
+        "findings": [
+          {
+            "check": "glyphs",
+            "severity": "minor",
+            "region": "Bottom quick menu, SCHNELLSPEICHERN, approximately x=714–840, y=686–702",
+            "observed": "The label is recognizable, but its very small outlined lettering does not resolve clearly enough to verify individual glyph strokes confidently.",
+            "expected": "Every quick-menu label remains clearly readable in the delivered representation.",
+            "nextAction": "Provide a source-bound crop of this control, recording the original hash and crop bounds, to resolve readability."
+          }
+        ]
+      },
+      {
+        "locale": "de",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "de-02-first-aid.png",
+        "nativeSha256": "74d8f376f69d8b30199881c98653996962f1ae1c5cb7e5f2656b37d245004b83",
+        "hostedFile": "screenshot-webp-v1-de-2-74d8f376f69d8b30199881c98653996962f1ae1c5cb7e5f2656b37d245004b83-caed222589b94dbf4e8c08756916c47a1af55f08749fc67d14d571aa61856ae5-68176370-4d63-40fd-969a-d389bbd05db4.webp",
+        "hostedSha256": "caed222589b94dbf4e8c08756916c47a1af55f08749fc67d14d571aa61856ae5",
+        "reviewInputSha256": "e2ed5940724ae4cebaa31da3ea97f75ec8d0cf4bea47f0877ce49379742ea8ab",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Reviewed the full delivered 1280×720 frame. German narration matches the authored first-aid text; the beach scene includes the rabbit and blue figure. All three dialogue lines fit above the quick menu. Left and right edge controls are complete. Visible controls are German; no unexpected overlays appear.",
+        "findings": [
+          {
+            "check": "glyphs",
+            "severity": "minor",
+            "region": "Bottom quick menu, SCHNELLSPEICHERN, approximately x=714–840, y=686–702",
+            "observed": "The very small outlined lettering has poorly resolved fine strokes against the varying background. The label is recognizable, but detailed glyph readability remains uncertain.",
+            "expected": "Every quick-menu label remains clearly readable in the delivered representation.",
+            "nextAction": "Provide a source-bound crop of this control, recording the original hash and crop bounds, to resolve readability."
+          }
+        ]
+      },
+      {
+        "locale": "de",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "de-03-airport.png",
+        "nativeSha256": "9964d75e022f78a1c4a97e4a58a1901e55d1e4142e2373280675023ef177bfef",
+        "hostedFile": "screenshot-webp-v1-de-3-9964d75e022f78a1c4a97e4a58a1901e55d1e4142e2373280675023ef177bfef-782e8a67cefbe3f41bbfe76b747cf3e2628ef484859b0d714a930c32176a6e4d-13cd74a9-bedb-40c8-9d9b-e0c21fa49f24.webp",
+        "hostedSha256": "782e8a67cefbe3f41bbfe76b747cf3e2628ef484859b0d714a930c32176a6e4d",
+        "reviewInputSha256": "17617df1276d56c7298f3318b84c385acc47c6330dd04a5e35cbb12238e35139",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete 1280×720 prepared frame. Airport background matches the assigned scene. German dialogue and speaker label are legible; dialogue matches the supplied authored line. Text clears the quick menu, and controls fit both frame edges. No unexpected overlays. The very small quick-save label prevents complete glyph and control-text verification.",
+        "findings": [
+          {
+            "check": "glyphs",
+            "severity": "minor",
+            "region": "Bottom quick menu, quick-save control, approximately x=716–840, y=686–703.",
+            "observed": "The compressed label is too small to resolve every character confidently.",
+            "expected": "Every control label is fully readable and verifiably localized.",
+            "nextAction": "Provide a source-pixel crop of this control, recording the original source hash and crop bounds; recheck glyphs and exact label text."
+          }
+        ]
+      },
+      {
+        "locale": "de",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "de-04-airplane.png",
+        "nativeSha256": "055fc0e5c6808c97b839a4386651d41bb9d5d29bf02c8f1ae5853c3afaf1575c",
+        "hostedFile": "screenshot-webp-v1-de-4-055fc0e5c6808c97b839a4386651d41bb9d5d29bf02c8f1ae5853c3afaf1575c-a4c7820a592fbd6faea77a5b4c836c7d6d5c5bb82e4ba35367485bbf7e178982-a0a4ff71-27f3-4a41-8727-65a9f0969356.webp",
+        "hostedSha256": "a4c7820a592fbd6faea77a5b4c836c7d6d5c5bb82e4ba35367485bbf7e178982",
+        "reviewInputSha256": "11b7da6500360efbd7dd565689cd1e66881eea795bf62838710639e8acd4471a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete 1280×720 prepared frame. Airplane cabin matches the assigned scene. German narration matches the supplied authored text without visible pause tags. Its three lines fit with clearance above the quick menu; edge controls remain inside the frame. No unexpected overlays. The very small quick-save label remains unresolved.",
+        "findings": [
+          {
+            "check": "glyphs",
+            "severity": "minor",
+            "region": "Bottom quick menu, quick-save control, approximately x=716–840, y=686–703.",
+            "observed": "The tiny outlined label does not permit confident verification of every character against the cabin background.",
+            "expected": "Every control label is fully readable and verifiably localized.",
+            "nextAction": "Provide a source-pixel crop of this control, recording the original source hash and crop bounds; recheck glyphs and exact label text."
+          }
+        ]
+      },
+      {
+        "locale": "de",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "de-05-main-menu.png",
+        "nativeSha256": "7a03c31c066867a0d7048d6e39f8ca6f980d43be9197330190a1153917422b40",
+        "hostedFile": "screenshot-webp-v1-de-5-7a03c31c066867a0d7048d6e39f8ca6f980d43be9197330190a1153917422b40-68fa2f11286dea733e345ef4008e01908e2c5af8fb0e4cea7aa3714f96c46b12-b378a47f-c463-44d7-93ad-8dd5bb7c7cd0.webp",
+        "hostedSha256": "68fa2f11286dea733e345ef4008e01908e2c5af8fb0e4cea7aa3714f96c46b12",
+        "reviewInputSha256": "58a8a77e270f926a74bd4f024e77f6e4176987d049f57420cf8fbf16dd5fe21f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "de",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "de-06-language-settings.png",
+        "nativeSha256": "2ff6ce07308b8ff5b92437b4abfbf325b82c2b9f2923610a1d0c4e3e5d244f4d",
+        "hostedFile": "screenshot-webp-v1-de-6-2ff6ce07308b8ff5b92437b4abfbf325b82c2b9f2923610a1d0c4e3e5d244f4d-90893b0a437ea9974d3f0693196bb32a646a895bfbc102776e14c62526cb8ca8-97d7a211-2213-4b89-9b4b-beb380362059.webp",
+        "hostedSha256": "90893b0a437ea9974d3f0693196bb32a646a895bfbc102776e14c62526cb8ca8",
+        "reviewInputSha256": "de2639620d3c0e77d2befd806f2455a2fbb8120a3306f65d0bd95437b91ff9ba",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "ko-01-waking-up.png",
+        "nativeSha256": "1a506d77606b4e0b4cecbde619f20159e9aa903ea6376273d61a396638656716",
+        "hostedFile": "screenshot-webp-v1-ko-1-1a506d77606b4e0b4cecbde619f20159e9aa903ea6376273d61a396638656716-24d37c719aa6046c40d2ef8e2ae4937da49455ebafe435944c79127bbaf5b5a5-e3f0488f-c5ba-43a2-846f-83131908acf8.webp",
+        "hostedSha256": "24d37c719aa6046c40d2ef8e2ae4937da49455ebafe435944c79127bbaf5b5a5",
+        "reviewInputSha256": "cce5bde50c76e05f448a97208bacf434193f62b9f16b94ffbce524bcffa727eb",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "ko-02-first-aid.png",
+        "nativeSha256": "a288cf45ef7bac4de95dc09186a9c301c46011a5643f7449597169d20a8dc689",
+        "hostedFile": "screenshot-webp-v1-ko-2-a288cf45ef7bac4de95dc09186a9c301c46011a5643f7449597169d20a8dc689-6a6f20244f151b545834e27977c41e98a7550a841c484327e6ab33898ca0dadc-e7015318-1f98-4aa2-b1b7-70ad644fe99c.webp",
+        "hostedSha256": "6a6f20244f151b545834e27977c41e98a7550a841c484327e6ab33898ca0dadc",
+        "reviewInputSha256": "e1491ac24aaec3fbb266b504bffe41a16a04682db8e83c74cc870273bf842f76",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "ko-03-airport.png",
+        "nativeSha256": "33f556268d4560069b453f5d482ed6b77510b2c23e8f7389aa4b0b6b5f0caa7f",
+        "hostedFile": "screenshot-webp-v1-ko-3-33f556268d4560069b453f5d482ed6b77510b2c23e8f7389aa4b0b6b5f0caa7f-685698fb78abc3559220bb2780333736425c81b3f2b1004ddd7e9c90332ce7b5-65f4a51a-b10a-46fd-a174-d97cd3c7ce5c.webp",
+        "hostedSha256": "685698fb78abc3559220bb2780333736425c81b3f2b1004ddd7e9c90332ce7b5",
+        "reviewInputSha256": "9b0fbd2355d3163857c3730cc338c310c656866bdff4d3a6e7d53dc2e6bad20a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "ko-04-airplane.png",
+        "nativeSha256": "2f8c55fd0e368b496556f6ab8b6ce5d55f796f0fc9e7fc6212acde00fb94e095",
+        "hostedFile": "screenshot-webp-v1-ko-4-2f8c55fd0e368b496556f6ab8b6ce5d55f796f0fc9e7fc6212acde00fb94e095-07e5a2b8e17c12100e856f567d3d4b969a0a7c62f9cb925ec2597458d1e33737-d1f7ec83-99bf-4617-8ab4-a2bfcbd6e505.webp",
+        "hostedSha256": "07e5a2b8e17c12100e856f567d3d4b969a0a7c62f9cb925ec2597458d1e33737",
+        "reviewInputSha256": "e031ceb90783f8b6806ae328647ba4f3ef984d9ae8bc386a6598954cd91b8388",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "ko-05-main-menu.png",
+        "nativeSha256": "cee12ea5bd7bd697e8ecb2bc168c2f5c1fcd275ee2407d89e3577ed1fe7a323a",
+        "hostedFile": "screenshot-webp-v1-ko-5-cee12ea5bd7bd697e8ecb2bc168c2f5c1fcd275ee2407d89e3577ed1fe7a323a-e81d326b9d494ebb4bc30409f2a5e00cfd209d6f4d2f9f90e568bb1ca9dd4ce7-a7a5ce70-64c7-4104-a040-b7f702a92c24.webp",
+        "hostedSha256": "e81d326b9d494ebb4bc30409f2a5e00cfd209d6f4d2f9f90e568bb1ca9dd4ce7",
+        "reviewInputSha256": "40c5db9af82b898df9618a133572017147f0997502da958b8c34188e24bf72eb",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ko",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "ko-06-language-settings.png",
+        "nativeSha256": "1e3cb3d1a17a84d85ca3ab869df2ae20b3a4e7fed1df443ec3945689f8e95d49",
+        "hostedFile": "screenshot-webp-v1-ko-6-1e3cb3d1a17a84d85ca3ab869df2ae20b3a4e7fed1df443ec3945689f8e95d49-20bd71b390f531d980b99c285e7ce08a880105140bc9f52c62531d9870bccddd-663d4bce-6953-4a5a-bb71-d9038b6bbedc.webp",
+        "hostedSha256": "20bd71b390f531d980b99c285e7ce08a880105140bc9f52c62531d9870bccddd",
+        "reviewInputSha256": "9e6e3f65369713775d6602acc880d7de071f410efe70c4322db29957940f23c3",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "fr-01-waking-up.png",
+        "nativeSha256": "249d4701dda1431fddd3d6d2be1cdfcb5df200739ae929a131a06f564d1ded87",
+        "hostedFile": "screenshot-webp-v1-fr-1-249d4701dda1431fddd3d6d2be1cdfcb5df200739ae929a131a06f564d1ded87-b64322ed4b98d6d521e7054c5a73e12174c724c85742a2a9571a0109929bdb3d-9b5bb1e8-87b6-4335-8a00-2166f3b3c225.webp",
+        "hostedSha256": "b64322ed4b98d6d521e7054c5a73e12174c724c85742a2a9571a0109929bdb3d",
+        "reviewInputSha256": "34875513bef31535bec2211d188a62d413bdfc26be02413ed8e39ff7f42a0e2f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "fr-02-first-aid.png",
+        "nativeSha256": "12ca96aa391db451278ca3a39d851cad4a6297f9823d877237877ae2a07f76bc",
+        "hostedFile": "screenshot-webp-v1-fr-2-12ca96aa391db451278ca3a39d851cad4a6297f9823d877237877ae2a07f76bc-b8881822b07c8633f95277e2bbab1bfa400605fb1d27c488073120d2f607a69d-85dfbf89-fed0-4361-b853-6499ec962b45.webp",
+        "hostedSha256": "b8881822b07c8633f95277e2bbab1bfa400605fb1d27c488073120d2f607a69d",
+        "reviewInputSha256": "bf9b2b15ffb5778558e3d4344a49f26974d2e0b3b624af6635720fdf6bca8173",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "fr-03-airport.png",
+        "nativeSha256": "e1fb7c760457346015b148f6eb28d6ac395afff1d3b1221a8e3b84face1d1a71",
+        "hostedFile": "screenshot-webp-v1-fr-3-e1fb7c760457346015b148f6eb28d6ac395afff1d3b1221a8e3b84face1d1a71-107a2c618357f8a3645ae6c15cf632dfd187be56c5b186153e3222e6f197b413-6834c1c1-f9f5-469b-b42d-931631e2774a.webp",
+        "hostedSha256": "107a2c618357f8a3645ae6c15cf632dfd187be56c5b186153e3222e6f197b413",
+        "reviewInputSha256": "316cf458e02efb89292ccea4b925015faa765ba9c5befe154beca80c02d4f263",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "fr-04-airplane.png",
+        "nativeSha256": "a0ffb5e1435566fe75e215c89e611457f0c979b7f108e695f19a1e3be1289425",
+        "hostedFile": "screenshot-webp-v1-fr-4-a0ffb5e1435566fe75e215c89e611457f0c979b7f108e695f19a1e3be1289425-98771653aead572f912c457c4e2d2a0132766594945d3ff3852b5aebbe7e954c-4f987e3a-2c57-4335-8641-6653ff520b96.webp",
+        "hostedSha256": "98771653aead572f912c457c4e2d2a0132766594945d3ff3852b5aebbe7e954c",
+        "reviewInputSha256": "6e0af69792e2b864bf411c0d451e523069a2dc608d70747c05c02e974bd31fb3",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "fr-05-main-menu.png",
+        "nativeSha256": "29ea90b684f04c797aaca676c56bad19b546e96f074f95ae37ef00de7694731f",
+        "hostedFile": "screenshot-webp-v1-fr-5-29ea90b684f04c797aaca676c56bad19b546e96f074f95ae37ef00de7694731f-1775411217fb917fbd235661c818753e4cf88f90f7942bc4d33506da28c0f2e4-96af2767-0175-4050-b0aa-b3582df41b7f.webp",
+        "hostedSha256": "1775411217fb917fbd235661c818753e4cf88f90f7942bc4d33506da28c0f2e4",
+        "reviewInputSha256": "52fd39d24c5dbd89b6fb3706e12ab344b9092229b6afdd969b2b5e4446f8a9dc",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fr",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "fr-06-language-settings.png",
+        "nativeSha256": "70ed2acec72256673007d1e8a0f53ec76e569b58eaca59aeac759a0921653a71",
+        "hostedFile": "screenshot-webp-v1-fr-6-70ed2acec72256673007d1e8a0f53ec76e569b58eaca59aeac759a0921653a71-1e10e67e462572231731c759b1248cb50d15e4c4e98bc7a7b53674bd13853018-5d10d91b-2570-482d-affe-edde2f89b6e4.webp",
+        "hostedSha256": "1e10e67e462572231731c759b1248cb50d15e4c4e98bc7a7b53674bd13853018",
+        "reviewInputSha256": "11d6bc95018962275b305be1d4c5cfbaf60ec508a14c17c293288295514847f4",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "tr-01-waking-up.png",
+        "nativeSha256": "eff471db35982b7d2ed047a5e30761d5b4c81f62f88bdb8f948727626f50f9f5",
+        "hostedFile": "screenshot-webp-v1-tr-1-eff471db35982b7d2ed047a5e30761d5b4c81f62f88bdb8f948727626f50f9f5-12cdb9f3683f9a7cf84138cf46ed28cc5f4e224e77950b11dfdb7b6e5c97d6ff-fa131a49-61ad-4c90-ae80-c29453037f65.webp",
+        "hostedSha256": "12cdb9f3683f9a7cf84138cf46ed28cc5f4e224e77950b11dfdb7b6e5c97d6ff",
+        "reviewInputSha256": "de234f8b00becedacb64973b228e3afd4ad256d0921f86792916a93d25b12dbb",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "tr-02-first-aid.png",
+        "nativeSha256": "7950f82bf5e3fee1536b0aeb70337aca925a18a01f8b38b335b47ff1ccbca55a",
+        "hostedFile": "screenshot-webp-v1-tr-2-7950f82bf5e3fee1536b0aeb70337aca925a18a01f8b38b335b47ff1ccbca55a-71360a4bc9ba507dd9657202bc655d44209a9dcb376d2d50be126b556f918b5d-2832399b-5586-4312-8bca-d89673a05a6b.webp",
+        "hostedSha256": "71360a4bc9ba507dd9657202bc655d44209a9dcb376d2d50be126b556f918b5d",
+        "reviewInputSha256": "2ac7325ed9f607ac2f722f00f3959ffc657476fae95267b89f085109b05905c6",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "tr-03-airport.png",
+        "nativeSha256": "52eb9164185e79f83c684f0db63afe663c1d9ab25475a56ac6c0ad3d5465747a",
+        "hostedFile": "screenshot-webp-v1-tr-3-52eb9164185e79f83c684f0db63afe663c1d9ab25475a56ac6c0ad3d5465747a-feea3cb539d9b8387285c02c5552a63c769d1b260d16b90ffaf6e76081f0112c-c00271ae-e574-42ab-9877-16873bd0973b.webp",
+        "hostedSha256": "feea3cb539d9b8387285c02c5552a63c769d1b260d16b90ffaf6e76081f0112c",
+        "reviewInputSha256": "733588da02fea2ed09b996d2b06c9fa069001999c4764c48c8139713b127c651",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "tr-04-airplane.png",
+        "nativeSha256": "80ae0d16f9bce39b06c081a354e5271fe79d2457766026c67a6143381b423884",
+        "hostedFile": "screenshot-webp-v1-tr-4-80ae0d16f9bce39b06c081a354e5271fe79d2457766026c67a6143381b423884-51c0ffca0e47db13f1db8300ffd18e82fe32f169433dbd4276e0804067c43d48-50f75490-b8fa-499b-aad9-d07c99f76616.webp",
+        "hostedSha256": "51c0ffca0e47db13f1db8300ffd18e82fe32f169433dbd4276e0804067c43d48",
+        "reviewInputSha256": "ceef390b3ac6309c3a9d5f4fdd8cd781969a45ba4b0ce479318b8683c9fc1bea",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "tr-05-main-menu.png",
+        "nativeSha256": "ca1306c3684f8ef52848098a0e45a14add523277b6522313d41c9b2839a45662",
+        "hostedFile": "screenshot-webp-v1-tr-5-ca1306c3684f8ef52848098a0e45a14add523277b6522313d41c9b2839a45662-44796806ad665be2e9d7e9ccbf18a36ffa7f68b25326ffaf7eba3ad53fdebd61-e590ef2e-6a9f-4f66-9ae6-20813b8280dd.webp",
+        "hostedSha256": "44796806ad665be2e9d7e9ccbf18a36ffa7f68b25326ffaf7eba3ad53fdebd61",
+        "reviewInputSha256": "e5abf7a424c7a95d3bf560dadc9e705a79dfdf79f9124afffdd07fb00f48883b",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "tr",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "tr-06-language-settings.png",
+        "nativeSha256": "2269bb891faa5f5d900ebf5758eebe09c3f46c0339d2361c75176c8bee7cc001",
+        "hostedFile": "screenshot-webp-v1-tr-6-2269bb891faa5f5d900ebf5758eebe09c3f46c0339d2361c75176c8bee7cc001-a81bff9eb506c6baf1e2ce131aeb0cdccf984f96bec600fd9c89d5e4c7eee838-ee4c242a-ecc2-48be-ae8e-cd7f5d4b21a7.webp",
+        "hostedSha256": "a81bff9eb506c6baf1e2ce131aeb0cdccf984f96bec600fd9c89d5e4c7eee838",
+        "reviewInputSha256": "13b79921653efc28dcc8eebfd93cb0643cd7e3ada54988ddbb4fc14e83d1e37d",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "pl-01-waking-up.png",
+        "nativeSha256": "f9ae550590a30098f355f2525e5440f0e1b6c2b7b40fd8c0f5212a6d6b5e35db",
+        "hostedFile": "screenshot-webp-v1-pl-1-f9ae550590a30098f355f2525e5440f0e1b6c2b7b40fd8c0f5212a6d6b5e35db-ba1dbff26e3f4e85182e28365b1dba35b7a60c2a03e9e22aa7d1b8d368809273-e48334cc-f6c4-4db5-aea3-89530205b7ea.webp",
+        "hostedSha256": "ba1dbff26e3f4e85182e28365b1dba35b7a60c2a03e9e22aa7d1b8d368809273",
+        "reviewInputSha256": "04833e4db6f84a5c0b311019b1c8afbdc396b01257cf3556b1f4aa2e3130f2cc",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "pl-02-first-aid.png",
+        "nativeSha256": "139f0e9282db6dc0a2413282272e6541fac6347989f92ed0b5c95e5289af03d3",
+        "hostedFile": "screenshot-webp-v1-pl-2-139f0e9282db6dc0a2413282272e6541fac6347989f92ed0b5c95e5289af03d3-8e3f8d30d5b569603195de56dea0e7c4bedb068572b8bf63f15a6b2b233e4458-8ea62382-d314-4ffa-9292-fa47b8a25bbf.webp",
+        "hostedSha256": "8e3f8d30d5b569603195de56dea0e7c4bedb068572b8bf63f15a6b2b233e4458",
+        "reviewInputSha256": "f43ad866f9296accad36d2266934231cd8ce9f156bd3dd4a1d53bafc62fcba09",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "pl-03-airport.png",
+        "nativeSha256": "8a0ab2b7717d504651e52852dfe8e498d4c3549befc038e6da56fbfe3516a7a3",
+        "hostedFile": "screenshot-webp-v1-pl-3-8a0ab2b7717d504651e52852dfe8e498d4c3549befc038e6da56fbfe3516a7a3-dd0275999196783fc3ed2475ddc99b7f5320dcb04b8f684ddb1f1097594e73f3-b18cb973-d5dc-44b8-8aac-dbd6f3c9d47d.webp",
+        "hostedSha256": "dd0275999196783fc3ed2475ddc99b7f5320dcb04b8f684ddb1f1097594e73f3",
+        "reviewInputSha256": "1b9389dafe92d2d515067d986f7a0337bf066fbdec9f31ef5287e540dd19c361",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "pl-04-airplane.png",
+        "nativeSha256": "ef5d0f23d04f4531b733cd9cc8e9981996e0a1ebb0baa3e199eaf7f7ffa349cb",
+        "hostedFile": "screenshot-webp-v1-pl-4-ef5d0f23d04f4531b733cd9cc8e9981996e0a1ebb0baa3e199eaf7f7ffa349cb-0ef674ae02059a4c47d706ae93241466695a2f4b3ba4301956c4d11abb7be63d-5a8ec520-796b-469c-b131-53e32291d665.webp",
+        "hostedSha256": "0ef674ae02059a4c47d706ae93241466695a2f4b3ba4301956c4d11abb7be63d",
+        "reviewInputSha256": "45b6a44ab995b2b7dfcad9f1243362be60a1367377ce91249343273be8b0c93a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "pl-05-main-menu.png",
+        "nativeSha256": "7ac746a5b16d3daf9445aee13d87a8e19c4038a3e2eb208c3ef52036ca094482",
+        "hostedFile": "screenshot-webp-v1-pl-5-7ac746a5b16d3daf9445aee13d87a8e19c4038a3e2eb208c3ef52036ca094482-6bf244c95fbf3e6b58d22182d88408d8a0473ea6bdb87f05c9e310ce3dc38844-7cd821b5-2831-4771-b3a9-8247e7cde4e7.webp",
+        "hostedSha256": "6bf244c95fbf3e6b58d22182d88408d8a0473ea6bdb87f05c9e310ce3dc38844",
+        "reviewInputSha256": "73d8538fb448b7163fe89f39b7cec3f5a140bc99ab4a4e3898bf199cfba30bc8",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "pl",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "pl-06-language-settings.png",
+        "nativeSha256": "61704e633f725dbb019636ff73069dc4fca88a40d350a7dc23eb2eeeb7093257",
+        "hostedFile": "screenshot-webp-v1-pl-6-61704e633f725dbb019636ff73069dc4fca88a40d350a7dc23eb2eeeb7093257-d99d5812c80a4e8c1babd437bb8998d3911c13dfcd869472a579dca53a5e16b0-c96792df-27ab-4cb5-a997-56efa247b4f9.webp",
+        "hostedSha256": "d99d5812c80a4e8c1babd437bb8998d3911c13dfcd869472a579dca53a5e16b0",
+        "reviewInputSha256": "fbca42885812de08fb711797972dfbe5de85aa18a59a09f222ae22b952d7cf6c",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "it-01-waking-up.png",
+        "nativeSha256": "bfbc6bb2c86ac5f2e8da85dbd61044efb22707ecebfd1f6c35033451105969ae",
+        "hostedFile": "screenshot-webp-v1-it-1-bfbc6bb2c86ac5f2e8da85dbd61044efb22707ecebfd1f6c35033451105969ae-e788383d0ddb3d8a1da4f20f88bc83060a4128ee21fbbfd443c57ea8032ae71a-b8d08474-fefb-4769-8ab1-91f2d3c9c1f5.webp",
+        "hostedSha256": "e788383d0ddb3d8a1da4f20f88bc83060a4128ee21fbbfd443c57ea8032ae71a",
+        "reviewInputSha256": "6c619cbfa6c7d27037e71d48f2897f23c78b526dd40db0efc729e61696570cac",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "it-02-first-aid.png",
+        "nativeSha256": "156874ce62b096e910e146d64104e8cb52543816c8087ff1dbcd253a33e1377c",
+        "hostedFile": "screenshot-webp-v1-it-2-156874ce62b096e910e146d64104e8cb52543816c8087ff1dbcd253a33e1377c-ed375640d70fb76345500ac57d9642e94e47df23ca6a527b528f9bc491b860b4-cb49888f-f00a-4630-b4f5-73b396ab0e2d.webp",
+        "hostedSha256": "ed375640d70fb76345500ac57d9642e94e47df23ca6a527b528f9bc491b860b4",
+        "reviewInputSha256": "3c6a05c72784dd647679a31de08e03665a87d8bf8a663c6c46324778eec1d0f8",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "it-03-airport.png",
+        "nativeSha256": "f71911f3fbfc1c16e0df750a833ea9456eb4b519bb395c9acd541e2d98425be9",
+        "hostedFile": "screenshot-webp-v1-it-3-f71911f3fbfc1c16e0df750a833ea9456eb4b519bb395c9acd541e2d98425be9-0a1fc2f29d02707f2c3baf2d33b115d352774d4e008a8b71fb99231f851f289c-d2bd941b-e05f-4906-b69a-48718186e82f.webp",
+        "hostedSha256": "0a1fc2f29d02707f2c3baf2d33b115d352774d4e008a8b71fb99231f851f289c",
+        "reviewInputSha256": "971f29fe885470066e57dc93fd47c1b9c0b4027d7ee337e3ef640bd5fdeb7736",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "it-04-airplane.png",
+        "nativeSha256": "497dfc0015ddb61c3ab0f6468aebca89f7880c26928c06cdf76554a5ee354497",
+        "hostedFile": "screenshot-webp-v1-it-4-497dfc0015ddb61c3ab0f6468aebca89f7880c26928c06cdf76554a5ee354497-1af44ea54247cd39491307206b584a46ce4dadab422916dab24052e2a5768a29-7571bd91-e672-45c4-bef6-ea4169473df5.webp",
+        "hostedSha256": "1af44ea54247cd39491307206b584a46ce4dadab422916dab24052e2a5768a29",
+        "reviewInputSha256": "75d6f84ca77c06b3aa2171b1724994f94d2cc7bbf4636c2dedcb17dbc600baa5",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "it-05-main-menu.png",
+        "nativeSha256": "e47da74ffb79638726951b074c2fbf40a919c046edbf3cc7a43f06bd23adda3d",
+        "hostedFile": "screenshot-webp-v1-it-5-e47da74ffb79638726951b074c2fbf40a919c046edbf3cc7a43f06bd23adda3d-b15472eff8fc4fcb675e9c220b9c602c12a073f09677c9ec5302efca6cfcfef8-15f3a044-0b76-416b-8a54-679e9ed3e349.webp",
+        "hostedSha256": "b15472eff8fc4fcb675e9c220b9c602c12a073f09677c9ec5302efca6cfcfef8",
+        "reviewInputSha256": "f5b105aa7f04eb0cf5379aae4e91b369b0f94071067115424642cc054da13ad5",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "it",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "it-06-language-settings.png",
+        "nativeSha256": "68cc9694190c6c9453fd123ced8e1613f7c8fb7ddc118be86cc00562624ee140",
+        "hostedFile": "screenshot-webp-v1-it-6-68cc9694190c6c9453fd123ced8e1613f7c8fb7ddc118be86cc00562624ee140-315c788b1d50cddfbb9882948c0b72ec29fc4a580af049fb023aeaa72837498e-2433686d-af35-47a3-8549-3d2b27359aff.webp",
+        "hostedSha256": "315c788b1d50cddfbb9882948c0b72ec29fc4a580af049fb023aeaa72837498e",
+        "reviewInputSha256": "da58b69784b08afd71e250ce40ff2656d2be1f9d1d289cf3127db7057b75fd65",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "th-01-waking-up.png",
+        "nativeSha256": "86e964d32b9cd940717c962bafc1b7c3736980c51318b08427f1791c24830ebf",
+        "hostedFile": "screenshot-webp-v1-th-1-86e964d32b9cd940717c962bafc1b7c3736980c51318b08427f1791c24830ebf-6072c7f882ac7fa46bc2817a10057eff8e6c0f722525147c9509c1e57f030ed8-0207652d-f0d3-4419-be3e-c74bc3047f8b.webp",
+        "hostedSha256": "6072c7f882ac7fa46bc2817a10057eff8e6c0f722525147c9509c1e57f030ed8",
+        "reviewInputSha256": "d9ca6024e4614b7bf95f178451c9dd39c8b24abf9515e262c24ebd06196eea20",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "th-02-first-aid.png",
+        "nativeSha256": "adc90e6548374d39f6fc6bc0b4a99e2aa76d7066e2bba42745f1852d41387246",
+        "hostedFile": "screenshot-webp-v1-th-2-adc90e6548374d39f6fc6bc0b4a99e2aa76d7066e2bba42745f1852d41387246-eba229aa2297c14b2af77c733cdf38c94715e39e7c27af4397f9f695d790251f-2d7341bf-31c5-4c58-bd81-3349fbc5341c.webp",
+        "hostedSha256": "eba229aa2297c14b2af77c733cdf38c94715e39e7c27af4397f9f695d790251f",
+        "reviewInputSha256": "c48048d1191757855fc49f3a4a954ffa13687d3ee212ca143efccc12c39c3c65",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "th-03-airport.png",
+        "nativeSha256": "e84ac0154c4dc7bc58a99920db5eaa8270401300ab19fcfb6c775712e3d92817",
+        "hostedFile": "screenshot-webp-v1-th-3-e84ac0154c4dc7bc58a99920db5eaa8270401300ab19fcfb6c775712e3d92817-f2548b8b27e097e2d872a3872b1faba4fcd46fc007649b7ddb3b10750bdc98de-19b09ea2-8b14-4e0a-904d-ea78c061f2b6.webp",
+        "hostedSha256": "f2548b8b27e097e2d872a3872b1faba4fcd46fc007649b7ddb3b10750bdc98de",
+        "reviewInputSha256": "d849d43dfde90da48b585d326bbda108cb317a4a8113f4e585e837e4d20c566c",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "th-04-airplane.png",
+        "nativeSha256": "e0a67e883ab196c2c223afab6ceb4175c608168d6331f1c97dbd6d233907ed77",
+        "hostedFile": "screenshot-webp-v1-th-4-e0a67e883ab196c2c223afab6ceb4175c608168d6331f1c97dbd6d233907ed77-3762bc982b1c491b9d01ef8e5dec52fd9dbde07b5107160bffeadc67ac34f48f-9f0ff9b2-9b0e-4b89-a07d-69bad42b2ffa.webp",
+        "hostedSha256": "3762bc982b1c491b9d01ef8e5dec52fd9dbde07b5107160bffeadc67ac34f48f",
+        "reviewInputSha256": "646a4fca3496c3114ed9696a192742c59957a9e05ad71d07f781e6241b3ac637",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "th-05-main-menu.png",
+        "nativeSha256": "943dc22834824ebb7853a77aec614f07ab99f53e6cfbacb48b8be8e60bc3ade5",
+        "hostedFile": "screenshot-webp-v1-th-5-943dc22834824ebb7853a77aec614f07ab99f53e6cfbacb48b8be8e60bc3ade5-86967e9455185b20aaef029c10bb255c5d7ee3f94a47ca9981d39f7a2618c87f-bae166a3-07a1-4540-b3da-2fad9f0a5fab.webp",
+        "hostedSha256": "86967e9455185b20aaef029c10bb255c5d7ee3f94a47ca9981d39f7a2618c87f",
+        "reviewInputSha256": "58e5090253b909a36bcfd5b2fd229c6e25087f2da512649b67c104994cac3d89",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "th",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "th-06-language-settings.png",
+        "nativeSha256": "a3c18dc6f2183c48057f3e93e4fbed9d5af4d23214b0ca7db116d3a69fe99489",
+        "hostedFile": "screenshot-webp-v1-th-6-a3c18dc6f2183c48057f3e93e4fbed9d5af4d23214b0ca7db116d3a69fe99489-3ade14a83a4283f939dad40d5abd62b13b8c209fda653d497b319cb0254a6843-6dba1b25-740e-4af3-8933-ad059ac76f92.webp",
+        "hostedSha256": "3ade14a83a4283f939dad40d5abd62b13b8c209fda653d497b319cb0254a6843",
+        "reviewInputSha256": "5edc9d07001940a5cbcffb05252006664ea2eebab6d7951161d8bb429a808ecd",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Top navigation, settings tabs, catalog columns and bottom tooltip fit without visible overlap or truncation. ภาษา and ตั้งค่า match the supplied text. Visible original catalog names and new English catalog names are permitted. The third sidebar tab has substantially smaller text whose exact Thai marks cannot be verified confidently. No unexpected overlays are visible.",
+        "findings": [
+          {
+            "check": "glyphs/content",
+            "severity": "minor",
+            "region": "Third left-sidebar tab; label approximately x=24–204, y=488–506 in the prepared image.",
+            "observed": "The small Thai label cannot be resolved confidently enough to verify every character and combining mark.",
+            "expected": "The complete settings-tab label must be readable with intact Thai vowel signs and tone marks.",
+            "nextAction": "Provide a source-bound native-pixel crop of this tab, recording the original source hash and crop bounds, then verify the exact label and marks."
+          }
+        ]
+      },
+      {
+        "locale": "vi",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "vi-01-waking-up.png",
+        "nativeSha256": "4cd1c7770d0cf57e9bdf0f30a69a5ff8cb7ce8fbfa8a2ff0954ecd023b6efacc",
+        "hostedFile": "screenshot-webp-v1-vi-1-4cd1c7770d0cf57e9bdf0f30a69a5ff8cb7ce8fbfa8a2ff0954ecd023b6efacc-ddc416e9a1429f1171533adfb23109d22daad27fdd6666ab0d9104b6824b209e-d43a7212-8d32-452f-9eff-7df49f8625a4.webp",
+        "hostedSha256": "ddc416e9a1429f1171533adfb23109d22daad27fdd6666ab0d9104b6824b209e",
+        "reviewInputSha256": "e42baa3ac1422c8f593e259637e75452c9f2d41602f9b9e73cc56bfb29fbb90e",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "vi",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "vi-02-first-aid.png",
+        "nativeSha256": "b4f50fa320c78e334351ff89d8b8a2236433b8aa49a3cedb8a943dd70ba8a54c",
+        "hostedFile": "screenshot-webp-v1-vi-2-b4f50fa320c78e334351ff89d8b8a2236433b8aa49a3cedb8a943dd70ba8a54c-1c8a19e4df791283046e333536902a44bf11283584a8b7b23c25a0a36f0ac027-1bc342d7-dc53-4b0c-bc81-d9ed84e0ef16.webp",
+        "hostedSha256": "1c8a19e4df791283046e333536902a44bf11283584a8b7b23c25a0a36f0ac027",
+        "reviewInputSha256": "8ada21846e40ccc33f8d8e75910287d4695439e2f85173dd9a9aca51d9f3afea",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "vi",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "vi-03-airport.png",
+        "nativeSha256": "d630840968a0d08e49f68872b12389574def195110fcd5ad54a0b3d12f203712",
+        "hostedFile": "screenshot-webp-v1-vi-3-d630840968a0d08e49f68872b12389574def195110fcd5ad54a0b3d12f203712-44bc728537ed9fba40fa73c26562d4cacd7c6a49bf21ff04c0663ef27eacada7-035bf3ea-b813-4e52-ac32-50e7d2ef2023.webp",
+        "hostedSha256": "44bc728537ed9fba40fa73c26562d4cacd7c6a49bf21ff04c0663ef27eacada7",
+        "reviewInputSha256": "296efe03134c40988d6458c8cb8bc82f9a8b913fed165404cd9c1a0917fb14de",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "vi",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "vi-04-airplane.png",
+        "nativeSha256": "81795336753ccec899654ab4f21e3294b2cb862a1808801f6aa0fd0522edecbc",
+        "hostedFile": "screenshot-webp-v1-vi-4-81795336753ccec899654ab4f21e3294b2cb862a1808801f6aa0fd0522edecbc-7bae4b86d4add41fef6c59ef7591cff17911f8ef34807053f6f879f69f66b45d-087a4568-912a-4d22-a1c1-1d305095aff0.webp",
+        "hostedSha256": "7bae4b86d4add41fef6c59ef7591cff17911f8ef34807053f6f879f69f66b45d",
+        "reviewInputSha256": "f37240a9e5604c6b36790a2cf2123233227ec0ec29fdde0c1ad45ef2f7f65dc6",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "vi",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "vi-05-main-menu.png",
+        "nativeSha256": "c80a9eb3e5ba7e4c437275f96b336d6a089060de13e8326ee81581ee74ccbc2e",
+        "hostedFile": "screenshot-webp-v1-vi-5-c80a9eb3e5ba7e4c437275f96b336d6a089060de13e8326ee81581ee74ccbc2e-9c018f4c469db090907f20ca9d6f28675f878128dd3a2a77de86c077f4d9b6a0-eb1aa0a3-6d84-431f-87ee-27433cb2446e.webp",
+        "hostedSha256": "9c018f4c469db090907f20ca9d6f28675f878128dd3a2a77de86c077f4d9b6a0",
+        "reviewInputSha256": "b7b4d625eb53736ce1f5bfb09a3652efdbdd54032e29072e5649f408c7032e1a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "vi",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "vi-06-language-settings.png",
+        "nativeSha256": "0da3778da2d162bcafd0e96442426073ecf2e5fb42ac0139ed22297c92715817",
+        "hostedFile": "screenshot-webp-v1-vi-6-0da3778da2d162bcafd0e96442426073ecf2e5fb42ac0139ed22297c92715817-63047e6ae65d40a68783773a49bbd31ecf7488114feb6a49a5d8bd7dbed6db39-24352131-467b-4fbb-a75f-55736854f9cc.webp",
+        "hostedSha256": "63047e6ae65d40a68783773a49bbd31ecf7488114feb6a49a5d8bd7dbed6db39",
+        "reviewInputSha256": "82526147fda9a23c8412419077d59c81626878ac649627d2d43e7de635dd7e29",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Settings title, sidebar tabs, tooltip and visible catalog entries fit their fields. “Ngôn ngữ” and “Tùy chọn” match the checkpoint. Original catalog names and English names for new entries are consistent with instructions. The small three-line navigation label requires closer evidence. No unexpected overlays.",
+        "findings": [
+          {
+            "check": "glyphs/content",
+            "severity": "minor",
+            "region": "Top navigation, “Các tuyến truyện” button, approximately x714–846, y86–138",
+            "observed": "The three-line label is substantially smaller and fainter than neighboring controls. Its individual Vietnamese diacritics cannot be confidently verified in the delivered copy.",
+            "expected": "Every character and diacritic remains clearly readable and verifiable.",
+            "nextAction": "Provide a source-pixel crop of this button through the approved preparation helper, recording the original source hash and crop bounds, then re-review glyphs and exact label text."
+          }
+        ]
+      },
+      {
+        "locale": "id",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "id-01-waking-up.png",
+        "nativeSha256": "ead90369a09aae87ca3465a38c620a19249602ce7bf0ec69250ce632a0da4c5b",
+        "hostedFile": "screenshot-webp-v1-id-1-ead90369a09aae87ca3465a38c620a19249602ce7bf0ec69250ce632a0da4c5b-891f6ae98e5763e24bea1df37eadeed9aa6f34e86393cc715bec1ede5d10642c-9a367650-1a48-4bbe-b0fb-7645421d474f.webp",
+        "hostedSha256": "891f6ae98e5763e24bea1df37eadeed9aa6f34e86393cc715bec1ede5d10642c",
+        "reviewInputSha256": "83c0cd2ab7d4309ec2f4ed635ed6784a89530c7eff7fca6ae655d34b0f41c10f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "id",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "id-02-first-aid.png",
+        "nativeSha256": "dcabfd2edc381ef86ae0370cff088d3d7282e05b51cf2220511d00d329071a8b",
+        "hostedFile": "screenshot-webp-v1-id-2-dcabfd2edc381ef86ae0370cff088d3d7282e05b51cf2220511d00d329071a8b-f7648949108bdc4125cd8e05fb5ea96c493edea286336a5158d445b441d4014d-bc93b4cc-41b6-41ce-99b6-aec1118c3dec.webp",
+        "hostedSha256": "f7648949108bdc4125cd8e05fb5ea96c493edea286336a5158d445b441d4014d",
+        "reviewInputSha256": "a72fa341c8a252cfa550e57dbed859551a871ed2fa6171e24e6e7410fa54a995",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "id",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "id-03-airport.png",
+        "nativeSha256": "658461056eaa928c261ebc79e4d3cb0afa387ba72421430da2273983cc76665a",
+        "hostedFile": "screenshot-webp-v1-id-3-658461056eaa928c261ebc79e4d3cb0afa387ba72421430da2273983cc76665a-f7efa4af59ea00c39d0d7f4d5c8352faba10b1d9e8705526016eb0fb6531a117-e3d545f8-702d-4e1e-af33-a67aef4b2812.webp",
+        "hostedSha256": "f7efa4af59ea00c39d0d7f4d5c8352faba10b1d9e8705526016eb0fb6531a117",
+        "reviewInputSha256": "a0442bd7cd2d59ed3c10691bca76bf40d06c0d91ab9970af53c7e23179c9df3b",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "id",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "id-04-airplane.png",
+        "nativeSha256": "0da5e8e74d17b011765f8dfc57f043592c9b52143fb4218ad0531a2daeb69185",
+        "hostedFile": "screenshot-webp-v1-id-4-0da5e8e74d17b011765f8dfc57f043592c9b52143fb4218ad0531a2daeb69185-6eed3bbdcde9b062987792166d60860b52fae5e8798571c611aa766f9138db21-072b6311-e710-4c88-990f-ac44017264ab.webp",
+        "hostedSha256": "6eed3bbdcde9b062987792166d60860b52fae5e8798571c611aa766f9138db21",
+        "reviewInputSha256": "2206f0bacbae728bebc188dae6e446855f230dc707d122fb76622939b7cca48a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "id",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "id-05-main-menu.png",
+        "nativeSha256": "81c46dbb7749b850d8a0c6f7536f6f7838f0c7ba7c527c383992ddf1fdabd550",
+        "hostedFile": "screenshot-webp-v1-id-5-81c46dbb7749b850d8a0c6f7536f6f7838f0c7ba7c527c383992ddf1fdabd550-8ad6895a4f30b6334d99583b3e890c13193ca0429cf1532f90c4d23ab932e3b7-3b0f7ce2-c7ed-4f56-a959-d16965790762.webp",
+        "hostedSha256": "8ad6895a4f30b6334d99583b3e890c13193ca0429cf1532f90c4d23ab932e3b7",
+        "reviewInputSha256": "b457cd20638c5a319d319e1150944b9f2402fd0609eff377f3a3144944f9c283",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "id",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "id-06-language-settings.png",
+        "nativeSha256": "81189003aa9b9b12b5ad7779cd551d4ab1b460178331713ed5331220321d48a6",
+        "hostedFile": "screenshot-webp-v1-id-6-81189003aa9b9b12b5ad7779cd551d4ab1b460178331713ed5331220321d48a6-f6055c0f8557f32914850c2e5a6a3151ba66a18062e62e975a05cabc6108f745-5055acc7-15d5-4c24-ae88-73f8b4191792.webp",
+        "hostedSha256": "f6055c0f8557f32914850c2e5a6a3151ba66a18062e62e975a05cabc6108f745",
+        "reviewInputSha256": "327e85ec882bfaf78d8e92f1473c7b04b6272c0dc1db9a4a014e212c2ccff369",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "uk-01-waking-up.png",
+        "nativeSha256": "55c7932c49e04539696fc431568f4040b96c2f0cb7659347d5b78871f23b152d",
+        "hostedFile": "screenshot-webp-v1-uk-1-55c7932c49e04539696fc431568f4040b96c2f0cb7659347d5b78871f23b152d-f3388c41dee431db6442e0d48bd7be619f802dc875adbb1cac02a35c1ea5eaca-fee0cb63-0254-4952-803e-94bd3e27bd01.webp",
+        "hostedSha256": "f3388c41dee431db6442e0d48bd7be619f802dc875adbb1cac02a35c1ea5eaca",
+        "reviewInputSha256": "d128b49302e1760c73a6f7037fc38cf4d66334748bf57f1dc4a8b9377bd6b40f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "uk-02-first-aid.png",
+        "nativeSha256": "096db3a126da376399433395b711f76ec7cb03516d9a1a5a45d55a7e09f92cff",
+        "hostedFile": "screenshot-webp-v1-uk-2-096db3a126da376399433395b711f76ec7cb03516d9a1a5a45d55a7e09f92cff-535423fda5057c621c9bb830d27bb0afa866b2f8d72c238aa606c45687e64a88-fa184bf2-93f7-4b68-b892-9c7e3b94832e.webp",
+        "hostedSha256": "535423fda5057c621c9bb830d27bb0afa866b2f8d72c238aa606c45687e64a88",
+        "reviewInputSha256": "07ff2b988449fa9c2ec47d4b878a32d3c67f9793993fa6ec156bda5ba6455fd4",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "uk-03-airport.png",
+        "nativeSha256": "395201b5234f80477d28f9c31e5582dd06d498284c2a549c12b59218eec79a5e",
+        "hostedFile": "screenshot-webp-v1-uk-3-395201b5234f80477d28f9c31e5582dd06d498284c2a549c12b59218eec79a5e-9544fbab848f2746c972edb3cfa2058cace5ce45c2d025a5698d1000995f6e87-ca5201f4-5251-4a30-aa3e-3bae78412782.webp",
+        "hostedSha256": "9544fbab848f2746c972edb3cfa2058cace5ce45c2d025a5698d1000995f6e87",
+        "reviewInputSha256": "340082d85bff478e50cf9ccc1059ca2762c3c1cf7461ac97ca63ef503e6f20fe",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "uk-04-airplane.png",
+        "nativeSha256": "3720b4381d0c1e692e650da222cb480c4ba76c6f402f3713c53a5e35aaff7b50",
+        "hostedFile": "screenshot-webp-v1-uk-4-3720b4381d0c1e692e650da222cb480c4ba76c6f402f3713c53a5e35aaff7b50-1456cd9848de444ed65d997a299377947b3e140750d0492d71e5a8a8f6e071ad-ac79d8d4-3412-4f88-ae96-c356032ab482.webp",
+        "hostedSha256": "1456cd9848de444ed65d997a299377947b3e140750d0492d71e5a8a8f6e071ad",
+        "reviewInputSha256": "89eabd129b4db2ef3989aade2d61628e3310c48041233cd1189cc3d9eb0b6424",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "uk-05-main-menu.png",
+        "nativeSha256": "4596c41207cdcd5e9df83ba1f893bd6dd3faf47a304f390d433980617ac3b2b9",
+        "hostedFile": "screenshot-webp-v1-uk-5-4596c41207cdcd5e9df83ba1f893bd6dd3faf47a304f390d433980617ac3b2b9-fca379cba3aa05bd63809777ef1c119021d8a37965e6583747f38dadfd4f2749-139d970f-ee6e-4a80-86c2-8c2f4e7cdda4.webp",
+        "hostedSha256": "fca379cba3aa05bd63809777ef1c119021d8a37965e6583747f38dadfd4f2749",
+        "reviewInputSha256": "d859749fee087be6004775cd5422afcc7d59645f30738f810d2d5515a07756df",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "uk",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "uk-06-language-settings.png",
+        "nativeSha256": "5e28e1ad0245ecc925bb4bfcb7af09d172a5898cc4fa0e024df1f9e3e87e718a",
+        "hostedFile": "screenshot-webp-v1-uk-6-5e28e1ad0245ecc925bb4bfcb7af09d172a5898cc4fa0e024df1f9e3e87e718a-c63df343c75ee97c9e63d809a829edac03f2210f345f3011499ca9efc3c706a3-2ef6ab3d-7623-44d3-b50c-9eff3fcc7e25.webp",
+        "hostedSha256": "c63df343c75ee97c9e63d809a829edac03f2210f345f3011499ca9efc3c706a3",
+        "reviewInputSha256": "cfcf7f5452837215659878a56ecfce5a3ccdea85f76f095b27257074c5b9c5de",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ar",
+        "order": 1,
+        "direction": "rtl",
+        "nativeFile": "ar-01-waking-up.png",
+        "nativeSha256": "8fc18b47165bd143082e1cf3092055aed2c185ee35f53c7a29d8ac88d9e3b818",
+        "hostedFile": "screenshot-webp-v1-ar-1-8fc18b47165bd143082e1cf3092055aed2c185ee35f53c7a29d8ac88d9e3b818-111cd5a353bc52d26b9e0d82205e096697e93fa2914ac53183aeb1f8a0f13b74-f2793ec5-f1ff-439a-9d9d-e96d74a82b50.webp",
+        "hostedSha256": "111cd5a353bc52d26b9e0d82205e096697e93fa2914ac53183aeb1f8a0f13b74",
+        "reviewInputSha256": "d0e89026a1a489fa178c0caadbc2395fde721ff7b26fd5cae2661664d025ece2",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete 1280×720 prepared frame. The blue figure and narration match the waking-up scene and supplied Arabic line. Both narration lines share a right edge near x1165, including the shorter continuation. Arabic joining and punctuation appear correct. All quick-menu controls fit, including both frame edges, with ample dialogue clearance. No foreign overlays appear. No mixed Latin/digit runs are present; that scenario remains unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "ar",
+        "order": 2,
+        "direction": "rtl",
+        "nativeFile": "ar-02-first-aid.png",
+        "nativeSha256": "154c23cad27ae5d013a4452816f2f9bffaae7387df05168316c0f73d999cc217",
+        "hostedFile": "screenshot-webp-v1-ar-2-154c23cad27ae5d013a4452816f2f9bffaae7387df05168316c0f73d999cc217-03c058a65da85de7c3ac80e48308251eb6a7ba3bb6759db9748412d6a7bd1212-46a6d772-417e-4e1b-928b-8e78d04f01b9.webp",
+        "hostedSha256": "03c058a65da85de7c3ac80e48308251eb6a7ba3bb6759db9748412d6a7bd1212",
+        "reviewInputSha256": "db7d47c094eb03720746336d7f77feb224dba50d2de066df2f9b67910a9df411",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "needs-review",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete 1280×720 prepared frame. The beach scene includes the blue figure and rabbit, consistent with first aid. Both narration lines share a right edge near x1078; the short final line is right-aligned. Joining and punctuation otherwise appear correct. Quick-menu controls fit at both edges and remain clear of narration. No foreign overlays appear. No mixed Latin/digit runs are present.",
+        "findings": [
+          {
+            "check": "glyphs/content",
+            "severity": "minor",
+            "region": "Narration, first line, word immediately after بجوار; approximately x510–600, y520–560",
+            "observed": "The word appears to read جسدي, but the medial letter cannot be distinguished confidently from the supplied جسمي in this prepared copy.",
+            "expected": "The authored phrase is بجوار جسمي المنهك, with the word جسمي clearly readable.",
+            "nextAction": "Provide a source-bound crop of this word and neighboring text, recording original hash and crop bounds, to resolve the glyph and exact-text match."
+          }
+        ]
+      },
+      {
+        "locale": "ar",
+        "order": 3,
+        "direction": "rtl",
+        "nativeFile": "ar-03-airport.png",
+        "nativeSha256": "addeb9eb94df024d55dfd58dec177f82083e6129ea987b13caab2c6b8cd2af98",
+        "hostedFile": "screenshot-webp-v1-ar-3-addeb9eb94df024d55dfd58dec177f82083e6129ea987b13caab2c6b8cd2af98-fdcda42b6e9ef07eb03e961305155a096a20ae719ab635bbf8967cb8d32d25b3-f5a6ac81-37d8-413a-bbba-465a18db4dc9.webp",
+        "hostedSha256": "fdcda42b6e9ef07eb03e961305155a096a20ae719ab635bbf8967cb8d32d25b3",
+        "reviewInputSha256": "22e68b0e4cb10fbe1cdfe92a0f8681049d96fb755027d9318c5207126d97c183",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Airport background, speaker أنت and dialogue match the supplied Arabic scene. Both dialogue lines share a right edge near x1095; the shorter continuation remains right-aligned. Arabic joining, marks and punctuation are readable. Dialogue clears the quick menu, and both edge controls fit. All visible controls are Arabic; no overlays or contamination appear. No Latin/digit runs are present, so mixed-direction behavior is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "ar",
+        "order": 4,
+        "direction": "rtl",
+        "nativeFile": "ar-04-airplane.png",
+        "nativeSha256": "b4987ebbc790bbe8572b573cfa724e35f5099fd455f0588c613ea834a09a4eed",
+        "hostedFile": "screenshot-webp-v1-ar-4-b4987ebbc790bbe8572b573cfa724e35f5099fd455f0588c613ea834a09a4eed-a4cac786061edae69a09bfc0e63424bcbcbda1112e096056478a393ee6458d4b-3eca3799-3fba-48c0-b3fc-38c32bf678eb.webp",
+        "hostedSha256": "a4cac786061edae69a09bfc0e63424bcbcbda1112e096056478a393ee6458d4b",
+        "reviewInputSha256": "0a902757c064fc63e8bd18b333d5de63a4d867b8c2edb56f707847857b527358",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Airplane-cabin background and Arabic narration match the supplied scene, with pause tags absent. Both narration lines share a right edge near x1141; the shorter continuation remains right-aligned. Joining, diacritics and punctuation are readable. Narration clears the quick menu; localized controls fit at both frame edges. No overlays or contamination appear. No Latin/digit runs are present, so mixed-direction behavior is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "ar",
+        "order": 5,
+        "direction": "rtl",
+        "nativeFile": "ar-05-main-menu.png",
+        "nativeSha256": "bd085501ef9c17e43b0f45bfb838bcafc2505496ef5726c9aaabe24ac8d97fbc",
+        "hostedFile": "screenshot-webp-v1-ar-5-bd085501ef9c17e43b0f45bfb838bcafc2505496ef5726c9aaabe24ac8d97fbc-f59e7ae30e9b37852912f5a5ebb8367f2e9694fcec060fd0879f0799006b2436-7f11018f-26a6-4a32-bcdf-f71af63fb0cd.webp",
+        "hostedSha256": "f59e7ae30e9b37852912f5a5ebb8367f2e9694fcec060fd0879f0799006b2436",
+        "reviewInputSha256": "f0cb3dd026982153c5eb405e4638ddcec37de8fe65c95f75820b7148c40d07d4",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Reviewed the full prepared 1280×720 frame. Arabic main-menu labels, including ابدأ and الإعدادات, are readable, correctly joined and contained within their buttons. Centered single-line controls have adequate padding. Authored STRANDED branding and LTR version 0.5.2 remain intact. No overlays or clipping observed. No wrapped prose or inline mixed-direction sentence is present; those scenarios are unexercised here.",
+        "findings": []
+      },
+      {
+        "locale": "ar",
+        "order": 6,
+        "direction": "rtl",
+        "nativeFile": "ar-06-language-settings.png",
+        "nativeSha256": "6d7472756886c88cf13ebe858625a114032e60801016ae0cba88df5c958a0e9b",
+        "hostedFile": "screenshot-webp-v1-ar-6-6d7472756886c88cf13ebe858625a114032e60801016ae0cba88df5c958a0e9b-14ae54ca3bc883c923fbb1d92bb2554d98ffcd5b964bdf8c4607b753f5cae7a1-41a97bcf-3a9c-463f-9af0-1c22665b6714.webp",
+        "hostedSha256": "14ae54ca3bc883c923fbb1d92bb2554d98ffcd5b964bdf8c4607b753f5cae7a1",
+        "reviewInputSha256": "077c76e12902b443b93cb4117b64701244119c79c6a7b75d7535d2d4548a6afd",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Reviewed the full prepared 1280×720 frame. Arabic heading, navigation, settings tabs and tooltip are readable with correct joining and word order. Wrapped sidebar controls remain centered within their fields without clipping. The single-line tooltip ends at the right field edge near x1250, with its closing punctuation at the left. Visible original catalog labels and English-named additions retain their expected spelling and internal direction. The scrolling catalog is intentional. No contamination observed. Wrapped prose alignment and inline mixed-direction prose are unexercised here.",
+        "findings": []
+      },
+      {
+        "locale": "cs",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "cs-01-waking-up.png",
+        "nativeSha256": "fb039199e4201939ff82a962752882d43ce0b0c573f97e5e0a7dc089ac3567fb",
+        "hostedFile": "screenshot-webp-v1-cs-1-fb039199e4201939ff82a962752882d43ce0b0c573f97e5e0a7dc089ac3567fb-e1c22e6a734e585562fe2ef8b7668902bd68dcce1992fdf81a68e511b5538390-3686bca5-5b0b-4679-a24d-cb69ee8c3b78.webp",
+        "hostedSha256": "e1c22e6a734e585562fe2ef8b7668902bd68dcce1992fdf81a68e511b5538390",
+        "reviewInputSha256": "7938a3a25c87e6d2563df58de82b4976f693eed67ba9d9b34468387fa8c0822c",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "cs",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "cs-02-first-aid.png",
+        "nativeSha256": "85bb2d9aafe919b71f07b58d7853b1fb719b8c3986655bf3c53b2e153f50f42e",
+        "hostedFile": "screenshot-webp-v1-cs-2-85bb2d9aafe919b71f07b58d7853b1fb719b8c3986655bf3c53b2e153f50f42e-38059185603e12d2247f6845f339c2ca2a6b7803f2ea062ca95d64f14590ef6b-7480e242-efb8-488f-8ddb-cfa0f3e7077b.webp",
+        "hostedSha256": "38059185603e12d2247f6845f339c2ca2a6b7803f2ea062ca95d64f14590ef6b",
+        "reviewInputSha256": "aad515655062dc95e5bf099071ff927d9b0af940e6cf76f2a5d73366b23ea951",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "cs",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "cs-03-airport.png",
+        "nativeSha256": "6b2b3513e06004d376ebeb842d6043813da5420106bd53f4f4a4d6f07b0ded27",
+        "hostedFile": "screenshot-webp-v1-cs-3-6b2b3513e06004d376ebeb842d6043813da5420106bd53f4f4a4d6f07b0ded27-bc363b561fe3e1583074139dbf50f56bfaf12c3fd453bde5e9ce3ea7343dffb3-a56b37a5-28a9-4548-bc06-8cfc9ac1067b.webp",
+        "hostedSha256": "bc363b561fe3e1583074139dbf50f56bfaf12c3fd453bde5e9ce3ea7343dffb3",
+        "reviewInputSha256": "651f5821d7939c30c7b48bfc82273d18c95c409bd13878d7cfebf93f41e09b03",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "cs",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "cs-04-airplane.png",
+        "nativeSha256": "94c4fad7403188d96e01aa3f1721621a305258855d88e52605fdb70876fddd11",
+        "hostedFile": "screenshot-webp-v1-cs-4-94c4fad7403188d96e01aa3f1721621a305258855d88e52605fdb70876fddd11-03c374937cfd8681ffd1e3451c9d2be6f2e8d3767f4201f87cb542a2597cda4d-5cce7cf8-b150-4d31-bd67-65e11b5bf120.webp",
+        "hostedSha256": "03c374937cfd8681ffd1e3451c9d2be6f2e8d3767f4201f87cb542a2597cda4d",
+        "reviewInputSha256": "652855ee74fce0389fcf71c3e9c9c8c040bda8184d1847c1f51ae416a81e7632",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "cs",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "cs-05-main-menu.png",
+        "nativeSha256": "3e26bf74daebbf0511bbe8bc2bfd0c2ef15df6a1504fb1df86c21bf9abbe9865",
+        "hostedFile": "screenshot-webp-v1-cs-5-3e26bf74daebbf0511bbe8bc2bfd0c2ef15df6a1504fb1df86c21bf9abbe9865-0ae1c75d2d81a22f3546fc7e336be34bd032af5bf3473e76f304df622e6bbc20-119104a9-6029-4f2a-9019-c1d1465f84e0.webp",
+        "hostedSha256": "0ae1c75d2d81a22f3546fc7e336be34bd032af5bf3473e76f304df622e6bbc20",
+        "reviewInputSha256": "bd969f3637a316954f5716d1ba9debcb7b82fc2c0563bc34a81fcb9b49e82d7a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "cs",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "cs-06-language-settings.png",
+        "nativeSha256": "06b25e00396ecf1f61a4ca5621d9e554b9132c88d078edbb033b286850c0b501",
+        "hostedFile": "screenshot-webp-v1-cs-6-06b25e00396ecf1f61a4ca5621d9e554b9132c88d078edbb033b286850c0b501-9b8a2b0a0bf4ea86a3aa0064278cc154a90d27f907c25ad6fce57db66e6d17f5-ff84333e-f226-4f91-a03f-214d488792d2.webp",
+        "hostedSha256": "9b8a2b0a0bf4ea86a3aa0064278cc154a90d27f907c25ad6fce57db66e6d17f5",
+        "reviewInputSha256": "9e268767d77e92ada9b9a157a5d9a6e245cafe4f9f53e75df12c10189446c2c0",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "hu-01-waking-up.png",
+        "nativeSha256": "e7f56361f123190bbd826161be61e1161b2f0c9bc2a17007c7271a25b20f34bc",
+        "hostedFile": "screenshot-webp-v1-hu-1-e7f56361f123190bbd826161be61e1161b2f0c9bc2a17007c7271a25b20f34bc-f856b55a978c4e84d8a41f17ffa38a92f2749952955dc022eea10ef1d9b30144-5c35d040-3a6f-4464-b367-c22f49d939b6.webp",
+        "hostedSha256": "f856b55a978c4e84d8a41f17ffa38a92f2749952955dc022eea10ef1d9b30144",
+        "reviewInputSha256": "ba3a299b8bcfc1348546dca91be55acefd2e3b8756973c564dd6a795dfe1cf7a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "hu-02-first-aid.png",
+        "nativeSha256": "bb943f2ed6194e264c255d242696859ee83f61e55acf6702ddbbcfac9b1e7b6b",
+        "hostedFile": "screenshot-webp-v1-hu-2-bb943f2ed6194e264c255d242696859ee83f61e55acf6702ddbbcfac9b1e7b6b-d4b5c123fe42c9b0f5aa61b6e46574f82421350597b53ccc9196d75df15f3687-0e269728-7bf4-4001-bfba-94efe6d6802d.webp",
+        "hostedSha256": "d4b5c123fe42c9b0f5aa61b6e46574f82421350597b53ccc9196d75df15f3687",
+        "reviewInputSha256": "43405f7c4d8636d9cdafb36074faf1addb305b55a199828eebfc79195585395b",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "hu-03-airport.png",
+        "nativeSha256": "7b2db52a3b5d15d5370a994089eb5ebf39edfa045cc86887b04302a3fd23a975",
+        "hostedFile": "screenshot-webp-v1-hu-3-7b2db52a3b5d15d5370a994089eb5ebf39edfa045cc86887b04302a3fd23a975-aaeab51fea407d3958498bbb979d8794328d8f35933cb232eeb5a2945f905b16-4681f300-7be2-4617-b16c-b70816fdf2fb.webp",
+        "hostedSha256": "aaeab51fea407d3958498bbb979d8794328d8f35933cb232eeb5a2945f905b16",
+        "reviewInputSha256": "8699e2bc479b50f3330d7972e376fe334566c7818bc2b11e20a1ec8afecd6be7",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "hu-04-airplane.png",
+        "nativeSha256": "ea00021a179b3a6f873733cb52e8502f5ac92888d3dbefdd0a2f89ba605a96b8",
+        "hostedFile": "screenshot-webp-v1-hu-4-ea00021a179b3a6f873733cb52e8502f5ac92888d3dbefdd0a2f89ba605a96b8-91aeca46988f2c56e6d39503eea1ebbefa1a66ef353820f05d3b603863fd47ac-489f82b4-ba2a-4fd3-b808-aec6580d753a.webp",
+        "hostedSha256": "91aeca46988f2c56e6d39503eea1ebbefa1a66ef353820f05d3b603863fd47ac",
+        "reviewInputSha256": "3f8d5b567bc8337a014dcaede576fdf26b9847b4ed2ba9b0c049b928eb87046c",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "hu-05-main-menu.png",
+        "nativeSha256": "f5f5c84ba6b4a730b1b24589819f8425637ad4461c37ad0025b37c1cd6f33c46",
+        "hostedFile": "screenshot-webp-v1-hu-5-f5f5c84ba6b4a730b1b24589819f8425637ad4461c37ad0025b37c1cd6f33c46-d67b0d0750a9fc1825caeef4995e06414e22eae7e9e2f5fbe4aeaf53475ffcf4-3929f004-2ce5-491b-81bf-f2af2768c156.webp",
+        "hostedSha256": "d67b0d0750a9fc1825caeef4995e06414e22eae7e9e2f5fbe4aeaf53475ffcf4",
+        "reviewInputSha256": "675fac5448c26e8c66d5456079e12fb50b7b0912eb1506af8175243734f9486f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hu",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "hu-06-language-settings.png",
+        "nativeSha256": "a686ac4f09b933d4a5de1217834df5e0e9db1ee2d1018e3cee576790ea5056a0",
+        "hostedFile": "screenshot-webp-v1-hu-6-a686ac4f09b933d4a5de1217834df5e0e9db1ee2d1018e3cee576790ea5056a0-4fdb98e84c9678f453485bfd50fc565bf8c18a88163e4bb6f52ad153e9e81cf9-4f6b4552-3b4c-4662-b6b4-bb7e9867fb88.webp",
+        "hostedSha256": "4fdb98e84c9678f453485bfd50fc565bf8c18a88163e4bb6f52ad153e9e81cf9",
+        "reviewInputSha256": "86cf6811d699196f0ef699c0d34841a9be45d326e11cc4bb193eaf2947beef1e",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "nl-01-waking-up.png",
+        "nativeSha256": "6fc8bbe1a74dfbf3fbfbb90bf7c5dc502a09011df09e64d95357901fc8dca6d5",
+        "hostedFile": "screenshot-webp-v1-nl-1-6fc8bbe1a74dfbf3fbfbb90bf7c5dc502a09011df09e64d95357901fc8dca6d5-d269df43025817abe25cce1f781831dabcfc93504f02a1681c5bb0d8d3040271-049e04a5-c45a-43c3-bf11-683d27c83098.webp",
+        "hostedSha256": "d269df43025817abe25cce1f781831dabcfc93504f02a1681c5bb0d8d3040271",
+        "reviewInputSha256": "aea0ab0800a21089bad912062fe68df0d6e435d4156663ce57c1643d71cdc155",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "nl-02-first-aid.png",
+        "nativeSha256": "600f4d7d8b75d61bea193947f1e6479da7705d699c2b494217a444bc3ca1acfb",
+        "hostedFile": "screenshot-webp-v1-nl-2-600f4d7d8b75d61bea193947f1e6479da7705d699c2b494217a444bc3ca1acfb-288d56ce6181ce5962f24796494eb10ee142d2636857ab7b76ed262c5972f992-70937c97-9741-4fe5-a90e-90a458b2f124.webp",
+        "hostedSha256": "288d56ce6181ce5962f24796494eb10ee142d2636857ab7b76ed262c5972f992",
+        "reviewInputSha256": "5dd4eae8e79878d9ba022d78541dc7b15c6f2bbc7d29dc89a8431f38b7d6f570",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "nl-03-airport.png",
+        "nativeSha256": "7fad61b4da427c6e4e30d34b11a065b89ecb2bd3e2cee6bb0c3ba367b94e48af",
+        "hostedFile": "screenshot-webp-v1-nl-3-7fad61b4da427c6e4e30d34b11a065b89ecb2bd3e2cee6bb0c3ba367b94e48af-18f719bab061ca2ec433c22e5136b1b6ae047c0bea1ec8eb1d81ecd15fb7d7b7-5e0cc8e8-44f6-46af-b8f3-76b20d4318c0.webp",
+        "hostedSha256": "18f719bab061ca2ec433c22e5136b1b6ae047c0bea1ec8eb1d81ecd15fb7d7b7",
+        "reviewInputSha256": "5b4839c23176942bc02e8317fa300ab83a5f97e067f3f928c672f66530489da2",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "nl-04-airplane.png",
+        "nativeSha256": "92f24944df1f991472a8ff53f9f5910a18a6e35b095aaf029a09ef8cf593f4a4",
+        "hostedFile": "screenshot-webp-v1-nl-4-92f24944df1f991472a8ff53f9f5910a18a6e35b095aaf029a09ef8cf593f4a4-a71de3db3035e1f13fe429a3620c59a3c6298a4a1b49fcb8d5c76cdb6c636636-2e48d576-9531-43ad-88a9-3827d191312d.webp",
+        "hostedSha256": "a71de3db3035e1f13fe429a3620c59a3c6298a4a1b49fcb8d5c76cdb6c636636",
+        "reviewInputSha256": "b737ddef69425ccd61421468d92e62071b74b8bb60a1d4bf46dfa9d4c0b8a3e4",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "nl-05-main-menu.png",
+        "nativeSha256": "e0dbdbfe6b0e5d435852caae3f6376ecdfaea39ada1ad39f42b33ee88e120916",
+        "hostedFile": "screenshot-webp-v1-nl-5-e0dbdbfe6b0e5d435852caae3f6376ecdfaea39ada1ad39f42b33ee88e120916-9288fc166313b234ba0e2c7bf7f122499cb164a20dc3d480a6105438f25cc2f1-51997b49-42de-4077-ae66-2a7ac086de0b.webp",
+        "hostedSha256": "9288fc166313b234ba0e2c7bf7f122499cb164a20dc3d480a6105438f25cc2f1",
+        "reviewInputSha256": "3c65519264324b021ab4eb3e4e5a1f8b54dc297e8d646d0bd3fd890a2aeee4e2",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "nl",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "nl-06-language-settings.png",
+        "nativeSha256": "4308d0198467f9c25c1da1ae69af8744877bfeddde82655246be01ece12f88e1",
+        "hostedFile": "screenshot-webp-v1-nl-6-4308d0198467f9c25c1da1ae69af8744877bfeddde82655246be01ece12f88e1-c87a74778c5605d808170646de63c93399d3fea72637d67bca3523f48a17feb4-fad4c9f7-f8de-4a0f-95eb-0e190acb7028.webp",
+        "hostedSha256": "c87a74778c5605d808170646de63c93399d3fea72637d67bca3523f48a17feb4",
+        "reviewInputSha256": "2f169b8baf36aa46909165f526c3017364643a082189d62ffdf6f31646c06d4a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fa",
+        "order": 1,
+        "direction": "rtl",
+        "nativeFile": "fa-01-waking-up.png",
+        "nativeSha256": "cd499a8dd2aa94662c61bde2752ea86480102e25e39a38b3bc3f3852a5f21546",
+        "hostedFile": "screenshot-webp-v1-fa-1-cd499a8dd2aa94662c61bde2752ea86480102e25e39a38b3bc3f3852a5f21546-02258588f5485a7f024a5aca2e666f23d78b73de54794df58653aa5a02115464-570923f7-20d6-4cba-9393-ebd7f704d910.webp",
+        "hostedSha256": "02258588f5485a7f024a5aca2e666f23d78b73de54794df58653aa5a02115464",
+        "reviewInputSha256": "64309c4e1cbed0739bfdb7ce982985da0c80f5af701e6bd941a0547218370e85",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the full 1280×720 prepared WebP. The waking-up artwork and Persian narration match the supplied scene and authored text. Both narration lines share a right edge near x1110; the shorter continuation remains right-aligned. Joining, visible marks, word order and punctuation are readable. Dialogue clears the quick menu; all controls fit, including the two-line rightmost label. No extraneous overlays. No Latin/digit runs are visible, so mixed-direction rendering is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "fa",
+        "order": 2,
+        "direction": "rtl",
+        "nativeFile": "fa-02-first-aid.png",
+        "nativeSha256": "dd327cf9209b5b3b43d7ee9608055d1e22e60be97177f8dce92994b2feae7cf9",
+        "hostedFile": "screenshot-webp-v1-fa-2-dd327cf9209b5b3b43d7ee9608055d1e22e60be97177f8dce92994b2feae7cf9-45c6e89ee3fd8aae55d812884f05dac66902200093e2400c3ce6844aedce85c2-cdd5e7b2-c1a6-4e05-bf96-ee06018c5025.webp",
+        "hostedSha256": "45c6e89ee3fd8aae55d812884f05dac66902200093e2400c3ce6844aedce85c2",
+        "reviewInputSha256": "2875b92039d5fc616ecbe0275021129001d1bbe00383078de56483a977094b4e",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the full 1280×720 prepared WebP. The beach first-aid scene and Persian narration match the supplied context and authored text. Both narration lines share a right edge near x1150; the shorter continuation remains right-aligned. Joining, visible marks, word order and punctuation are readable. Narration has ample clearance above the quick menu, whose edge controls remain fully visible. No extraneous overlays. No Latin/digit runs are visible, so mixed-direction rendering is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "fa",
+        "order": 3,
+        "direction": "rtl",
+        "nativeFile": "fa-03-airport.png",
+        "nativeSha256": "696155ddb5dad1aeb24d2097aae06ef224a9adf8355c57fd8d13223965a02ad3",
+        "hostedFile": "screenshot-webp-v1-fa-3-696155ddb5dad1aeb24d2097aae06ef224a9adf8355c57fd8d13223965a02ad3-2d01f884722eae52ac88b9a30b3540c2c129ed9a03ab0a38060a4a9f1b142d14-cac6264e-97a9-401f-a79f-5b5436545c94.webp",
+        "hostedSha256": "2d01f884722eae52ac88b9a30b3540c2c129ed9a03ab0a38060a4a9f1b142d14",
+        "reviewInputSha256": "1b125e2efea9a016216ee197a61375b3a0ebe3851e465ffe6e613a79cc2ee2dc",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Airport artwork and Persian dialogue match the supplied airport checkpoint. Both dialogue lines share an approximately x1120 right edge, including the shorter continuation. Joining, reading order and quotation punctuation appear correct. Speaker label and all quick-menu controls are readable and contained, including both frame edges and the two-line hide-interface control. Dialogue clears the quick menu. No unexpected overlays or visible tags. Unexercised scenario: no embedded Latin/digit runs appear, so mixed-direction behavior is not established.",
+        "findings": []
+      },
+      {
+        "locale": "fa",
+        "order": 4,
+        "direction": "rtl",
+        "nativeFile": "fa-04-airplane.png",
+        "nativeSha256": "96c0b85a6e82c24ce62a814c5fdaa77dd675e5202ce41373ae9bc35e4b566200",
+        "hostedFile": "screenshot-webp-v1-fa-4-96c0b85a6e82c24ce62a814c5fdaa77dd675e5202ce41373ae9bc35e4b566200-55eec4430ed96d988a64dd591b385d39b1a3147b02dfdae655aae51644b93437-e02fc2f2-995b-4c50-9ff4-fc5d13dbfb41.webp",
+        "hostedSha256": "55eec4430ed96d988a64dd591b385d39b1a3147b02dfdae655aae51644b93437",
+        "reviewInputSha256": "8dba149d7f5fcb6e1b093905217895439ea69806dd8f8fc845df3abd910f73e5",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Airplane-cabin artwork and Persian narration match the supplied airplane checkpoint; pause tags are absent. All three narration lines share an approximately x1130 right edge, including the short final line containing آسودگی آه کشیدم. Persian joining, reading order and punctuation appear correct. All quick-menu controls fit within the frame and remain clear of the narration. No missing glyphs, clipping or unexpected overlays observed. Unexercised scenario: no embedded Latin/digit runs appear, so mixed-direction behavior is not established.",
+        "findings": []
+      },
+      {
+        "locale": "fa",
+        "order": 5,
+        "direction": "rtl",
+        "nativeFile": "fa-05-main-menu.png",
+        "nativeSha256": "ae780a367a4e1c40e654666ceccf2d69e0166281ac1c5f125418d484de92be3c",
+        "hostedFile": "screenshot-webp-v1-fa-5-ae780a367a4e1c40e654666ceccf2d69e0166281ac1c5f125418d484de92be3c-3f734cd6e304c3a93f3d7ae5e5098f7a4cfa0811b97f93024da7585462893401-90f43b47-3580-4f0d-8574-8e71d465e3a1.webp",
+        "hostedSha256": "3f734cd6e304c3a93f3d7ae5e5098f7a4cfa0811b97f93024da7585462893401",
+        "reviewInputSha256": "c54af763ee4fcea380ac8c1f12f90fdc876b4670acc1081f5c3a67543d10eaf6",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. All seven Persian menu labels fit with clear padding and readable joining; شروع and تنظیمات match the supplied checkpoint text. STRANDED branding and 0.5.2 are permitted and retain correct Latin/digit order. No overlays or clipping observed. Centered single-line controls do not exercise wrapped prose alignment or dynamic mixed-direction text.",
+        "findings": []
+      },
+      {
+        "locale": "fa",
+        "order": 6,
+        "direction": "rtl",
+        "nativeFile": "fa-06-language-settings.png",
+        "nativeSha256": "99738bf18f9f03bac64ece7289c3e292e00bbc9246215f5372463e43c2368a18",
+        "hostedFile": "screenshot-webp-v1-fa-6-99738bf18f9f03bac64ece7289c3e292e00bbc9246215f5372463e43c2368a18-a5a1241b55cea498c7c2db33fb93500a8598ea45f1e4d4c6d5e2fa2aafefb43e-d46d233c-fab8-40bc-8c7d-99c460d5fe0b.webp",
+        "hostedSha256": "a5a1241b55cea498c7c2db33fb93500a8598ea45f1e4d4c6d5e2fa2aafefb43e",
+        "reviewInputSha256": "ad58742348e6df0b66ef512dfe6456d8350fed525f69f0890f72325ec7c2275a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Persian heading, navigation, settings tabs, translation-status control and tooltip are readable and contained. زبان and تنظیمات match the checkpoint text. Visible original catalog names and English names Spanish (Spain) and Japanese follow the stated exceptions; multilingual runs retain their reading order. The single-line Persian tooltip ends at the field’s right edge near x1253, with terminal punctuation at its left end near x665. Wrapped sidebar labels are centered controls, not prose. No unexpected overlays observed. Wrapped prose, dynamic mixed-direction values and catalog credits outside the visible scrolling area are unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "ro",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "ro-01-waking-up.png",
+        "nativeSha256": "be3121506320fa253bd6f8931a5e6fbb0e37914fca5a2a39318e48ce48a14428",
+        "hostedFile": "screenshot-webp-v1-ro-1-be3121506320fa253bd6f8931a5e6fbb0e37914fca5a2a39318e48ce48a14428-bdbb33d23d145a720f7b42fd4b8d32f81fd5a2ab0c25ca56c7b303f1431f914c-902cb173-9987-4dff-a1c4-fab28673023a.webp",
+        "hostedSha256": "bdbb33d23d145a720f7b42fd4b8d32f81fd5a2ab0c25ca56c7b303f1431f914c",
+        "reviewInputSha256": "a36aa185273e583177c1e486bfacfa2081563af7e2a486ada2a51a9febaeddaa",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ro",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "ro-02-first-aid.png",
+        "nativeSha256": "e5a0221b8374d559d7b48c816ca999b3f926a53601fb162aeeab6f30b357cebd",
+        "hostedFile": "screenshot-webp-v1-ro-2-e5a0221b8374d559d7b48c816ca999b3f926a53601fb162aeeab6f30b357cebd-b98112f36fab1aa95b28fc61962a2f2d598e5945f4983d272baf4202cd59175b-d7044a2c-ec0b-4cbb-b1b4-72764a1c7cc6.webp",
+        "hostedSha256": "b98112f36fab1aa95b28fc61962a2f2d598e5945f4983d272baf4202cd59175b",
+        "reviewInputSha256": "a3cc3ad63f7b96702c150c394f75610ca572b54ba62bf3f81f6477e055b4bd9a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ro",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "ro-03-airport.png",
+        "nativeSha256": "b9721a16dbb8ce506c93f72e83e38899f102d97fa7ab70257d9a16564f036d4a",
+        "hostedFile": "screenshot-webp-v1-ro-3-b9721a16dbb8ce506c93f72e83e38899f102d97fa7ab70257d9a16564f036d4a-31fc649c9797dccbc04dccba1176512dcd15b742a4de78fba39099aaa6cfde10-b79a8f82-df15-4fb3-b4b4-d4c7e3f976e9.webp",
+        "hostedSha256": "31fc649c9797dccbc04dccba1176512dcd15b742a4de78fba39099aaa6cfde10",
+        "reviewInputSha256": "9c77af71922113d9434e5c6a4241eeb6c032a499101dc96614ce6b4603b77d5e",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ro",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "ro-04-airplane.png",
+        "nativeSha256": "51ab801be032e51a232bf5a5f79968c3c98daa6ac28de02f4a5680e5a02d6baa",
+        "hostedFile": "screenshot-webp-v1-ro-4-51ab801be032e51a232bf5a5f79968c3c98daa6ac28de02f4a5680e5a02d6baa-fedea0e1f37c64b2750b69c09ec701367fd02b22ebd4c11baaa7ec5edd80edf3-34af524e-cea7-4d99-8063-f5ec627aa021.webp",
+        "hostedSha256": "fedea0e1f37c64b2750b69c09ec701367fd02b22ebd4c11baaa7ec5edd80edf3",
+        "reviewInputSha256": "35a52c431ac3632fad80d10f933793577f1200aefdf97176b8d75c5e5d83f37d",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ro",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "ro-05-main-menu.png",
+        "nativeSha256": "9070d592ca1adf9b5fa960932652eaf4050f5f2e87ab3b117fb37c07c276009c",
+        "hostedFile": "screenshot-webp-v1-ro-5-9070d592ca1adf9b5fa960932652eaf4050f5f2e87ab3b117fb37c07c276009c-e5ee2db4aa6051cb596d84d597dc0e569cb8a8b55814d8a1a4ca10f393d9ba16-264a0035-579c-49a0-96eb-b5ad4988eec5.webp",
+        "hostedSha256": "e5ee2db4aa6051cb596d84d597dc0e569cb8a8b55814d8a1a4ca10f393d9ba16",
+        "reviewInputSha256": "ded3abcea6b3e2eb12d8aa5d692debe4dfe79e7ade5ac54c21047d766c99c84d",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "ro",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "ro-06-language-settings.png",
+        "nativeSha256": "4c6107e5b56e4c143054d0779a3f5e7153f81d611480931f3076fe4c15cdf5ef",
+        "hostedFile": "screenshot-webp-v1-ro-6-4c6107e5b56e4c143054d0779a3f5e7153f81d611480931f3076fe4c15cdf5ef-b341f9dd37dce9aa7dc0b5d96a14365813aca52c8cb3befe835a450e91f815d6-0d8fd07c-b31e-449e-8211-baac346cce3d.webp",
+        "hostedSha256": "b341f9dd37dce9aa7dc0b5d96a14365813aca52c8cb3befe835a450e91f815d6",
+        "reviewInputSha256": "e6ea8b97732eb6698de79c47b14a38758d09df5ba0b887b11add58536882acc3",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "hi-01-waking-up.png",
+        "nativeSha256": "cfbb99d3012538c4214fdc9af63ae2e25a17361726c5597b9340f7b0e386bf97",
+        "hostedFile": "screenshot-webp-v1-hi-1-cfbb99d3012538c4214fdc9af63ae2e25a17361726c5597b9340f7b0e386bf97-c2b7bd88f7173497307c54f212ddfa5aae0b27e07bbf3fd5c55b8678a9ad02ab-17551a6a-5ba7-44f6-8fc7-7e7f93a692b6.webp",
+        "hostedSha256": "c2b7bd88f7173497307c54f212ddfa5aae0b27e07bbf3fd5c55b8678a9ad02ab",
+        "reviewInputSha256": "83f6a91ed92c4f090a5bf11e93e87e0a7ff067200304e0afdf49b11a5fdea62a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "hi-02-first-aid.png",
+        "nativeSha256": "f6b979af93d89b794859169b1c101f82b7a636f4289e2f1d485bb46d3574d9f8",
+        "hostedFile": "screenshot-webp-v1-hi-2-f6b979af93d89b794859169b1c101f82b7a636f4289e2f1d485bb46d3574d9f8-0fd5b7835a8f5ef4fd19113fe65b7f34a4248c26aeddd0818c6d144fd7fff59c-04ed4fd8-22f3-40e6-ba4a-040429e6cc64.webp",
+        "hostedSha256": "0fd5b7835a8f5ef4fd19113fe65b7f34a4248c26aeddd0818c6d144fd7fff59c",
+        "reviewInputSha256": "d2c7d2e91413cc35f8028d32aec7cb57481b81f7fb8fda5664578e428f208e64",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "hi-03-airport.png",
+        "nativeSha256": "43d4c245de8597fca3317f855dda828a36a7129623fbd3d6a73a07f0871bfd6d",
+        "hostedFile": "screenshot-webp-v1-hi-3-43d4c245de8597fca3317f855dda828a36a7129623fbd3d6a73a07f0871bfd6d-7f01d4d4dfdacb513202ceca8556e10514be045a8e25bb792652ede002262e83-305dee55-1276-4673-b386-ea37f1cb4d3f.webp",
+        "hostedSha256": "7f01d4d4dfdacb513202ceca8556e10514be045a8e25bb792652ede002262e83",
+        "reviewInputSha256": "a1b9801a60764ea6035ef3c7c781b1c327a82b8c20130825e6fc5b86a67e2192",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "hi-04-airplane.png",
+        "nativeSha256": "cdc5885e5fadd46afc80d9bdef535fc0bfb648279520b5f445abc85624c32692",
+        "hostedFile": "screenshot-webp-v1-hi-4-cdc5885e5fadd46afc80d9bdef535fc0bfb648279520b5f445abc85624c32692-87dca1971c1dcc914bb19af235b9995d3eb267c3919fb320fec81e34b60aea26-c6073811-f678-4547-b844-f397a388e54b.webp",
+        "hostedSha256": "87dca1971c1dcc914bb19af235b9995d3eb267c3919fb320fec81e34b60aea26",
+        "reviewInputSha256": "10ada3e7de32f9fd908a98590f26a7a69cf09f123a2833997786c0b62108526d",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "hi-05-main-menu.png",
+        "nativeSha256": "774ed91831308b570c82798a0f38dfcacff4a3243a231d3d07f84d86c6309d23",
+        "hostedFile": "screenshot-webp-v1-hi-5-774ed91831308b570c82798a0f38dfcacff4a3243a231d3d07f84d86c6309d23-076cbbfd7f72fc4e522446995fb8b364928f85c15b8f85b797014afef0032cc5-6e78a721-1979-44e1-9077-1e560bae5648.webp",
+        "hostedSha256": "076cbbfd7f72fc4e522446995fb8b364928f85c15b8f85b797014afef0032cc5",
+        "reviewInputSha256": "19d8015212731322bb1f399d31a49dc6934852ca835af36236b9ab21aa76c3b3",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "hi",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "hi-06-language-settings.png",
+        "nativeSha256": "184e3289d0de5519d85894102d9142c553722b8a18b82f154a04a37d63361d41",
+        "hostedFile": "screenshot-webp-v1-hi-6-184e3289d0de5519d85894102d9142c553722b8a18b82f154a04a37d63361d41-04fb809f2caff8f81373d7d6b22212b7b576c4e84f276d5e551c023740609751-c7701310-d492-49f5-b9ce-3f04813893cb.webp",
+        "hostedSha256": "04fb809f2caff8f81373d7d6b22212b7b576c4e84f276d5e551c023740609751",
+        "reviewInputSha256": "47a7b9bd9a0114f9eb3ba790748808256fd36e73a26cfff4898d3b34f3f460c5",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fil",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "fil-01-waking-up.png",
+        "nativeSha256": "27aa57a5d8cea4427d59a073ad756624d70821f1717245d93742529507465167",
+        "hostedFile": "screenshot-webp-v1-fil-1-27aa57a5d8cea4427d59a073ad756624d70821f1717245d93742529507465167-0f3e997bc491666c6a56b1424775de28d176b8379b570be6c83c336c4193daf2-89208de0-e3b2-4039-9d67-bd6bb5c4fe7d.webp",
+        "hostedSha256": "0f3e997bc491666c6a56b1424775de28d176b8379b570be6c83c336c4193daf2",
+        "reviewInputSha256": "8ba6b2bdb4190157367c60996ea42d9a6180e2bbc0a87c2abefbb954ad5b7b59",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Filipino narration matches the authored waking-up line and the blue figure scene. All three dialogue lines remain clear above the quick menu. Both edge controls fit; glyphs are readable. No extraneous overlays appear.",
+        "findings": [
+          {
+            "check": "content",
+            "severity": "minor",
+            "region": "Bottom quick menu: AUTO, I-SAVE, AGAD NA I-SAVE, AGAD NA I-LOAD, ITAGO ANG INTERFACE",
+            "observed": "Controls contain English technical terms or abbreviations within otherwise Filipino labels. The packet supplies no authored control strings establishing whether these are approved Filipino borrowings or source fallback.",
+            "expected": "Ordinary controls follow the active locale, with intentional technical borrowings supported by authored context.",
+            "nextAction": "Compare these labels with the authored Filipino quick-menu strings and approved terminology; resolve whether localization is complete."
+          }
+        ]
+      },
+      {
+        "locale": "fil",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "fil-02-first-aid.png",
+        "nativeSha256": "db8746cf1e4fdcc3b8cfdaba0f95cda20788aeae1431c6e3db15a1d606d077f8",
+        "hostedFile": "screenshot-webp-v1-fil-2-db8746cf1e4fdcc3b8cfdaba0f95cda20788aeae1431c6e3db15a1d606d077f8-f20b8987285739bf2990ac25ad84b2451c79d2e510ba116ab8433b62d3447dd7-33e5d02d-92f2-4bab-b70e-1c12633b4bc4.webp",
+        "hostedSha256": "f20b8987285739bf2990ac25ad84b2451c79d2e510ba116ab8433b62d3447dd7",
+        "reviewInputSha256": "d745e1eb889e454d39703ea385240a471538d4449952aa219288a4e8c28ac88c",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Filipino narration matches the authored first-aid line; the rabbit and beach setting support the scene. All three dialogue lines fit with clearance above the quick menu. Both edge controls fit; glyphs are readable. No extraneous overlays appear.",
+        "findings": [
+          {
+            "check": "content",
+            "severity": "minor",
+            "region": "Bottom quick menu: AUTO, I-SAVE, AGAD NA I-SAVE, AGAD NA I-LOAD, ITAGO ANG INTERFACE",
+            "observed": "The same English technical terms or abbreviations recur within otherwise Filipino labels. Authored quick-menu context is absent, leaving intentional borrowing versus source fallback unresolved.",
+            "expected": "Ordinary controls follow the active locale, with intentional technical borrowings supported by authored context.",
+            "nextAction": "Verify the shared quick-menu labels against authored Filipino strings and approved terminology; apply the determination to both frames."
+          }
+        ]
+      },
+      {
+        "locale": "fil",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "fil-03-airport.png",
+        "nativeSha256": "cd68de021aa9490c9ccfe5bf026988bb89edf9f4e2f5abaa7dabc7a72464b9fa",
+        "hostedFile": "screenshot-webp-v1-fil-3-cd68de021aa9490c9ccfe5bf026988bb89edf9f4e2f5abaa7dabc7a72464b9fa-7b1145134de53f3680f67aecb7df7b54f2f2fc3bea044c6ef5ece8a1f1c5806d-84942952-64b0-4497-a8ee-841220a6cec4.webp",
+        "hostedSha256": "7b1145134de53f3680f67aecb7df7b54f2f2fc3bea044c6ef5ece8a1f1c5806d",
+        "reviewInputSha256": "7e4fa67e59f3a50d9b571cf28f241d11e7aaee83d94ec5a7ab9c88fe5e6ed2e2",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fil",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "fil-04-airplane.png",
+        "nativeSha256": "7c8b70d4cbb12d8dcb48a0f605986740f0382aeb3dd168bc9514618597432eb7",
+        "hostedFile": "screenshot-webp-v1-fil-4-7c8b70d4cbb12d8dcb48a0f605986740f0382aeb3dd168bc9514618597432eb7-7d7fbefcbc6505fb9f8c8a7ad3031fe63d391fa1c095786bf2951afebff75c59-f3444d5f-3db3-41ae-a382-5a61a58e45e8.webp",
+        "hostedSha256": "7d7fbefcbc6505fb9f8c8a7ad3031fe63d391fa1c095786bf2951afebff75c59",
+        "reviewInputSha256": "af91e7196bac4383255dbc58fa869e5992a21f3629da95b59d6b8fcd23d08660",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fil",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "fil-05-main-menu.png",
+        "nativeSha256": "a596d149171cfeec639f7a6fe599776400111e17dd07c1e5ae5d15404503dda4",
+        "hostedFile": "screenshot-webp-v1-fil-5-a596d149171cfeec639f7a6fe599776400111e17dd07c1e5ae5d15404503dda4-cc7ada595fd9db5cbc6794833376a4ceef77b3aeabef6295c61ce891b90fcbdc-9ca2c8c4-e521-44b3-9f79-20b681ebf491.webp",
+        "hostedSha256": "cc7ada595fd9db5cbc6794833376a4ceef77b3aeabef6295c61ce891b90fcbdc",
+        "reviewInputSha256": "07ad336e6db0e0affcb7b34441971689ae43aefef3b02b6b3e3ba223ca70c03f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "fil",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "fil-06-language-settings.png",
+        "nativeSha256": "1ba7298dc3b642acba434fc1f4b6b8f57adfe91b9769508ae49918fbe243be6c",
+        "hostedFile": "screenshot-webp-v1-fil-6-1ba7298dc3b642acba434fc1f4b6b8f57adfe91b9769508ae49918fbe243be6c-e4a4c8061c57c376554505f221b384156a43be5e59f90b8b15d6637f17504455-db213665-3999-4e26-8856-b0067209e50c.webp",
+        "hostedSha256": "e4a4c8061c57c376554505f221b384156a43be5e59f90b8b15d6637f17504455",
+        "reviewInputSha256": "6167c063c890e7974bd27590aa93f78bd9b08cc48651fbcb6a29a76e6f9abd57",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "needs-review",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        },
+        "observations": "Inspected the entire delivered 1280×720 prepared WebP. Language settings match slot 6, including “Wika” and “Mga Opsyon.” Top navigation, sidebar, catalog and bottom tooltip fit without visible clipping or overlap. Visible original catalog names are preserved; Spanish (Spain) and Javanese follow the permitted English-name convention. Glyphs are readable and no unexpected overlays appear. The ordinary control “Video/Interface” requires localization confirmation.",
+        "findings": [
+          {
+            "check": "content",
+            "severity": "minor",
+            "region": "Left sidebar, “Video/Interface” tab, approximately x14–212, y434–558",
+            "observed": "The ordinary settings tab displays “Video/Interface.” The supplied context does not establish whether this wording is approved Filipino technical terminology or an untranslated source label.",
+            "expected": "Ordinary settings controls should follow Filipino, with intentional source-identical terminology supported by approved source or glossary context.",
+            "nextAction": "Check the authored Filipino entry or approved glossary for this tab. Confirm intentional terminology, or localize the label and review a newly captured frame."
+          }
+        ]
+      },
+      {
+        "locale": "el",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "el-01-waking-up.png",
+        "nativeSha256": "8cc7bc7b8fd5f284341f23c093d1a209ba0a853972cacd022f58b11233232400",
+        "hostedFile": "screenshot-webp-v1-el-1-8cc7bc7b8fd5f284341f23c093d1a209ba0a853972cacd022f58b11233232400-c39043a0b7bb551195e2991f9f79a21d498204638eb483ee3694c911926bc461-f059d8f5-9bcd-4ae5-aab0-9c57a25fa21f.webp",
+        "hostedSha256": "c39043a0b7bb551195e2991f9f79a21d498204638eb483ee3694c911926bc461",
+        "reviewInputSha256": "dd7358d76e8f9996c0355a3669915ca2c2575c14134375a4ddacec12515abb31",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "el",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "el-02-first-aid.png",
+        "nativeSha256": "62e2feb759a08d52f70d6b825fdc6a88bd72b728d44490498bfd76cdc068d17c",
+        "hostedFile": "screenshot-webp-v1-el-2-62e2feb759a08d52f70d6b825fdc6a88bd72b728d44490498bfd76cdc068d17c-e7f64d83c7be13b8e3c7dfe68ce4395753a77a52d0e6109d2e64e68499d3e6cb-157a6713-a12e-407d-b8fe-0e189f7842c7.webp",
+        "hostedSha256": "e7f64d83c7be13b8e3c7dfe68ce4395753a77a52d0e6109d2e64e68499d3e6cb",
+        "reviewInputSha256": "aa6109355215b416f021fc67592b77c7f5c3b4ba73e1b02fbcb82398482a1093",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "el",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "el-03-airport.png",
+        "nativeSha256": "577f840a1a769a2896c3287c5afb2926ceb993c460885f286398b89bbe72d459",
+        "hostedFile": "screenshot-webp-v1-el-3-577f840a1a769a2896c3287c5afb2926ceb993c460885f286398b89bbe72d459-30c37da304c7abcd1daf8169686007a1038b7664bb1d006938244f6e0ef93eec-f9a01c6e-c8d6-4093-beb4-e066290b75e8.webp",
+        "hostedSha256": "30c37da304c7abcd1daf8169686007a1038b7664bb1d006938244f6e0ef93eec",
+        "reviewInputSha256": "f238789c6c5fc42d20ea322c4f3137cb9775d8fcf15aef06483b8db7495473d2",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "el",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "el-04-airplane.png",
+        "nativeSha256": "681d2052973d89444a7b3dd5c013a1245c11bce4ee4ccbb70f1fc15dc0d79afb",
+        "hostedFile": "screenshot-webp-v1-el-4-681d2052973d89444a7b3dd5c013a1245c11bce4ee4ccbb70f1fc15dc0d79afb-e3696afbb291d694fad3081d5beb2f53565d5c1fe020e66cf55458363d4f4047-b2e585e5-1f3f-4f39-be60-018bb29d8698.webp",
+        "hostedSha256": "e3696afbb291d694fad3081d5beb2f53565d5c1fe020e66cf55458363d4f4047",
+        "reviewInputSha256": "db26e001bfccdf0c9f44ca057fbf5fe5251ec4df3e3d1d19a5d8a3a894c94f9e",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "el",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "el-05-main-menu.png",
+        "nativeSha256": "d18bbaa3e0e7e3a649032c0c618d4a50d381042fd32c09616869f5fb9d187030",
+        "hostedFile": "screenshot-webp-v1-el-5-d18bbaa3e0e7e3a649032c0c618d4a50d381042fd32c09616869f5fb9d187030-ab46c4118fe45667594aad74faff4a176b2c83ed34ad80eab36e9a8749d261fa-cfeca02c-b1d5-401f-b148-4e92fec4ad42.webp",
+        "hostedSha256": "ab46c4118fe45667594aad74faff4a176b2c83ed34ad80eab36e9a8749d261fa",
+        "reviewInputSha256": "3a19d29211903b8fa9968049d49dfcb33304bc3a1ecaed3754c0649964cf0a51",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "el",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "el-06-language-settings.png",
+        "nativeSha256": "3c0fe86f229ad28c0e6706ef19bc66df580a6ab79d9ede38701f0313249059b3",
+        "hostedFile": "screenshot-webp-v1-el-6-3c0fe86f229ad28c0e6706ef19bc66df580a6ab79d9ede38701f0313249059b3-0e51670084f7dea834f3f3ec0cc00ad232e4abc7597bd5c25fcc6dde5c4e3013-43f2dcd2-1318-48fe-b562-b86287afb353.webp",
+        "hostedSha256": "0e51670084f7dea834f3f3ec0cc00ad232e4abc7597bd5c25fcc6dde5c4e3013",
+        "reviewInputSha256": "32e8c3b108b7bba4618f8ec7397430835092e80c37a6161a8cc6f2aedf0709c8",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "sr-01-waking-up.png",
+        "nativeSha256": "c492b57ebe83d0070959c7397e897ecd3d3baf5a092c3704c94372b88c9ccc11",
+        "hostedFile": "screenshot-webp-v1-sr-1-c492b57ebe83d0070959c7397e897ecd3d3baf5a092c3704c94372b88c9ccc11-b010967148081caec322db34aa75da96a817aa4731c6be9a6061960fab8f5b37-f4aba3c2-3190-481a-8a9d-ecca751d353f.webp",
+        "hostedSha256": "b010967148081caec322db34aa75da96a817aa4731c6be9a6061960fab8f5b37",
+        "reviewInputSha256": "4f5e5e44661c8a6ea90d4a7fd79855fad6ee7063b39cf688317879a38ba0ca0b",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "sr-02-first-aid.png",
+        "nativeSha256": "5101445e785c1a64717b1f5a3aeb39ae3b0b8217e037de40235d92cda62f0fca",
+        "hostedFile": "screenshot-webp-v1-sr-2-5101445e785c1a64717b1f5a3aeb39ae3b0b8217e037de40235d92cda62f0fca-cd151794edba90872f1ab9fb87c5b8da9ad01642a7e089a263c89f218f99792d-7654f505-9dcf-4ccd-aa12-6a63278eac32.webp",
+        "hostedSha256": "cd151794edba90872f1ab9fb87c5b8da9ad01642a7e089a263c89f218f99792d",
+        "reviewInputSha256": "0aeecb9364c5ff7bd75c921c5ad2609ee7f24c21a827b73ee30362a54a609696",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "sr-03-airport.png",
+        "nativeSha256": "f29deace76794e0ef08d0ddb63337a2a3246dd46a0e3ac76ba77b9ac38c3279a",
+        "hostedFile": "screenshot-webp-v1-sr-3-f29deace76794e0ef08d0ddb63337a2a3246dd46a0e3ac76ba77b9ac38c3279a-7dcf532be0c13790523b8febd6ad9ffc6a0a18c003d22a90e007f0ebf6097c9c-1232c628-6531-49fa-a426-33e5d13c2b61.webp",
+        "hostedSha256": "7dcf532be0c13790523b8febd6ad9ffc6a0a18c003d22a90e007f0ebf6097c9c",
+        "reviewInputSha256": "1d14332c3661bea2345da76b3ba11c8c03d225e2f1fed24010a1302ed00ec244",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "sr-04-airplane.png",
+        "nativeSha256": "e2e76dba296cc038bbe5cbaf517d1ae98d93d79185f06ba4118e4d61398131c8",
+        "hostedFile": "screenshot-webp-v1-sr-4-e2e76dba296cc038bbe5cbaf517d1ae98d93d79185f06ba4118e4d61398131c8-c0420d5e290d7dce72c834c63debbb3c381c3e41cca3aac6c8ad552b173eb833-4682506f-5dfa-4853-ba11-6caf55fc77bc.webp",
+        "hostedSha256": "c0420d5e290d7dce72c834c63debbb3c381c3e41cca3aac6c8ad552b173eb833",
+        "reviewInputSha256": "e769fe4e36938bbfc4224c629cdb137799d8040fd2c1586d6d1761b18090b948",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "sr-05-main-menu.png",
+        "nativeSha256": "a619b60c833aa43d975b60fe46e451a43ecd5a5acfea40a058ffbc802bcbd0d4",
+        "hostedFile": "screenshot-webp-v1-sr-5-a619b60c833aa43d975b60fe46e451a43ecd5a5acfea40a058ffbc802bcbd0d4-b5cccc7d7b96863c552f099f876c76aae4dae2eb43352fde6efd45a95db0a260-3d48ffff-95ef-4ccb-872f-523c11faa3d9.webp",
+        "hostedSha256": "b5cccc7d7b96863c552f099f876c76aae4dae2eb43352fde6efd45a95db0a260",
+        "reviewInputSha256": "bed7f4f5e3568a12cf51f1e6c624e68a4ee752a33fb65887f237c8176b8e5fdc",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sr",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "sr-06-language-settings.png",
+        "nativeSha256": "8dcd654afc5e20c2a652051a15320d776d9135e4ebfaa7c7f3b2ba49dd30321d",
+        "hostedFile": "screenshot-webp-v1-sr-6-8dcd654afc5e20c2a652051a15320d776d9135e4ebfaa7c7f3b2ba49dd30321d-7e5ddf3d67344e4f55dea4c7ae1ddc14b5e2e82afc1b4ad6765836081a190cd8-ba2590f5-aa84-43cf-ad74-aadc84c6bb5d.webp",
+        "hostedSha256": "7e5ddf3d67344e4f55dea4c7ae1ddc14b5e2e82afc1b4ad6765836081a190cd8",
+        "reviewInputSha256": "a118f4584d7a4e815c19cd67fca8b20f724a52a9ec88d8251433795e78a2064f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 1,
+        "direction": "ltr",
+        "nativeFile": "sw-01-waking-up.png",
+        "nativeSha256": "8f8a73a412cf785a58a3cc464ae5cf438587899db79ec3f6f180415e4640c0ee",
+        "hostedFile": "screenshot-webp-v1-sw-1-8f8a73a412cf785a58a3cc464ae5cf438587899db79ec3f6f180415e4640c0ee-f29312a758091c66b746c51a06fc52c323237df09459b75d37487aa57b3922e0-14a5c66e-a6db-49ce-8aba-f173b755c805.webp",
+        "hostedSha256": "f29312a758091c66b746c51a06fc52c323237df09459b75d37487aa57b3922e0",
+        "reviewInputSha256": "6ea0bdb9f023d64bbc6c638c54c2990ec8ba3c883d51e578348de996dee05c2f",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 2,
+        "direction": "ltr",
+        "nativeFile": "sw-02-first-aid.png",
+        "nativeSha256": "65ccb8a5b873592c3f0d7d7b2331035292dd484c618ef89dd8ad49197759a936",
+        "hostedFile": "screenshot-webp-v1-sw-2-65ccb8a5b873592c3f0d7d7b2331035292dd484c618ef89dd8ad49197759a936-90b8e6b36b5da0dad76dff8988803564c78a9c6c010916120d39ad2f18aec046-9854b4dc-4ab8-4519-af81-3c8abf1e9727.webp",
+        "hostedSha256": "90b8e6b36b5da0dad76dff8988803564c78a9c6c010916120d39ad2f18aec046",
+        "reviewInputSha256": "02332e52f9b37513a8b6554dc6005e6a27f8065a21cac36e0718119d90efb3b9",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 3,
+        "direction": "ltr",
+        "nativeFile": "sw-03-airport.png",
+        "nativeSha256": "abe80b2ab152f3ab035bbbbe55bbc001ae7b164a9624aa761c104ef1515a6ddc",
+        "hostedFile": "screenshot-webp-v1-sw-3-abe80b2ab152f3ab035bbbbe55bbc001ae7b164a9624aa761c104ef1515a6ddc-8cce3cd41773ecc1a621f177467332c025f6cdf701d1d08d6888090a49898901-487de33a-9d1a-4109-ac88-056180e4f592.webp",
+        "hostedSha256": "8cce3cd41773ecc1a621f177467332c025f6cdf701d1d08d6888090a49898901",
+        "reviewInputSha256": "b89b5013908d2588591454bea0004a6b9390c46af6e23af881c67547f820acd6",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 4,
+        "direction": "ltr",
+        "nativeFile": "sw-04-airplane.png",
+        "nativeSha256": "d4c1577abc5dbaba41d0077be9f9027cd47b9483604c93e74acdee8f1fd3d777",
+        "hostedFile": "screenshot-webp-v1-sw-4-d4c1577abc5dbaba41d0077be9f9027cd47b9483604c93e74acdee8f1fd3d777-81910dc8a3fea223fb6cd7816577fa636f19530a4bf70cdae5defd8d83e37b6e-63a6b6eb-a269-44a6-b0ad-ebe1c86f7e26.webp",
+        "hostedSha256": "81910dc8a3fea223fb6cd7816577fa636f19530a4bf70cdae5defd8d83e37b6e",
+        "reviewInputSha256": "cd1444b8a05a90ea853a68d2fdac1ac7c21366ee1a28d8b48619dcc7b1a9ed92",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 5,
+        "direction": "ltr",
+        "nativeFile": "sw-05-main-menu.png",
+        "nativeSha256": "6c9a0023477d5df46026b03f505d20de38e2ee7f37753b6eccaca5187e4ba11b",
+        "hostedFile": "screenshot-webp-v1-sw-5-6c9a0023477d5df46026b03f505d20de38e2ee7f37753b6eccaca5187e4ba11b-1f737f6c4305d0b7d87800f2630e45e0c31f5876ab8e07b1f31b77eb76c9f950-32e6f3e3-3a4e-4bd1-b2cf-5f1a2fce8e59.webp",
+        "hostedSha256": "1f737f6c4305d0b7d87800f2630e45e0c31f5876ab8e07b1f31b77eb76c9f950",
+        "reviewInputSha256": "ed1cfcf242e2a25da714944f0308572a5cd4d83adacb4a8c9251f91f35057acc",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "sw",
+        "order": 6,
+        "direction": "ltr",
+        "nativeFile": "sw-06-language-settings.png",
+        "nativeSha256": "fdb2d51097dff810ff0017c490094248a589bde023f2e15d80637c9fd0261de3",
+        "hostedFile": "screenshot-webp-v1-sw-6-fdb2d51097dff810ff0017c490094248a589bde023f2e15d80637c9fd0261de3-e412be1cdd8277843f36c7f54e5c24db2817470795f4f3dcb738765cf6aac96d-77664744-15d7-4031-a73b-025bf88b054d.webp",
+        "hostedSha256": "e412be1cdd8277843f36c7f54e5c24db2817470795f4f3dcb738765cf6aac96d",
+        "reviewInputSha256": "a2757d165c3329433b9595ca2b84de21b41e671c446b7c9173fe57711018f61a",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      },
+      {
+        "locale": "he",
+        "order": 1,
+        "direction": "rtl",
+        "nativeFile": "he-01-waking-up.png",
+        "nativeSha256": "f2d25eb7413971a16f9f0131cd5dbe83708f8b533df342db61c54ac40aeb3555",
+        "hostedFile": "screenshot-webp-v1-he-1-f2d25eb7413971a16f9f0131cd5dbe83708f8b533df342db61c54ac40aeb3555-be46747962b6bb4bcdcf58af7f8261112987bcbd24771504ca8b23853bc72bd1-0c62a1b8-99c1-40e7-9ddd-5be3d4e94ff3.webp",
+        "hostedSha256": "be46747962b6bb4bcdcf58af7f8261112987bcbd24771504ca8b23853bc72bd1",
+        "reviewInputSha256": "83952b137971b739dfd7d7a374e642507b5eb7c191c1ea6bf5adffdfba3087af",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the entire delivered 1280×720 prepared WebP. Hebrew narration matches the authored waking-up passage and the blue figure overhead. Both dialogue lines share an approximately x=1138 right edge, including the shorter continuation; reading order and sentence punctuation are correct. Glyphs and localized quick-menu labels are readable. Controls fit at both frame edges, with clear separation from dialogue. No unexpected overlays or visible tags. No mixed Latin/digit runs appear, so this frame does not exercise that RTL scenario.",
+        "findings": []
+      },
+      {
+        "locale": "he",
+        "order": 2,
+        "direction": "rtl",
+        "nativeFile": "he-02-first-aid.png",
+        "nativeSha256": "1f1007c655f17d2a74b9ed70f93a04380a5215222a7ebd76d1ad42af8b41f31d",
+        "hostedFile": "screenshot-webp-v1-he-2-1f1007c655f17d2a74b9ed70f93a04380a5215222a7ebd76d1ad42af8b41f31d-cbb9fef96a6704a031743945d83190a1f891421c536fab76c398260eb3213361-4293967c-ca5c-4b86-bf11-8f9711aa6ef9.webp",
+        "hostedSha256": "cbb9fef96a6704a031743945d83190a1f891421c536fab76c398260eb3213361",
+        "reviewInputSha256": "adf34947569c833d4f94b7f902277e04c09719682a6cfde95123795b66fa55db",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Hebrew first-aid narration matches the supplied authored line; beach and rabbit imagery is consistent with the scene. Both narration lines share a right edge near x=1146, including the shorter continuation at y=573. Letter order and punctuation are correct. Quick-menu labels are readable, localized, separated and fitted at both frame edges; dialogue clears the menu. No missing glyphs, clipping or overlays observed. No mixed Latin/digit runs appear, so their bidi handling is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "he",
+        "order": 3,
+        "direction": "rtl",
+        "nativeFile": "he-03-airport.png",
+        "nativeSha256": "e552fbf99942cd4cf58f2abeb32495304369c35c065f566d929f1495ad4233a9",
+        "hostedFile": "screenshot-webp-v1-he-3-e552fbf99942cd4cf58f2abeb32495304369c35c065f566d929f1495ad4233a9-021abbe48cf0a4ec5662ca8f83e29c04309f4104b50c2548ad7e3249909763c1-5956a29d-d3ca-42c3-bb18-c8585e2cc947.webp",
+        "hostedSha256": "021abbe48cf0a4ec5662ca8f83e29c04309f4104b50c2548ad7e3249909763c1",
+        "reviewInputSha256": "52a007f0802d6b4b9cfc6c43d83f9f1267d4c13d92efbcb6b26e1bf4e654f5d4",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 WebP. Airport artwork and Hebrew dialogue match the assigned scene and featured text. Both dialogue lines share a right edge near x=1156, including the shorter continuation; punctuation and Hebrew reading order appear correct. Speaker label and all quick-menu controls are readable, contained, and clear of the dialogue, including both frame edges. No missing glyphs, exposed tags, or unexpected overlays are visible. No mixed Latin/digit runs are present, so that bidi scenario is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "he",
+        "order": 4,
+        "direction": "rtl",
+        "nativeFile": "he-04-airplane.png",
+        "nativeSha256": "30c748b6e9bf40aed6eaf9e833eaff698b8b1a142098b3b03617a6a8866e3887",
+        "hostedFile": "screenshot-webp-v1-he-4-30c748b6e9bf40aed6eaf9e833eaff698b8b1a142098b3b03617a6a8866e3887-9ff8dc1782bd726bf17d4af4379817b8a026bc630ba5137e7e12b9c2269e2b9f-d8715485-d888-47c3-ba89-8dc1ddfaa044.webp",
+        "hostedSha256": "9ff8dc1782bd726bf17d4af4379817b8a026bc630ba5137e7e12b9c2269e2b9f",
+        "reviewInputSha256": "a6c0d32e0a38555577298e368223e251c0b6244f6c7d0c17e61a71884e766dea",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 WebP. Airplane-cabin artwork matches the assigned scene, and Hebrew narration matches the authored line with pause tags absent. Both narration lines begin at approximately x=1110 on the right, including the shorter continuation; reading order and punctuation are correct. Glyphs are legible. All quick-menu labels, including both edge controls, fit without clipping or overlap and remain clear of the narration. No unexpected overlays appear. No mixed Latin/digit runs are visible, so their bidi behavior is unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "he",
+        "order": 5,
+        "direction": "rtl",
+        "nativeFile": "he-05-main-menu.png",
+        "nativeSha256": "83faf950df9d3fb36d7998164c7170e78a100318e125b863d306d68efd8dafe4",
+        "hostedFile": "screenshot-webp-v1-he-5-83faf950df9d3fb36d7998164c7170e78a100318e125b863d306d68efd8dafe4-c24d56f3580d60a482a083b43a152ed4702c451963d5af5d60bfdcf6a4557770-5a8bd2e3-ac11-47bd-be91-a3b08d021aad.webp",
+        "hostedSha256": "c24d56f3580d60a482a083b43a152ed4702c451963d5af5d60bfdcf6a4557770",
+        "reviewInputSha256": "1811154addc5d7615d1a684e9d1eebc53d15ed9c29c654866ce477600fb25a94",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the full delivered 1280×720 prepared WebP. All seven Hebrew menu labels are readable, centered within their buttons, and free of clipping or overlap. התחלה and הגדרות match the supplied checkpoint. Hebrew letter order is correct; STRANDED branding and version 0.5.2 retain correct LTR order. No unexpected overlays. This menu contains no wrapped prose or inline mixed-direction text, so those scenarios are unexercised.",
+        "findings": []
+      },
+      {
+        "locale": "he",
+        "order": 6,
+        "direction": "rtl",
+        "nativeFile": "he-06-language-settings.png",
+        "nativeSha256": "9f56fc3c8e5830721ef7dfc90c58c97dfb21366120d70c8fbb807f7a2983d803",
+        "hostedFile": "screenshot-webp-v1-he-6-9f56fc3c8e5830721ef7dfc90c58c97dfb21366120d70c8fbb807f7a2983d803-5a4180ec23d83d07145e7149f810facc58cfddf17ff0b4957d53b0d32e63f0d3-91ba563a-f518-479a-816c-db87da3e2d6a.webp",
+        "hostedSha256": "5a4180ec23d83d07145e7149f810facc58cfddf17ff0b4957d53b0d32e63f0d3",
+        "reviewInputSha256": "a9b9a257105e4296e58fbb0dc3dc5e3afd66b1773360065f5009377aeb55cef8",
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "passed"
+        },
+        "observations": "Inspected the complete delivered 1280×720 prepared WebP. Hebrew Language settings match שפה and הגדרות. Navigation, sidebar controls, catalog entries and tooltip are readable, contained and unobstructed. Visible catalog names match the permitted source labels and English-name exceptions. Hebrew word order is correct; the single-line tooltip ends at the field’s right edge near x1254, with its final period on the left. Separate Latin catalog entries retain LTR order. The wrapped sidebar control is centered without clipping. No wrapped prose or embedded mixed-direction run is present, so those scenarios are not established by this frame. No unexpected overlays are visible.",
+        "findings": []
+      }
+    ]
+  }
+}
