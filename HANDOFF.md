@@ -223,3 +223,60 @@ and overlay generation checks the selected face hashes. HarfBuzz 14.5.1 shaped
 0. This check used the exported text and the overlay’s script-to-font ranges.
 In-game shaping, bidirectional presentation, layout, and clipping remain
 unverified. The game, engine, and installer were not run.
+
+## Stranded localization installer 1.0.0
+
+The installer adapts the SwiftUI window, automatic installation flow and
+Windows Win32/PowerShell entry point from StardewTranslationInstaller at
+`f873861f909895e92f0b49091b374b8ac2900e54`. The Stranded adapters discover the
+original app or folder, verify the Ren’Py game archive and install the text
+and font overlay. Ren’Py keeps the existing language selection. On success
+the installer offers a separate Launch game action.
+
+Both builds install the same 583 files in one pass, including all 552 locale
+scripts and the three added fonts with their licenses. The exact archive
+SHA-256 is `114242d5ecfa09dd6abfda00645a6bd6218e95f903cf63886b999dcd85324fd0`
+on both platforms. All 23 replaced loose files also match byte-for-byte in
+the original macOS and PC distributions. The installer replaces only files
+that match the accepted stock or payload hashes. It stages replacements,
+keeps an on-disk rollback journal outside `game/` until commit, and recovers a
+pending transaction on retry. The payload consists of Ren’Py source scripts
+and font files with license notices.
+
+To rebuild, keep the original macOS archive in the checkout, place the
+official PC archive at `.source-check/Stranded-0.5.2-pc.zip`, and prepare the
+verified text overlay with the commands above. The builder uses Swift,
+macOS Command Line Tools, and the x64 MinGW-w64 C and resource compilers.
+
+```sh
+python3 -B tools/build_installer.py
+```
+
+The output is `dist/installers/`. It contains the universal macOS 14+
+installer, the Windows x64 installer, and a SHA-256 list. The builder verifies
+each packaged payload and promotes both ZIPs with the checksum list together.
+For a second build, supply a fresh output directory with `--output`.
+The verified ZIPs measure 11,375,260 bytes on macOS and 11,078,744 bytes on
+Windows. Read-back verified both payloads and the checksum list, the two Mac
+architectures and code signature, and the Windows GUI executable format.
+
+Run the transaction checks against temporary synthetic game folders as follows.
+
+```sh
+frameworks="$(xcode-select -p)/Library/Developer/Frameworks"
+swift test --package-path installer/macos --scratch-path .source-check/stranded-installer-swift-native \
+  --build-system native --disable-index-store --disable-xctest --no-parallel \
+  -Xswiftc -F -Xswiftc "$frameworks" -Xlinker -rpath -Xlinker "$frameworks"
+pwsh -NoProfile -NonInteractive -File installer/windows/test-install.ps1
+```
+
+All four Swift fixture tests passed. The Windows worker passed the transaction
+fixture checks under PowerShell 7.4.13 on macOS. The Swift core and packaged
+Windows entry point each installed all 583 files over stock text files in a
+synthetic folder. An unchanged repeat preserved every installed digest.
+Fixtures cover fault rollback, interrupted-transaction recovery and
+foreign-file protection.
+
+The macOS application is ad-hoc signed. The Windows executable is unsigned.
+Installation onto an existing real game, native Windows UI execution, and
+Ren’Py runtime and visual checks remain unrun.
