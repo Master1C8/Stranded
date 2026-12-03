@@ -13,6 +13,7 @@ import textwrap
 from zipfile import ZipFile
 
 from inventory_text import ROOT, ZIP, lex_strings, say_value
+from renpy_fonts import BUNDLED, GROUPS, SLOTS, font_coverage, main_font
 from rpyc_data import read_rpa, read_script
 
 INVENTORY = ROOT / "source-inventory"
@@ -28,8 +29,6 @@ LOCALES = {
     "ro": "Romanian", "hi": "Hindi", "fil": "Filipino", "el": "Greek",
     "sr": "Serbian (Cyrillic)", "sw": "Swahili", "he": "Hebrew",
 }
-BUILT_IN_FONT = "font/DejaVuSans.ttf"
-EAST_ASIAN_FONT = "font/SourceHanSansLite.ttf"
 
 
 @dataclass(frozen=True)
@@ -135,7 +134,7 @@ def append_tag(row, tag):
 def catalog_entries():
     entries = []
     for locale, label in LOCALES.items():
-        font = EAST_ASIAN_FONT if locale in {"ja", "ko"} else BUILT_IN_FONT
+        font = main_font(locale)
         entries.append({
             "code": language(locale), "label": label, "translator": "VN Revival",
             "font_1": font, "font_2": font, "font_3": font, "translated_through_chapter": 5,
@@ -144,18 +143,48 @@ def catalog_entries():
 
 
 def compatibility_edits(path, source):
+    if path == "game/gui.rpy":
+        return [
+            anchor(source, expression, f"stranded_vnr_user_font({expression})")
+            for expression in (
+                'gui.preference("font_1", "font/boogaloo.ttf")',
+                'gui.preference("font_2", "font/ccwild.ttf")',
+                'gui.preference("font_3", "font/armalite.ttf")',
+            )
+        ]
+    if path == "game/Background.rpy":
+        return [anchor(source, 'font="font/armalite.ttf", size=100',
+                       'style="stranded_vnr_credits", size=100')]
+    if path == "game/sandbox.rpy":
+        return [
+            anchor(source, 'what_font="font/PressStart2P.ttf", what_size=32',
+                   'what_style="stranded_vnr_eightbit", what_size=32'),
+            anchor(source, 'size=32, font="font/PressStart2P.ttf"',
+                   'size=32, style="stranded_vnr_continue"'),
+        ]
     if path == "game/state-tl.rpy":
         old = "\n]\n\ndefine langlist = ["
         addition = "\n".join("    " + py_quote(e) + "," for e in catalog_entries())
         return [anchor(source, old, "\n" + addition + old)]
     if path == "game/gallery.rpy":
-        return [anchor(source, 'text item["title"]:', 'text stranded_vnr_gallery_caption(item["title"]):')]
+        arrow = ('text ("▼" if selected_language_code == row["code"] else "▾"):\n'
+                 '                                                        font ')
+        return [
+            anchor(source, 'text item["title"]:', 'text stranded_vnr_gallery_caption(item["title"]):'),
+            anchor(source, arrow + 'gui.text_font',
+                   arrow + f'({py_quote(BUNDLED)} if preferences.language in _stranded_vnr_languages else gui.text_font)'),
+        ]
     if path == "game/screens_preferences.rpy":
         old = '                cols 3\n                for (lang, displaylang, font_1, font_2, font_3) in langlist:'
         new = ('                cols 3\n                ysize 190\n                mousewheel True\n'
                '                draggable True\n                scrollbars "vertical"\n'
                '                for (lang, displaylang, font_1, font_2, font_3) in langlist:')
-        return [anchor(source, old, new)]
+        edits = [anchor(source, old, new)]
+        for match in re.finditer(r'^([ ]*)action gui.SetPreference\("font_[13]", ("font/[^"]+")\)$', source, re.M):
+            indent, font = match.groups()
+            edits.append(Edit(match.end(), match.end(), f"\n{indent}sensitive stranded_vnr_font_compatible({font})"))
+        check(len(edits) == 8, "Unexpected font preference buttons")
+        return edits
     if path == "game/screens_system.rpy":
         old = '            grid 2 4:\n                xalign 0.5'
         new = ('            vpgrid:\n                cols 2\n                xalign 0.5\n'
@@ -170,10 +199,10 @@ def compatibility_edits(path, source):
     return []
 
 
-def bootstrap(captions):
+def bootstrap(captions, report):
     data = py_quote(captions)
     languages = py_quote([language(locale) for locale in LOCALES])
-    return (
+    code = (
         '# Shared text routing for the Stranded 0.5.2 VN Revival overlay.\n'
         'init -10 python:\n'
         '    import re as _stranded_vnr_re\n'
@@ -200,6 +229,33 @@ def bootstrap(captions):
         '        original = stranded_vnr_original(value)\n'
         '        return renpy.translate_string(original) if legacy_translate else original\n'
     )
+    profiles = {
+        language(locale): [main_font(locale), *data["compatiblePreferenceFonts"]]
+        for locale, data in report["locales"].items()
+    }
+    code += (
+        f'\n    _stranded_vnr_font_profiles = {py_quote(profiles)}\n'
+        '\n'
+        '    def stranded_vnr_font_compatible(font):\n'
+        '        profile = _stranded_vnr_font_profiles.get(renpy.game.preferences.language)\n'
+        '        return profile is None or font in profile\n'
+        '\n'
+        '    def stranded_vnr_user_font(font):\n'
+        '        if stranded_vnr_font_compatible(font):\n'
+        '            return font\n'
+        '        return _stranded_vnr_font_profiles[renpy.game.preferences.language][0]\n'
+    )
+    for alias, (font, ranges) in GROUPS.items():
+        group = "FontGroup()" + "".join(f".add({py_quote(font)}, {lo:#x}, {hi:#x})" for lo, hi in ranges)
+        code += f'\n    config.font_name_map[{py_quote(alias)}] = {group}.add({py_quote(BUNDLED)}, None, None)\n'
+    for role, (_, original, _) in SLOTS.items():
+        parent = "say_dialogue" if role == "eightbit" else "default"
+        code += f"\nstyle stranded_vnr_{role} is {parent}:\n    font {py_quote(original)}\n"
+        for locale, data in report["locales"].items():
+            font = data["roles"][role]["font"]
+            if font != original:
+                code += f"\ntranslate {language(locale)} style stranded_vnr_{role}:\n    font {py_quote(font)}\n"
+    return code
 
 
 def patch_loose(path, source, rows, keys):
@@ -315,6 +371,7 @@ def generate(directory):
     keys = {}
     captions = {}
     dialogues = {}
+    uppercased_ids = []
     for row in source.values():
         key = row["id"]
         if row["role"] in DIALOGUE:
@@ -331,6 +388,11 @@ def generate(directory):
             keys[key] = row["source"]
         elif row["source"]:
             keys[key] = row["source"] + context_key(row)
+            if row["path"] == "game/screens_navigation.rpy":
+                text = loose[row["path"]]
+                _, stop = bounds(text, line_offsets_by_path[row["path"]], row)
+                if text.startswith(").upper()", stop):
+                    uppercased_ids.append(key)
         else:
             check(all(translations[loc][key] == "" for loc in LOCALES), f"Empty source default changed: {key}")
         if row["role"] == "display-key":
@@ -340,6 +402,7 @@ def generate(directory):
             captions[row["source"]] = context_key(row)
     check(len({x[2] for x in dialogues.values()}) == len(dialogues) == 6321, "Incomplete native dialogue bindings")
     check(len(captions) == 150 and len(keys) == 1214, "Unexpected string coverage")
+    check(len(uppercased_ids) == 9, "Quick-menu uppercase bindings changed")
 
     generated = {}
     for path, text in loose.items():
@@ -350,12 +413,10 @@ def generate(directory):
     with archive:
         archive_member, = [path for path in archive.namelist() if path.endswith("/game/archive.rpa")]
         prefix = archive_member.removesuffix("archive.rpa")
-        for e in catalog_entries():
-            for field in ("font_1", "font_2", "font_3"):
-                check(prefix + e[field] in archive.namelist(), f"Missing bundled font {e[field]}")
+        font_assets, font_report = font_coverage(archive, prefix, translations, uppercased_ids)
         compiled_path = "game/multitouch_common.rpy"
         generated[compiled_path] = unpack_compiled(archive, prefix, groups[compiled_path])
-    generated["game/zz_vnr_text_bridge.rpy"] = bootstrap(captions)
+    generated["game/zz_vnr_text_bridge.rpy"] = bootstrap(captions, font_report)
 
     for locale, targets in translations.items():
         lang = language(locale)
@@ -395,6 +456,13 @@ def generate(directory):
         dest = directory / path
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(contents, encoding="utf-8")
+    for path, binary in font_assets.items():
+        dest = directory / path
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(binary)
+    font_report["sourceArchiveSHA256"] = manifest["archiveSHA256"]
+    font_report["auditSHA256"] = digest_file(AUDIT)
+    (directory / "font-coverage.json").write_text(json.dumps(font_report, ensure_ascii=False, indent=2) + "\n")
     metadata = {
         "game": "Stranded", "version": "0.5.2", "platform": "macOS",
         "sourceArchiveSHA256": manifest["archiveSHA256"],
@@ -403,8 +471,9 @@ def generate(directory):
         "nativeDialogueOccurrences": len(dialogues), "interfaceAndChoiceOccurrences": len(keys),
         "uniqueStringKeys": len(set(keys.values())), "preservedEmptyDefaults": 1,
         "locales": {code: language(code) for code in LOCALES},
-        "files": {path: digest_file(directory / path) for path in sorted(generated)},
-        "fontStatus": "Bundled temporary fallback; glyph and layout coverage unverified.",
+        "files": {path: digest_file(directory / path)
+                  for path in sorted([*generated, *font_assets, "font-coverage.json"])},
+        "fontStatus": "Full static glyph coverage; in-game shaping and layout not run.",
         "runtime": "Game and engine execution skipped.",
     }
     (directory / "manifest.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n")

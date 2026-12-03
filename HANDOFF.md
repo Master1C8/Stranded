@@ -167,8 +167,11 @@ Generate and verify the text overlay from the canonical checkout with the pinned
 locale exports in place.
 
 ```sh
-python3 -B tools/integrate_renpy.py
-python3 -B tools/integrate_renpy.py --verify
+uv venv --python 3.12 .source-check/font-audit-venv
+uv pip install --python .source-check/font-audit-venv/bin/python 'fonttools==4.63.0'
+python3 -B tools/renpy_fonts.py --fetch
+.source-check/font-audit-venv/bin/python -B tools/integrate_renpy.py
+.source-check/font-audit-venv/bin/python -B tools/integrate_renpy.py --verify
 ```
 
 The output is `dist/stranded-0.5.2-renpy-text/`. Its `game/` subtree contains
@@ -186,6 +189,37 @@ lookup keys. The empty default stays empty. The overlay also restores the
 archive-only multitouch script as editable source with three text bindings.
 
 The two language selectors use scrollable lists and English language names.
-The catalog temporarily uses the game’s bundled DejaVu Sans and Source Han Sans
-Lite. Glyph coverage, shaping, clipping, engine execution, and installation
-remain unverified. This is a source overlay for the pinned macOS archive.
+This is a source overlay for the pinned macOS archive.
+
+### Font coverage
+
+The default font profile covers the audited text for all 24 locales. The check
+reads every audited export and includes literal escapes, the uppercase quick
+menu, retained UI text and printable ASCII for dynamic values. It validates
+the actual font face, glyph outlines and the positive advance of spaces.
+The report at `dist/stranded-0.5.2-renpy-text/font-coverage.json` records the
+actual codepoint gaps, selected faces, face index, metrics, sources and hashes.
+
+| Locale | Original default gap | Selected profile |
+| --- | ---: | --- |
+| Korean | 1,176 | Noto Sans KR 2.004 |
+| Thai | 64 | Noto Sans Thai Looped 2.000 for Thai, bundled DejaVu Sans elsewhere |
+| Hindi | 61 | Noto Sans Devanagari 2.007 for Devanagari, bundled DejaVu Sans elsewhere |
+| Remaining 21 | 0 | Bundled DejaVu Sans or the bundled CJK face for Japanese |
+
+The bundled file named `SourceHanSansLite.ttf` resolves to face 0,
+GenRyuMin TW H. It covers the Japanese corpus. Regional glyph forms still need
+in-game review. Credits and the two 8-bit text roles use their original faces
+where those faces have complete coverage. Other locales use their verified
+profile for the affected roles. The gallery disclosure arrows use bundled
+DejaVu Sans. In the 24 added locales, the font menu enables bundled alternatives
+with complete corpus coverage, and incompatible saved font choices resolve to
+the current language’s verified profile.
+
+The Noto font files are unmodified release assets with an accompanying SIL Open
+Font License notice for each family. Fetch checks the upstream archive hashes,
+and overlay generation checks the selected face hashes. HarfBuzz 14.5.1 shaped
+213,056 isolated text runs using the selected faces without returning glyph ID
+0. This check used the exported text and the overlay’s script-to-font ranges.
+In-game shaping, bidirectional presentation, layout, and clipping remain
+unverified. The game, engine, and installer were not run.
