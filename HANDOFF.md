@@ -540,3 +540,12 @@ Private Model usage and project-link checks matched the existing records.
 
 The upload and public download receipts are in
 `.source-check/site-upload-1.0.2/`.
+
+## Source-only recovery
+
+Use [RECOVERY.md](RECOVERY.md) to fetch the exact base archives and font
+inputs and rebuild both installers. The original deliverables are retained
+with their checksum list in GitHub Releases. `archive/acceptance.json` and
+`archive/rebuild.json` retain the compact acceptance and rebuild evidence.
+The detailed editorial receipt paths referenced above remain in the
+historical Git tree identified in the recovery guide.

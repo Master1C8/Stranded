@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "verifiedAtUtc": "2026-12-03T17:08:37.134774+00:00",
+  "rebuildTree": "df389f63b30560280237691ef0451bdfe73198f3",
+  "acceptanceSha256": "29a9d4b182c890c463fad7919ca3aa0691dd2d7214fcbbb46b484d434f791372",
+  "toolchain": {
+    "python": "3.12.15",
+    "fonttools": "4.63.0",
+    "swift": "Apple Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "macosSdk": "27.2",
+    "mingw": "x86_64-w64-mingw32-gcc (GCC) 16.2.0"
+  },
+  "originalInputs": {
+    "Stranded-0.5.2-mac.zip": "7f10e9daccc232a562e2d20f06f4d6cf093a0f9bd2646be36f7c38699bc3445e",
+    ".source-check/Stranded-0.5.2-pc.zip": "6b566a263f2afbe43515a8deb4367c0b95598cb4b9ff2efa2dee381aaa7c86fa"
+  },
+  "overlayManifestSha256": "832eb25998f2510a5a37b1798684ffd8aba1cf400069c1457c4ac5a3bfa7b199",
+  "archives": [
+    {
+      "filename": "Stranded-0.5.2-Localization-Windows-x64.zip",
+      "publishedSha256": "4fe7b980fe6ae1de9e5405f331ab0c7219baa35b0e54c21b31b004ca2b189a42",
+      "rebuiltSha256": "287bd582c66fd24eeeb4437f9c5c778a84bacd49f78187b93c11079abef8c6d1",
+      "rebuiltBytes": 11082982
+    },
+    {
+      "filename": "Stranded-0.5.2-Localization-macOS.zip",
+      "publishedSha256": "4d202bde13fa22c48405c8564dfac6ee78f3a5baff34a7010cb9ed186693c8df",
+      "rebuiltSha256": "76378690db52c293c3a7239c2ea6ef1af0e68386dd8b469bbd8e9bb11f261460",
+      "rebuiltBytes": 11379884
+    }
+  ],
+  "checks": [
+    "Fresh official ZIPs and upstream Noto files",
+    "Extracted loose source verification",
+    "Byte-exact overlay regeneration",
+    "Normal macOS universal and Windows x64 builds",
+    "Package manifests and all 585 payload files match the published archives"
+  ]
+}

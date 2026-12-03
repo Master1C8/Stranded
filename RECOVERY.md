@@ -31,14 +31,18 @@ The installers are written to `dist/installers-1.0.2/`. The ZIP container
 checksums may differ after rebuilding due to toolchain and packaging metadata.
 Use the exact original [v1.0.2 release files](https://github.com/Master1C8/Stranded/releases/tag/v1.0.2)
 when reproducing the published delivery. Check their SHA-256 list before use.
+The recorded archival rebuild regenerated the overlay byte-for-byte and
+matched the published package configuration and all 585 payload files for
+each platform. `archive/rebuild.json` records the build environment and results.
 
 ## Recover historical evidence
 
 The detailed editorial receipts remain at Git revision
 `ea903e3974f5d88e72587fe957ba1337f56ef68f`. Read an individual receipt with
 `git show REVISION:localization/editorial-audit/LOCALE/PATH`. The accepted locale
-exports, per-locale acceptance records, global pins, and regression catalog
-are in the current tree. The baseline text exports remain at the revision in
+exports, per-locale acceptance records, global pins, regression catalog,
+and frozen packet ordering in `archive/editorial-packets.json` remain in
+the current tree. The baseline text exports remain at the revision in
 `localization/editorial-audit/pins.json`.
 
 The canonical glossary and 24 approved layers are stored in the VN Revival
