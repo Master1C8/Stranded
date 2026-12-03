@@ -492,9 +492,7 @@ archive and image sentinel.
 Eight earlier macOS Ren’Py smoke cases recorded a story frame and a
 settings frame with the same override that is in both archives. The
 case logs are in `.source-check/layout-1.0.2/cases/`. Windows game and
-installer GUI testing, full visual verification of the affected gallery
-frames, and the 1.0.2 installer upload remain pending. The latest verified
-VN Revival installer delivery is 1.0.1.
+installer GUI testing remain pending.
 
 ## Refreshed 1.0.2 gallery
 
@@ -529,3 +527,16 @@ one glyph. The ledger SHA-256 is
 `5f55afa553e4fa41c84fcb71f8c08573c387d5cc5a1acab8d0d0910b94e31776`.
 Per-image findings and telemetry are in
 `.source-check/gallery-1.0.2/review-summary.json`.
+
+## Published installer archives 1.0.2
+
+VN Revival attached the Windows x64 archive as ModFiles 122 and the
+macOS archive as ModFiles 123. Both read-back plans reported exact
+archive matches. The public release audit independently hashed the
+stored bytes and verified both public download responses against them.
+The ZIPs contain all 24 locales and the same reviewed 1.0.2 UI override.
+Both archives are attached to the existing public release labeled 1.0.1.
+Private Model usage and project-link checks matched the existing records.
+
+The upload and public download receipts are in
+`.source-check/site-upload-1.0.2/`.
