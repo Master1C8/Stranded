@@ -17,7 +17,8 @@ from renpy_fonts import BUNDLED, GROUPS, SLOTS, font_coverage, main_font
 from rpyc_data import read_rpa, read_script
 
 INVENTORY = ROOT / "source-inventory"
-OUTPUT = ROOT / "dist/stranded-0.5.2-renpy-text"
+OUTPUT = ROOT / "dist/stranded-0.5.2-renpy-text-1.0.1"
+LANGUAGE_LAYOUT = "game/vnr_language_preferences.rpy"
 AUDIT = ROOT / "localization/editorial-audit/summary.json"
 SOURCE = ROOT / "extracted/text"
 DIALOGUE = {"dialogue", "narration"}
@@ -285,6 +286,32 @@ def patch_loose(path, source, rows, keys):
     return apply_edits(source, changes, path)
 
 
+def language_layout_override(preferences):
+    # Register the shared screen after its original definition. Adding one file
+    # lets the same installer update a clean game or an installed 1.0.0 patch.
+    _, marker, remainder = preferences.partition("screen pref_screen_language():\n")
+    body, next_screen, _ = remainder.partition("\nscreen pref_screen_general():\n")
+    check(marker and next_screen, "Missing language preferences screen boundary")
+    status_row = (
+        r'        button:\n            xfill True ysize 75\n'
+        r'            hover_background "#ffffff20"\n'
+        r'            text (_\("Translation Status[^\n]*\))\n'
+        r'            hbox:\n                xpos 500\n'
+        r'                button:\n                    xminimum 30 ysize 64\n'
+    )
+    body, count = re.subn(status_row, (
+        '        button:\n            xfill True yminimum 75\n'
+        '            hover_background "#ffffff20"\n'
+        '            hbox:\n                spacing 24\n'
+        r'                text \1:' '\n'
+        '                    xmaximum 440\n                    yalign 0.5\n'
+        '                button:\n                    xminimum 30 yminimum 64\n'
+        '                    yalign 0.5\n'
+    ), body)
+    check(count == 1, "Unexpected translation status row layout")
+    return "init offset = 1\n\n" + marker + body
+
+
 def unpack_compiled(archive, prefix, rows):
     name = "multitouch_common.rpy"
     compiled = read_rpa(archive.read(prefix + "archive.rpa"))[name + "c"]
@@ -417,6 +444,9 @@ def generate(directory):
         compiled_path = "game/multitouch_common.rpy"
         generated[compiled_path] = unpack_compiled(archive, prefix, groups[compiled_path])
     generated["game/zz_vnr_text_bridge.rpy"] = bootstrap(captions, font_report)
+    generated[LANGUAGE_LAYOUT] = language_layout_override(
+        generated["game/screens_preferences.rpy"]
+    )
 
     for locale, targets in translations.items():
         lang = language(locale)

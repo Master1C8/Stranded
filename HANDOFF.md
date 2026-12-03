@@ -370,3 +370,30 @@ The local evidence is in `.source-check/site-upload-2026-12-03/`. Keep the
 corrected review cycle's immutable inputs and recover the queue only
 after a documented transport recovery. A future review of the settings
 layout should cover other locales that share the affected control.
+
+## Language settings fix in installer 1.0.1
+
+The Translation Status row now lays out the label and Open button in one
+horizontal box with a 24-pixel gap. The label can wrap within 440 pixels
+and the row can grow with it. The two controls had previously been placed
+independently, so longer labels could run into the button at x=500.
+
+The overlay generator derives the new screen from the existing localized
+screen and registers it later at Ren’Py init priority -499. Keep the
+existing screen file and all other payload files byte-identical to 1.0.0.
+The installer can then add one verified file over an existing installation
+without relaxing its foreign-file checks. The build rejects the old overlay.
+
+To reproduce, run `tools/integrate_renpy.py` and `tools/build_installer.py`
+using the environments above. Their default output directories now identify
+version 1.0.1. Use the generator's `--verify` flag to independently check
+the current overlay before building.
+
+| Platform | Installer ZIP SHA-256 |
+| --- | --- |
+| Windows x64 | `a9d4d54f44935c019af5ec3bd94b2dc7a5f016ac4e7a2d9fe5ff8636fef4264c` |
+| macOS | `7595924d71d22bc845b2248b7d4e7f507e5e31036d2cb650a964537282eb7a3c` |
+
+The 1.0.1 archives contain 584 payload files and all 24 locale directories.
+The completed settings captures still represent 1.0.0. Verification of the
+new layout in Ren’Py is pending for frame 6 in each locale.
