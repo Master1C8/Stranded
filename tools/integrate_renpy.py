@@ -17,8 +17,10 @@ from renpy_fonts import BUNDLED, GROUPS, SLOTS, font_coverage, main_font
 from rpyc_data import read_rpa, read_script
 
 INVENTORY = ROOT / "source-inventory"
-OUTPUT = ROOT / "dist/stranded-0.5.2-renpy-text-1.0.1"
+PATCH_VERSION = "1.0.2"
+OUTPUT = ROOT / f"dist/stranded-0.5.2-renpy-text-{PATCH_VERSION}"
 LANGUAGE_LAYOUT = "game/vnr_language_preferences.rpy"
+UI_LAYOUT = "game/vnr_ui_layout.rpy"
 AUDIT = ROOT / "localization/editorial-audit/summary.json"
 SOURCE = ROOT / "extracted/text"
 DIALOGUE = {"dialogue", "narration"}
@@ -312,6 +314,115 @@ def language_layout_override(preferences):
     return "init offset = 1\n\n" + marker + body
 
 
+def screen_parts(source, name):
+    match = re.search(rf"^screen {name}\([^\n]*\):\n((?:^[ \t]+[^\n]*\n|^\n)+)", source, re.M)
+    check(match is not None, f"Missing screen {name}")
+    return match[0][:match.start(1) - match.start()], match[1].rstrip("\n") + "\n"
+
+
+def ui_layout_override(scripts):
+    navigation = scripts["game/screens_navigation.rpy"]
+    preferences = scripts["game/screens_preferences.rpy"]
+    screens = scripts["game/screens.rpy"]
+    system = scripts["game/screens_system.rpy"]
+    patched = "preferences.language in _stranded_vnr_languages"
+    rtl = 'preferences.language in ("vnr_ar", "vnr_fa", "vnr_he")'
+    sections = [
+        'init offset = 2\n\n'
+        'transform stranded_vnr_fit_label(width, height):\n'
+        '    xysize (width, height)\n'
+        '    fit "scale-down"\n'
+        '    align (0.5, 0.5)\n'
+    ]
+
+    header, original = screen_parts(navigation, "navigation")
+    size = ('    $ nav_count = 6 + 2 * int(not main_menu) + int(bool(_in_replay)) + int(bool(renpy.variant("pc")))\n'
+            '    $ nav_width = min(200, (config.screen_width - 40 - 10 * (nav_count - 1)) // nav_count)\n')
+    fitted, count = re.subn(r"^( +)button:$",
+                           r"\1button:\n\1    xysize (nav_width, 80)", original, flags=re.M)
+    check(count == 10, "Unexpected navigation control inventory")
+    fitted, count = re.subn(
+        r'^( +)text (.+?) xalign 0\.5 yalign 0\.5(?: yoffset -4)?$',
+        r'\1text \2:\n\1    size 34\n\1    xmaximum nav_width - 20\n'
+        r'\1    textalign 0.5\n\1    at stranded_vnr_fit_label(nav_width - 20, 60)',
+        fitted, flags=re.M)
+    check(count == 10, "Unexpected navigation label inventory")
+    # style_prefix belongs to the screen and remains in scope across either branch.
+    prefix = '    style_prefix "navi"\n'
+    check(original.startswith(prefix), "Missing navigation style prefix")
+    sections.append(header + prefix + f"    if {patched}:\n"
+                    + textwrap.indent(size + fitted.removeprefix(prefix), "    ")
+                    + "    else:\n" + textwrap.indent(original.removeprefix(prefix), "    "))
+
+    header, original = screen_parts(preferences, "pref_navigation")
+    fitted, count = re.subn(
+        r'^( +)text (.+?) xalign 0\.5 yalign 0\.5$',
+        r'\1text \2:\n\1    size 40\n\1    xmaximum 268\n\1    textalign 0.5\n'
+        r'\1    at stranded_vnr_fit_label(268, 124)',
+        original, flags=re.M)
+    check(count == 4, "Unexpected settings tab label inventory")
+    prefix = '    style_prefix "pref_navigation"\n'
+    check(original.startswith(prefix), "Missing settings tab style prefix")
+    sections.append(header + prefix + f"    if {patched}:\n"
+                    + textwrap.indent(fitted.removeprefix(prefix), "    ")
+                    + "    else:\n" + textwrap.indent(original.removeprefix(prefix), "    "))
+
+    header, original = screen_parts(navigation, "quick_menu")
+    prefix = "    zorder 100\n\n    if quick_menu:\n"
+    check(original.startswith(prefix), "Missing quick menu visibility guard")
+    original_controls = original.removeprefix(prefix)
+    controls = ['        hbox:\n            style_prefix "quick"\n'
+                '            xalign 0.5\n            yalign 1.0\n'
+                '            yoffset -8\n            spacing 6\n'
+                '            $ quick_width = (config.screen_width - 72 - 8 * 6) // 9\n']
+    entries = re.findall(r'^ +textbutton (.+?) (hover_sound .+)$', original_controls, re.M)
+    check(len(entries) == 9, "Unexpected quick menu control inventory")
+    for caption, properties in entries:
+        for key, localized in (("Q.Save", "Agad na i-save"), ("Q.Load", "Agad na i-load")):
+            if f'"{key}{{' in caption:
+                caption = f'("{localized.upper()}" if preferences.language == "vnr_fil" else {caption})'
+        controls.append(f'            button {properties}:\n'
+                        '                xysize (quick_width, 66)\n'
+                        f'                text {caption}:\n'
+                        '                    style "quick_button_text"\n'
+                        '                    size 27\n'
+                        '                    xmaximum quick_width - 16\n'
+                        '                    textalign 0.5\n'
+                        '                    insensitive_color "#ccd9d4"\n'
+                        '                    outlines [(2, "#141916", 0, 0)]\n'
+                        '                    at stranded_vnr_fit_label(quick_width - 16, 58)\n')
+    sections.append(header + prefix + f"        if {patched}:\n"
+                    + textwrap.indent("".join(controls), "    ")
+                    + "        else:\n" + textwrap.indent(original_controls, "    "))
+
+    header, body = screen_parts(screens, "say")
+    check(body.count('        id "window"\n') == 1, "Missing dialogue window")
+    body = body.replace('        id "window"\n',
+                        f'        id "window"\n        yoffset (-58 if {patched} and quick_menu else 0)\n')
+    body, count = re.subn(
+        r'^( +)(text what id "what"(?: at untranslated_fallback_text)?)$',
+        rf'\1\2 textalign (1.0 if {rtl} else style.say_dialogue.text_align)', body, flags=re.M)
+    check(count == 2, "Unexpected dialogue text bindings")
+    sections.append(header + body)
+
+    header, body = screen_parts(preferences, "preferences")
+    alignment = f"(1.0 if {rtl} else 0.0)"
+    body, count = re.subn(
+        r"^( +)text pref_tooltip$",
+        rf"\1text pref_tooltip:\n\1    xalign {alignment}\n\1    textalign {alignment}",
+        body, flags=re.M)
+    check(count == 1, "Missing preferences tooltip")
+    sections.append(header + body)
+
+    header, body = screen_parts(system, "confirm")
+    check(body.count("label _(message):") == 1, "Missing confirmation prompt")
+    quit_text = '"هل أنت متأكد من أنك تريد الخروج؟"'
+    condition = 'preferences.language == "vnr_ar" and message == "Are you sure you want to quit?"'
+    sections.append(header + body.replace("label _(message):",
+                    f"label ({quit_text} if {condition} else _(message)):"))
+    return "\n".join(sections)
+
+
 def unpack_compiled(archive, prefix, rows):
     name = "multitouch_common.rpy"
     compiled = read_rpa(archive.read(prefix + "archive.rpa"))[name + "c"]
@@ -447,6 +558,7 @@ def generate(directory):
     generated[LANGUAGE_LAYOUT] = language_layout_override(
         generated["game/screens_preferences.rpy"]
     )
+    generated[UI_LAYOUT] = ui_layout_override(generated)
 
     for locale, targets in translations.items():
         lang = language(locale)

@@ -12,14 +12,14 @@ import subprocess
 import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from integrate_renpy import LANGUAGE_LAYOUT, LOCALES, OUTPUT, ROOT, ZIP, digest, digest_file, language
+from integrate_renpy import LANGUAGE_LAYOUT, LOCALES, OUTPUT, PATCH_VERSION, ROOT, UI_LAYOUT, ZIP, digest, digest_file, language
 
 INSTALLER = ROOT / "installer"
 WINDOWS_ZIP = ROOT / ".source-check/Stranded-0.5.2-pc.zip"
 SWIFT_BUILD = ROOT / ".source-check/stranded-installer-release"
 WINDOWS_HASH = "6b566a263f2afbe43515a8deb4367c0b95598cb4b9ff2efa2dee381aaa7c86fa"
 GAME_VERSION = "0.5.2"
-RELEASE = "1.0.1"
+RELEASE = PATCH_VERSION
 NAME = "Stranded Translation Installer"
 LIMIT = 100_000_000
 
@@ -64,6 +64,7 @@ def prepare(overlay, windows_zip):
     require(metadata["version"] == GAME_VERSION and metadata["locales"] == expected
             and metadata["displayOccurrences"] == 7536, "The overlay has unexpected game or locale coverage.")
     require(LANGUAGE_LAYOUT in metadata["files"], "The overlay is missing the language settings fix.")
+    require(UI_LAYOUT in metadata["files"], "The overlay is missing the visual audit fixes.")
     require(digest_file(ZIP) == metadata["sourceArchiveSHA256"], "Wrong original macOS ZIP.")
     require(digest_file(windows_zip) == WINDOWS_HASH, "Wrong original Windows ZIP.")
 
