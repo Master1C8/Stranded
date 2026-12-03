@@ -520,4 +520,12 @@ The Arabic first-aid comparison reproduced left alignment of the short
 continuation in the previous gallery. The 1.0.2 frame has a shared right
 edge on both lines. The revised shared checklist reproduced that distinction
 in fresh review packets. Evidence is in `.source-check/gallery-1.0.2/`.
-Complete post-upload visual review is in progress.
+
+The hosted review examined all 144 slots. It recorded 134 passes and
+10 frames needing closer evidence for specific small text or glyphs.
+All 18 Arabic, Persian and Hebrew frames passed the RTL check. The Arabic
+first-aid frame passed layout and RTL and still needs a closer read of
+one glyph. The ledger SHA-256 is
+`5f55afa553e4fa41c84fcb71f8c08573c387d5cc5a1acab8d0d0910b94e31776`.
+Per-image findings and telemetry are in
+`.source-check/gallery-1.0.2/review-summary.json`.
