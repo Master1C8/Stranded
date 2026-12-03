@@ -356,3 +356,17 @@ The post-upload content audit reports complete screenshot coverage. The
 remaining content entries are the canonical glossary, two public-release
 integrity records, and a YouTube trailer. The upload used the built archives
 and existing captures. It did not run the game or either installer.
+
+The hosted visual review inspected eight frames using the verified draft
+images. Seven passed. In Spanish frame 6, the end of `Estado de la
+traducción` overlaps the start of `Abrir` in the Language settings.
+A disconnected review request for Japanese frames 3 and 4 left those
+frames pending with the other 134 unreviewed frames. The queue stopped
+and preserved completed judgments.
+
+The current review ledger SHA-256 is
+`02a68dd1df5799209901c499cd9e7179d8e30578181bcbed8ab89f8bee640345`.
+The local evidence is in `.source-check/site-upload-2026-12-03/`. Keep the
+corrected review cycle's immutable inputs and recover the queue only
+after a documented transport recovery. A future review of the settings
+layout should cover other locales that share the affected control.
