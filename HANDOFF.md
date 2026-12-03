@@ -446,3 +446,14 @@ The hosted review ledger SHA-256 is
 The queue can resume after a documented capacity recovery on the same
 approved model. A reviewer must call the screenshot packet tool with an
 empty argument object and put the packet hash in the final result only.
+
+## VN Revival glossary publication
+
+Production holds the 95-entry English source at canonical fingerprint
+`eb9da2524313a4f648657b6b4ac7a745e76101ff7bc784cca09b7ba7cbf6da3c`
+and 24 translated layers of 95 entries each. The protected source
+publication verified a database backup and exact source parity. Each
+translation returned `current` on read-back, confirming the complete
+ID set and both text fields. The live content audit reports no missing
+Stranded glossary entries or locales. Local publication receipts are in
+`.source-check/glossary-publication-2026-12-03/`.
